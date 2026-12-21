@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:58:18.093046+00:00",
+  "generated_at": "2026-12-21T14:47:21.609269+00:00",
   "categories": [
     {
       "name": "home",
@@ -11,67 +11,67 @@
       "name": "recently_uploaded",
       "type": "song",
       "file": "recently_uploaded.json",
-      "count": 126
+      "count": 132
     },
     {
       "name": "indian_pop_music",
       "type": "song",
       "file": "indian_pop_music.json",
-      "count": 121
+      "count": 124
     },
     {
       "name": "haryanvi",
       "type": "song",
       "file": "haryanvi.json",
-      "count": 111
+      "count": 115
     },
     {
       "name": "punjabi",
       "type": "song",
       "file": "punjabi.json",
-      "count": 140
+      "count": 141
     },
     {
       "name": "storytelling",
       "type": "song",
       "file": "storytelling.json",
-      "count": 126
+      "count": 116
     },
     {
       "name": "music",
       "type": "song",
       "file": "music.json",
-      "count": 143
+      "count": 140
     },
     {
       "name": "gaming",
       "type": "song",
       "file": "gaming.json",
-      "count": 187
+      "count": 183
     },
     {
       "name": "news",
       "type": "song",
       "file": "news.json",
-      "count": 162
+      "count": 155
     },
     {
       "name": "sports",
       "type": "song",
       "file": "sports.json",
-      "count": 155
+      "count": 150
     },
     {
       "name": "fashion",
       "type": "song",
       "file": "fashion.json",
-      "count": 136
+      "count": 132
     },
     {
       "name": "bollywood_movies",
       "type": "movie",
       "file": "bollywood_movies.json",
-      "count": 78
+      "count": 76
     },
     {
       "name": "hollywood_movies",
@@ -83,13 +83,13 @@
       "name": "south_indian_movies",
       "type": "movie",
       "file": "south_indian_movies.json",
-      "count": 66
+      "count": 64
     },
     {
       "name": "punjabi_movies",
       "type": "movie",
       "file": "punjabi_movies.json",
-      "count": 46
+      "count": 47
     }
   ]
 }
