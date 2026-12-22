@@ -1,77 +1,77 @@
 {
-  "generated_at": "2026-12-22T00:19:48.420899+00:00",
+  "generated_at": "2026-12-22T13:48:20.898095+00:00",
   "categories": [
     {
       "name": "home",
       "type": "song",
       "file": "home.json",
-      "count": 219
+      "count": 220
     },
     {
       "name": "recently_uploaded",
       "type": "song",
       "file": "recently_uploaded.json",
-      "count": 133
+      "count": 134
     },
     {
       "name": "indian_pop_music",
       "type": "song",
       "file": "indian_pop_music.json",
-      "count": 126
+      "count": 114
     },
     {
       "name": "haryanvi",
       "type": "song",
       "file": "haryanvi.json",
-      "count": 111
+      "count": 110
     },
     {
       "name": "punjabi",
       "type": "song",
       "file": "punjabi.json",
-      "count": 139
+      "count": 141
     },
     {
       "name": "storytelling",
       "type": "song",
       "file": "storytelling.json",
-      "count": 119
+      "count": 124
     },
     {
       "name": "music",
       "type": "song",
       "file": "music.json",
-      "count": 148
+      "count": 149
     },
     {
       "name": "gaming",
       "type": "song",
       "file": "gaming.json",
-      "count": 186
+      "count": 185
     },
     {
       "name": "news",
       "type": "song",
       "file": "news.json",
-      "count": 156
+      "count": 159
     },
     {
       "name": "sports",
       "type": "song",
       "file": "sports.json",
-      "count": 159
+      "count": 156
     },
     {
       "name": "fashion",
       "type": "song",
       "file": "fashion.json",
-      "count": 131
+      "count": 138
     },
     {
       "name": "bollywood_movies",
       "type": "movie",
       "file": "bollywood_movies.json",
-      "count": 79
+      "count": 75
     },
     {
       "name": "hollywood_movies",
@@ -83,13 +83,13 @@
       "name": "south_indian_movies",
       "type": "movie",
       "file": "south_indian_movies.json",
-      "count": 62
+      "count": 64
     },
     {
       "name": "punjabi_movies",
       "type": "movie",
       "file": "punjabi_movies.json",
-      "count": 43
+      "count": 46
     }
   ]
 }
