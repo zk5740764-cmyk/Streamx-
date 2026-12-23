@@ -1,11 +1,47 @@
 [
   {
+    "id": "KsIH4VIRoB4",
+    "title": "River | Official Trailer 2",
+    "url": "https://www.youtube.com/watch?v=KsIH4VIRoB4",
+    "channel": "Universal Pictures",
+    "thumbnail": "https://i.ytimg.com/vi/KsIH4VIRoB4/hqdefault.jpg",
+    "duration": 156,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "zHSYXDLH4io",
+    "title": "Bad Day | Cameron Diaz | Official Trailer | Netflix",
+    "url": "https://www.youtube.com/watch?v=zHSYXDLH4io",
+    "channel": "Netflix",
+    "thumbnail": "https://i.ytimg.com/vi/zHSYXDLH4io/hqdefault.jpg",
+    "duration": 129,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "yW3DHx51x-o",
+    "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
+    "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+    "channel": "Sony Pictures Entertainment",
+    "thumbnail": "https://i.ytimg.com/vi/yW3DHx51x-o/hqdefault.jpg",
+    "duration": 146,
+    "category": "hollywood_movies"
+  },
+  {
     "id": "5HK3wimDxBI",
     "title": "The Beekeeper 2 | Official Teaser Trailer",
     "url": "https://www.youtube.com/watch?v=5HK3wimDxBI",
     "channel": "Amazon MGM Studios and 2 more",
     "thumbnail": "https://i.ytimg.com/vi/5HK3wimDxBI/hqdefault.jpg",
     "duration": 76,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "uJqaGLmZpGo",
+    "title": "Dune: Part Three | Final Trailer",
+    "url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+    "channel": "Warner Bros. and 2 more",
+    "thumbnail": "https://i.ytimg.com/vi/uJqaGLmZpGo/hqdefault.jpg",
+    "duration": 161,
     "category": "hollywood_movies"
   },
   {
@@ -27,24 +63,6 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "uJqaGLmZpGo",
-    "title": "Dune: Part Three | Final Trailer",
-    "url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
-    "channel": "Warner Bros. and 2 more",
-    "thumbnail": "https://i.ytimg.com/vi/uJqaGLmZpGo/hqdefault.jpg",
-    "duration": 161,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "KsIH4VIRoB4",
-    "title": "River | Official Trailer 2",
-    "url": "https://www.youtube.com/watch?v=KsIH4VIRoB4",
-    "channel": "Universal Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/KsIH4VIRoB4/hqdefault.jpg",
-    "duration": 156,
-    "category": "hollywood_movies"
-  },
-  {
     "id": "bzGU0b5XAKc",
     "title": "SACRIFICE Official Trailer (2026) Chris Evans, Anya Taylor-Joy",
     "url": "https://www.youtube.com/watch?v=bzGU0b5XAKc",
@@ -63,48 +81,12 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "EVpDHKCbmlQ",
-    "title": "Avengers: Doomsday Final Trailer (2026)",
-    "url": "https://www.youtube.com/watch?v=EVpDHKCbmlQ",
-    "channel": "Rotten Tomatoes Trailers",
-    "thumbnail": "https://i.ytimg.com/vi/EVpDHKCbmlQ/hqdefault.jpg",
-    "duration": 206,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "zHSYXDLH4io",
-    "title": "Bad Day | Cameron Diaz | Official Trailer | Netflix",
-    "url": "https://www.youtube.com/watch?v=zHSYXDLH4io",
-    "channel": "Netflix",
-    "thumbnail": "https://i.ytimg.com/vi/zHSYXDLH4io/hqdefault.jpg",
-    "duration": 129,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "A7lyvgnDuDE",
-    "title": "Ebenezer | Official Trailer (2026 Movie) - Johnny Depp, Ian McKellen, Rupert Grint, Sam Claflin",
-    "url": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
-    "channel": "Paramount Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/A7lyvgnDuDE/hqdefault.jpg",
-    "duration": 82,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "ox8lEnsxDag",
-    "title": "River | Official Trailer",
-    "url": "https://www.youtube.com/watch?v=ox8lEnsxDag",
-    "channel": "Universal Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/ox8lEnsxDag/hqdefault.jpg",
-    "duration": 113,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "ivQZQM7gVgQ",
-    "title": "NEW MOVIE TRAILERS 2026 & 2027",
-    "url": "https://www.youtube.com/watch?v=ivQZQM7gVgQ",
-    "channel": "KinoCheck.com",
-    "thumbnail": "https://i.ytimg.com/vi/ivQZQM7gVgQ/hqdefault.jpg",
-    "duration": 3724,
+    "id": "fdkwGvMB5zQ",
+    "title": "BUNKER | Starring Javier Bardem & Penélope Cruz | Official US Trailer (2027)",
+    "url": "https://www.youtube.com/watch?v=fdkwGvMB5zQ",
+    "channel": "Sony Pictures Classics",
+    "thumbnail": "https://i.ytimg.com/vi/fdkwGvMB5zQ/hqdefault.jpg",
+    "duration": 92,
     "category": "hollywood_movies"
   },
   {
@@ -117,39 +99,21 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "0TzjqKvA6b8",
-    "title": "Avengers Doomsday - Official Final Trailer (2026) Robert Downey Jr., Chris Evans, Chris Hemsworth",
-    "url": "https://www.youtube.com/watch?v=0TzjqKvA6b8",
-    "channel": "IGN Movie Trailers",
-    "thumbnail": "https://i.ytimg.com/vi/0TzjqKvA6b8/hqdefault.jpg",
-    "duration": 196,
+    "id": "EVpDHKCbmlQ",
+    "title": "Avengers: Doomsday Final Trailer (2026)",
+    "url": "https://www.youtube.com/watch?v=EVpDHKCbmlQ",
+    "channel": "Rotten Tomatoes Trailers",
+    "thumbnail": "https://i.ytimg.com/vi/EVpDHKCbmlQ/hqdefault.jpg",
+    "duration": 206,
     "category": "hollywood_movies"
   },
   {
-    "id": "fdkwGvMB5zQ",
-    "title": "BUNKER | Starring Javier Bardem & Penélope Cruz | Official US Trailer (2027)",
-    "url": "https://www.youtube.com/watch?v=fdkwGvMB5zQ",
-    "channel": "Sony Pictures Classics",
-    "thumbnail": "https://i.ytimg.com/vi/fdkwGvMB5zQ/hqdefault.jpg",
-    "duration": 92,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "nIw1O3zvOfE",
-    "title": "JUMANJI: OPEN WORLD - New Trailer (4K)",
-    "url": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-    "channel": "Sony Pictures Entertainment",
-    "thumbnail": "https://i.ytimg.com/vi/nIw1O3zvOfE/hqdefault.jpg",
-    "duration": 171,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "bhKKR5He_Fo",
-    "title": "Day Drinker (2027) Official Teaser – Johnny Depp, Madelyn Cline, and Penélope Cruz",
-    "url": "https://www.youtube.com/watch?v=bhKKR5He_Fo",
-    "channel": "Lionsgate Movies",
-    "thumbnail": "https://i.ytimg.com/vi/bhKKR5He_Fo/hqdefault.jpg",
-    "duration": 95,
+    "id": "5wUzpKCAD6k",
+    "title": "Harry Potter and the Philosopher’s Stone | Official Final Trailer | HBO Max",
+    "url": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
+    "channel": "HBO Max and 2 more",
+    "thumbnail": "https://i.ytimg.com/vi/5wUzpKCAD6k/hqdefault.jpg",
+    "duration": 175,
     "category": "hollywood_movies"
   },
   {
@@ -162,39 +126,66 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "pvm5gvobL5w",
-    "title": "Transformers: Rise of Unicron - New Official Teaser",
-    "url": "https://www.youtube.com/watch?v=pvm5gvobL5w",
-    "channel": "Transformers: Rise of Unicron and Manolikas Studios",
-    "thumbnail": "https://i.ytimg.com/vi/pvm5gvobL5w/hqdefault.jpg",
-    "duration": 62,
+    "id": "ivQZQM7gVgQ",
+    "title": "NEW MOVIE TRAILERS 2026 & 2027",
+    "url": "https://www.youtube.com/watch?v=ivQZQM7gVgQ",
+    "channel": "KinoCheck.com",
+    "thumbnail": "https://i.ytimg.com/vi/ivQZQM7gVgQ/hqdefault.jpg",
+    "duration": 3724,
     "category": "hollywood_movies"
   },
   {
-    "id": "7-H5jiGZeTM",
-    "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
-    "url": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
-    "channel": "Warner Bros. and Legendary",
-    "thumbnail": "https://i.ytimg.com/vi/7-H5jiGZeTM/hqdefault.jpg",
-    "duration": 176,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "nzNYomSd5Ls",
-    "title": "The Rescue | Official Trailer (2027 Movie) - Brandon Sklenar, Josh Lucas, Hassie Harrison",
-    "url": "https://www.youtube.com/watch?v=nzNYomSd5Ls",
+    "id": "A7lyvgnDuDE",
+    "title": "Ebenezer | Official Trailer (2026 Movie) - Johnny Depp, Ian McKellen, Rupert Grint, Sam Claflin",
+    "url": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
     "channel": "Paramount Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/nzNYomSd5Ls/hqdefault.jpg",
-    "duration": 158,
+    "thumbnail": "https://i.ytimg.com/vi/A7lyvgnDuDE/hqdefault.jpg",
+    "duration": 82,
     "category": "hollywood_movies"
   },
   {
-    "id": "yW3DHx51x-o",
-    "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
-    "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+    "id": "_Wv9oLUe740",
+    "title": "Artificial - Official Teaser Trailer (2026) Andrew Garfield, Yura Borisov, Monica Barbaro",
+    "url": "https://www.youtube.com/watch?v=_Wv9oLUe740",
+    "channel": "IGN",
+    "thumbnail": "https://i.ytimg.com/vi/_Wv9oLUe740/hqdefault.jpg",
+    "duration": 77,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "TdtTf-A-GFY",
+    "title": "Road House 2 – Official Teaser | Prime Video",
+    "url": "https://www.youtube.com/watch?v=TdtTf-A-GFY",
+    "channel": "Prime Video and IMDb",
+    "thumbnail": "https://i.ytimg.com/vi/TdtTf-A-GFY/hqdefault.jpg",
+    "duration": 99,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "0TzjqKvA6b8",
+    "title": "Avengers Doomsday - Official Final Trailer (2026) Robert Downey Jr., Chris Evans, Chris Hemsworth",
+    "url": "https://www.youtube.com/watch?v=0TzjqKvA6b8",
+    "channel": "IGN Movie Trailers",
+    "thumbnail": "https://i.ytimg.com/vi/0TzjqKvA6b8/hqdefault.jpg",
+    "duration": 196,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "zhApeaHMvfs",
+    "title": "JUMANJI: OPEN WORLD - Official Trailer (4K)",
+    "url": "https://www.youtube.com/watch?v=zhApeaHMvfs",
     "channel": "Sony Pictures Entertainment",
-    "thumbnail": "https://i.ytimg.com/vi/yW3DHx51x-o/hqdefault.jpg",
-    "duration": 146,
+    "thumbnail": "https://i.ytimg.com/vi/zhApeaHMvfs/hqdefault.jpg",
+    "duration": 187,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "ox8lEnsxDag",
+    "title": "River | Official Trailer",
+    "url": "https://www.youtube.com/watch?v=ox8lEnsxDag",
+    "channel": "Universal Pictures",
+    "thumbnail": "https://i.ytimg.com/vi/ox8lEnsxDag/hqdefault.jpg",
+    "duration": 113,
     "category": "hollywood_movies"
   },
   {
@@ -243,6 +234,33 @@
     "category": "hollywood_movies"
   },
   {
+    "id": "pvm5gvobL5w",
+    "title": "Transformers: Rise of Unicron - New Official Teaser",
+    "url": "https://www.youtube.com/watch?v=pvm5gvobL5w",
+    "channel": "Transformers: Rise of Unicron and Manolikas Studios",
+    "thumbnail": "https://i.ytimg.com/vi/pvm5gvobL5w/hqdefault.jpg",
+    "duration": 62,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "xzusELQ8lJU",
+    "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
+    "url": "https://www.youtube.com/watch?v=xzusELQ8lJU",
+    "channel": "Warner Bros. and The Lord of the Rings",
+    "thumbnail": "https://i.ytimg.com/vi/xzusELQ8lJU/hqdefault.jpg",
+    "duration": 90,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "nwFU73IkvBo",
+    "title": "गॉडज़िला और कौंग: सुपरनोवा (Godzilla x Kong: Supernova) | Official Hindi Teaser Trailer",
+    "url": "https://www.youtube.com/watch?v=nwFU73IkvBo",
+    "channel": "Warner Bros. India",
+    "thumbnail": "https://i.ytimg.com/vi/nwFU73IkvBo/hqdefault.jpg",
+    "duration": 184,
+    "category": "hollywood_movies"
+  },
+  {
     "id": "6O8MxphAFIQ",
     "title": "Jumanji: Open World | Official Trailer | Exclusively In Cinemas on December 25th, 2026",
     "url": "https://www.youtube.com/watch?v=6O8MxphAFIQ",
@@ -252,84 +270,75 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "_Wv9oLUe740",
-    "title": "Artificial - Official Teaser Trailer (2026) Andrew Garfield, Yura Borisov, Monica Barbaro",
-    "url": "https://www.youtube.com/watch?v=_Wv9oLUe740",
-    "channel": "IGN",
-    "thumbnail": "https://i.ytimg.com/vi/_Wv9oLUe740/hqdefault.jpg",
-    "duration": 77,
+    "id": "XYDe_6RuiKQ",
+    "title": "Escape Plan",
+    "url": "https://www.youtube.com/watch?v=XYDe_6RuiKQ",
+    "channel": "Pelis Center",
+    "thumbnail": "https://i.ytimg.com/vi/XYDe_6RuiKQ/hqdefault.jpg",
+    "duration": 6933,
     "category": "hollywood_movies"
   },
   {
-    "id": "7bU4ojt7WGU",
-    "title": "AVENGERS: DOOMSDAY New Trailer (2026) Extended",
-    "url": "https://www.youtube.com/watch?v=7bU4ojt7WGU",
-    "channel": "MovieGasm‍․com",
-    "thumbnail": "https://i.ytimg.com/vi/7bU4ojt7WGU/hqdefault.jpg",
-    "duration": 219,
+    "id": "_vWrAV85JbE",
+    "title": "Princess of Thieves (2001) | Full Movie",
+    "url": "https://www.youtube.com/watch?v=_vWrAV85JbE",
+    "channel": "True History of Robin Hood",
+    "thumbnail": "https://i.ytimg.com/vi/_vWrAV85JbE/hqdefault.jpg",
+    "duration": 5258,
     "category": "hollywood_movies"
   },
   {
-    "id": "U23hPYlWF2g",
-    "title": "Fire of Revenge | Hollywood English Full HD Movie | Epic Action Adventure | The Last Warrior Rises",
-    "url": "https://www.youtube.com/watch?v=U23hPYlWF2g",
-    "channel": "HollyTube",
-    "thumbnail": "https://i.ytimg.com/vi/U23hPYlWF2g/hqdefault.jpg",
-    "duration": 9051,
+    "id": "OIL6DW5ftdo",
+    "title": "EXECUTOR 🎬 Full Action Movie 🎬 English HD",
+    "url": "https://www.youtube.com/watch?v=OIL6DW5ftdo",
+    "channel": "BLAZECORE - THE ACTION MOVIE CHANNEL",
+    "thumbnail": "https://i.ytimg.com/vi/OIL6DW5ftdo/hqdefault.jpg",
+    "duration": 5606,
     "category": "hollywood_movies"
   },
   {
-    "id": "z2klGjKTauA",
-    "title": "Lost Kingdom - Hollywood English Full HD Movie | Medieval War, Action & Epic Adventure",
-    "url": "https://www.youtube.com/watch?v=z2klGjKTauA",
-    "channel": "HollyTube",
-    "thumbnail": "https://i.ytimg.com/vi/z2klGjKTauA/hqdefault.jpg",
-    "duration": 7659,
+    "id": "5uY-FuLoLlw",
+    "title": "Jackie Chan's KUNG FU NANNY Full Hollywood Movie | Comedy Action Movie Movie | Free English Movies",
+    "url": "https://www.youtube.com/watch?v=5uY-FuLoLlw",
+    "channel": "Star Entertainment Kids",
+    "thumbnail": "https://i.ytimg.com/vi/5uY-FuLoLlw/hqdefault.jpg",
+    "duration": 7254,
     "category": "hollywood_movies"
   },
   {
-    "id": "QmgX-m-qTe4",
-    "title": "The Long Journey | Hollywood English Full HD Movie | War | A Bond Forged in Combat and Brotherhood",
-    "url": "https://www.youtube.com/watch?v=QmgX-m-qTe4",
-    "channel": "Zovix – English",
-    "thumbnail": "https://i.ytimg.com/vi/QmgX-m-qTe4/hqdefault.jpg",
-    "duration": 7203,
+    "id": "lnG-VKDfKW4",
+    "title": "The Fallen Kingdom | Hollywood Epic Action Adventure | Latest Superhit Fantasy English Full Movie HD",
+    "url": "https://www.youtube.com/watch?v=lnG-VKDfKW4",
+    "channel": "Blue Orbit Media",
+    "thumbnail": "https://i.ytimg.com/vi/lnG-VKDfKW4/hqdefault.jpg",
+    "duration": 8537,
     "category": "hollywood_movies"
   },
   {
-    "id": "TV_KsfAq4ZA",
-    "title": "Rise of Valdros | Full English Action Adventure Movie | Hollywood Full HD Film | Epic Throne Battle",
-    "url": "https://www.youtube.com/watch?v=TV_KsfAq4ZA",
-    "channel": "Zovix – Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/TV_KsfAq4ZA/hqdefault.jpg",
-    "duration": 6049,
+    "id": "DnlaGzxLKW4",
+    "title": "Liam Neeson Premiere Movie 2025 | Full Action Hollywood Movie 2025 | Free English Movie Full HD",
+    "url": "https://www.youtube.com/watch?v=DnlaGzxLKW4",
+    "channel": "Broken Ebeez",
+    "thumbnail": "https://i.ytimg.com/vi/DnlaGzxLKW4/hqdefault.jpg",
+    "duration": 6613,
     "category": "hollywood_movies"
   },
   {
-    "id": "jzhOyRM4WKA",
-    "title": "Liam Neeson, Monica Bellucci & Guy Pearce In THE EXECUTIONER - New Hollywood Action Movie In English",
-    "url": "https://www.youtube.com/watch?v=jzhOyRM4WKA",
-    "channel": "Vid Evolution Action Movies",
-    "thumbnail": "https://i.ytimg.com/vi/jzhOyRM4WKA/hqdefault.jpg",
-    "duration": 6561,
+    "id": "MHEeF0ky9Yw",
+    "title": "THE SAVIOUR 5 - Jason Statham Full Action Thriller Movie In English | Hollywood Free English Movies",
+    "url": "https://www.youtube.com/watch?v=MHEeF0ky9Yw",
+    "channel": "Blockbuster English Movies",
+    "thumbnail": "https://i.ytimg.com/vi/MHEeF0ky9Yw/hqdefault.jpg",
+    "duration": 5166,
     "category": "hollywood_movies"
   },
   {
-    "id": "veIs3ojwqCg",
-    "title": "THE TIGRESS - Full Hollywood Action Thriller Movie | English Movie | Terry M, Greg J | Free Movies",
-    "url": "https://www.youtube.com/watch?v=veIs3ojwqCg",
+    "id": "W1D0puderfs",
+    "title": "CHASE - Hollywood Action Full Movie | Free Movies | English Movie",
+    "url": "https://www.youtube.com/watch?v=W1D0puderfs",
     "channel": "Majestic Movies",
-    "thumbnail": "https://i.ytimg.com/vi/veIs3ojwqCg/hqdefault.jpg",
-    "duration": 5381,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "RcFW9ml2caI",
-    "title": "The Wolf's Revenge | Full Hollywood Action Adventure Fantasy Movie | New English Blockbuster Film HD",
-    "url": "https://www.youtube.com/watch?v=RcFW9ml2caI",
-    "channel": "HollyTube",
-    "thumbnail": "https://i.ytimg.com/vi/RcFW9ml2caI/hqdefault.jpg",
-    "duration": 9051,
+    "thumbnail": "https://i.ytimg.com/vi/W1D0puderfs/hqdefault.jpg",
+    "duration": 5950,
     "category": "hollywood_movies"
   },
   {
@@ -342,102 +351,93 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "E8TvgaCFYsw",
-    "title": "THE SHRINE 🎬 Full Horror Movie 🎬 English 4K",
-    "url": "https://www.youtube.com/watch?v=E8TvgaCFYsw",
-    "channel": "4K HORROR Movies",
-    "thumbnail": "https://i.ytimg.com/vi/E8TvgaCFYsw/hqdefault.jpg",
-    "duration": 4306,
+    "id": "UgvbB08TiyY",
+    "title": "Rich Girl Forced to Get a Real Job | Drama Thriller Movie| Based On True Story| Lifetime",
+    "url": "https://www.youtube.com/watch?v=UgvbB08TiyY",
+    "channel": "Ip Sadykov04",
+    "thumbnail": "https://i.ytimg.com/vi/UgvbB08TiyY/hqdefault.jpg",
+    "duration": 4879,
     "category": "hollywood_movies"
   },
   {
-    "id": "nqPhh5Eq5S0",
-    "title": "War of the Kingdoms | Full Hollywood Medieval Action Adventure Movie | English Fantasy Epic HD",
-    "url": "https://www.youtube.com/watch?v=nqPhh5Eq5S0",
+    "id": "Xpm7URf-Jb8",
+    "title": "THE OUTSIDER - Hollywood English Movie | Blockbuster Jackie Chan Action Full Movies In English HD",
+    "url": "https://www.youtube.com/watch?v=Xpm7URf-Jb8",
+    "channel": "Blockbuster English Movies",
+    "thumbnail": "https://i.ytimg.com/vi/Xpm7URf-Jb8/hqdefault.jpg",
+    "duration": 6036,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "RcFW9ml2caI",
+    "title": "The Wolf's Revenge | Full Hollywood Action Adventure Fantasy Movie | New English Blockbuster Film HD",
+    "url": "https://www.youtube.com/watch?v=RcFW9ml2caI",
     "channel": "HollyTube",
-    "thumbnail": "https://i.ytimg.com/vi/nqPhh5Eq5S0/hqdefault.jpg",
-    "duration": 5779,
+    "thumbnail": "https://i.ytimg.com/vi/RcFW9ml2caI/hqdefault.jpg",
+    "duration": 9051,
     "category": "hollywood_movies"
   },
   {
-    "id": "eaWaaABNvIQ",
-    "title": "Action Film 🎬 Death Fighter 🎬Full Movie in English",
-    "url": "https://www.youtube.com/watch?v=eaWaaABNvIQ",
-    "channel": "Kinopower",
-    "thumbnail": "https://i.ytimg.com/vi/eaWaaABNvIQ/hqdefault.jpg",
-    "duration": 5270,
+    "id": "KN_5KsjjYpM",
+    "title": "Colombiana 2 (2026) Movie Zoe Saldana, Jason Statham, Cliff Curtis Hollywood Action movies HD 1080p",
+    "url": "https://www.youtube.com/watch?v=KN_5KsjjYpM",
+    "channel": "Tofan Movie Hit",
+    "thumbnail": "https://i.ytimg.com/vi/KN_5KsjjYpM/hqdefault.jpg",
+    "duration": 6161,
     "category": "hollywood_movies"
   },
   {
-    "id": "Fx2RKJculxc",
-    "title": "Street Velocity Hollywood Action Thriller Crime Movie | Full English HD Movie | Ultimate Heist Chase",
-    "url": "https://www.youtube.com/watch?v=Fx2RKJculxc",
-    "channel": "Titan Entertainment",
-    "thumbnail": "https://i.ytimg.com/vi/Fx2RKJculxc/hqdefault.jpg",
-    "duration": 4486,
+    "id": "9JXJjBv94HA",
+    "title": "🔥 SHOOTER (2007) Full Movie | Mark Wahlberg | Hollywood Action Thriller | Full HD",
+    "url": "https://www.youtube.com/watch?v=9JXJjBv94HA",
+    "channel": "SK CineVerse",
+    "thumbnail": "https://i.ytimg.com/vi/9JXJjBv94HA/hqdefault.jpg",
+    "duration": 7269,
     "category": "hollywood_movies"
   },
   {
-    "id": "J37FdDziLGc",
-    "title": "Edge of Ocean | Hollywood English Full HD Thriller Movie | Stranded at Sea Fighting to Survive Alone",
-    "url": "https://www.youtube.com/watch?v=J37FdDziLGc",
+    "id": "jrx9dfbFsGM",
+    "title": "Transmission | Hollywood English Full HD Movie, Action Thriller, The Ultimate Flight Survival Story",
+    "url": "https://www.youtube.com/watch?v=jrx9dfbFsGM",
     "channel": "Zovix – English",
-    "thumbnail": "https://i.ytimg.com/vi/J37FdDziLGc/hqdefault.jpg",
-    "duration": 4189,
+    "thumbnail": "https://i.ytimg.com/vi/jrx9dfbFsGM/hqdefault.jpg",
+    "duration": 5138,
     "category": "hollywood_movies"
   },
   {
-    "id": "ETlwr21rgak",
-    "title": "Jason Statham In TOXIC RUSH - Hollywood Free English Movie | Superhit Full Action Movie In English",
-    "url": "https://www.youtube.com/watch?v=ETlwr21rgak",
-    "channel": "Hollywood English Collection",
-    "thumbnail": "https://i.ytimg.com/vi/ETlwr21rgak/hqdefault.jpg",
-    "duration": 4825,
+    "id": "sRPo4tdIKlo",
+    "title": "CALL OF DUTY (2025) | English | Latest Hollywood Blockbuster Full Action Movie",
+    "url": "https://www.youtube.com/watch?v=sRPo4tdIKlo",
+    "channel": "Indo Overseas Films",
+    "thumbnail": "https://i.ytimg.com/vi/sRPo4tdIKlo/hqdefault.jpg",
+    "duration": 4705,
     "category": "hollywood_movies"
   },
   {
-    "id": "b5YoByrCq4c",
-    "title": "The Last Warhead | Action English Free HD Movie | 2026 | Hollywood Action Adventure Thriller Movie",
-    "url": "https://www.youtube.com/watch?v=b5YoByrCq4c",
-    "channel": "Bengali Overseas",
-    "thumbnail": "https://i.ytimg.com/vi/b5YoByrCq4c/hqdefault.jpg",
-    "duration": 5429,
+    "id": "YNrFFhp8i6I",
+    "title": "The BEST Movie you will Watch TODAY | FIRST LOVE | Full Movie 2026",
+    "url": "https://www.youtube.com/watch?v=YNrFFhp8i6I",
+    "channel": "MoviePlanet",
+    "thumbnail": "https://i.ytimg.com/vi/YNrFFhp8i6I/hqdefault.jpg",
+    "duration": 11299,
     "category": "hollywood_movies"
   },
   {
-    "id": "LZn_qMsWoBQ",
-    "title": "Forsaken Blade | Hollywood Full HD English Movie | Action Adventure Thriller Film | Powers & Sword",
-    "url": "https://www.youtube.com/watch?v=LZn_qMsWoBQ",
-    "channel": "Zovix Bengali",
-    "thumbnail": "https://i.ytimg.com/vi/LZn_qMsWoBQ/hqdefault.jpg",
-    "duration": 5995,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "It1XbF43_wQ",
-    "title": "TAKEN HOSTAGE Full Hollywood Action Adventure Movie With English Subtitles | Free Movies",
-    "url": "https://www.youtube.com/watch?v=It1XbF43_wQ",
-    "channel": "Majestic Movies",
-    "thumbnail": "https://i.ytimg.com/vi/It1XbF43_wQ/hqdefault.jpg",
-    "duration": 5259,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "BmhfWaM4zQo",
-    "title": "The Savage War | Hollywood English Full HD Movie | Post-Apocalyptic Sci-Fi Adventure of Survival",
-    "url": "https://www.youtube.com/watch?v=BmhfWaM4zQo",
+    "id": "U23hPYlWF2g",
+    "title": "Fire of Revenge | Hollywood English Full HD Movie | Epic Action Adventure | The Last Warrior Rises",
+    "url": "https://www.youtube.com/watch?v=U23hPYlWF2g",
     "channel": "HollyTube",
-    "thumbnail": "https://i.ytimg.com/vi/BmhfWaM4zQo/hqdefault.jpg",
-    "duration": 5686,
+    "thumbnail": "https://i.ytimg.com/vi/U23hPYlWF2g/hqdefault.jpg",
+    "duration": 9051,
     "category": "hollywood_movies"
   },
   {
-    "id": "jlbsUZPs5b8",
-    "title": "WOLF OF MEXICO - Full Hollywood Action Thriller Movie | English Movie | David, Jason | Free Movies",
-    "url": "https://www.youtube.com/watch?v=jlbsUZPs5b8",
-    "channel": "Majestic Movies",
-    "thumbnail": "https://i.ytimg.com/vi/jlbsUZPs5b8/hqdefault.jpg",
-    "duration": 5187,
+    "id": "yVEXeTWMyr4",
+    "title": "Submerged | Hollywood English Full HD Action Thriller Movie | Trapped Underwater in Deadly Disaster",
+    "url": "https://www.youtube.com/watch?v=yVEXeTWMyr4",
+    "channel": "Zovix – English",
+    "thumbnail": "https://i.ytimg.com/vi/yVEXeTWMyr4/hqdefault.jpg",
+    "duration": 4924,
     "category": "hollywood_movies"
   },
   {
@@ -459,6 +459,24 @@
     "category": "hollywood_movies"
   },
   {
+    "id": "C4XcEYLaU9M",
+    "title": "SIX GHOSTS | Hindi Dubbed | Ryan Reynolds | Mélanie Laurent | Hollywood Action Thriller Movie",
+    "url": "https://www.youtube.com/watch?v=C4XcEYLaU9M",
+    "channel": "Boba Movies",
+    "thumbnail": "https://i.ytimg.com/vi/C4XcEYLaU9M/hqdefault.jpg",
+    "duration": 7332,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "sw1DcthXkMo",
+    "title": "Rampage Full Movie in Hindi Dubbed 2026 |Latest Hollywood Scifi Action Adventure Full Movie in Hindi",
+    "url": "https://www.youtube.com/watch?v=sw1DcthXkMo",
+    "channel": "Starring Raghav Movies",
+    "thumbnail": "https://i.ytimg.com/vi/sw1DcthXkMo/hqdefault.jpg",
+    "duration": 5794,
+    "category": "hollywood_movies"
+  },
+  {
     "id": "iaBglaCCXg8",
     "title": "-70° ICE AGE - Full Hollywood Action Movie Hindi Dubbed | Sara, Ted | Action Adventure Sci-Fi Movie",
     "url": "https://www.youtube.com/watch?v=iaBglaCCXg8",
@@ -468,21 +486,12 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "cfyp8uKZPHM",
-    "title": "ESCAPE FROM PARADISE - Hollywood Movie Hindi Dubbed | Anna Loos, Bernhard | Hollywood Action Movie",
-    "url": "https://www.youtube.com/watch?v=cfyp8uKZPHM",
-    "channel": "Majestic Movies Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/cfyp8uKZPHM/hqdefault.jpg",
-    "duration": 5254,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "-ilqA8GzVfU",
-    "title": "One Man Against an Army | Hindi Dubbed Action Thriller | Full Movie | HD",
-    "url": "https://www.youtube.com/watch?v=-ilqA8GzVfU",
+    "id": "df4aHqHzXbM",
+    "title": "THE WORLD'S DEADLIEST ASSASSIN | Episodes 5-10 | HINDI DUBBED | Cineverse Movies",
+    "url": "https://www.youtube.com/watch?v=df4aHqHzXbM",
     "channel": "Cineverse Movies and 2 more",
-    "thumbnail": "https://i.ytimg.com/vi/-ilqA8GzVfU/hqdefault.jpg",
-    "duration": 5918,
+    "thumbnail": "https://i.ytimg.com/vi/df4aHqHzXbM/hqdefault.jpg",
+    "duration": 15181,
     "category": "hollywood_movies"
   },
   {
@@ -495,6 +504,24 @@
     "category": "hollywood_movies"
   },
   {
+    "id": "-ilqA8GzVfU",
+    "title": "One Man Against an Army | Hindi Dubbed Action Thriller | Full Movie | HD",
+    "url": "https://www.youtube.com/watch?v=-ilqA8GzVfU",
+    "channel": "Cineverse Movies and 2 more",
+    "thumbnail": "https://i.ytimg.com/vi/-ilqA8GzVfU/hqdefault.jpg",
+    "duration": 5918,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "N97z_4qvhNw",
+    "title": "The Last Mission (2026) | Hollywood Full Movie Hindi Dubbed | Commando Action Thriller | 4K Ultra HD",
+    "url": "https://www.youtube.com/watch?v=N97z_4qvhNw",
+    "channel": "Hollywood Hindi Dub",
+    "thumbnail": "https://i.ytimg.com/vi/N97z_4qvhNw/hqdefault.jpg",
+    "duration": 4846,
+    "category": "hollywood_movies"
+  },
+  {
     "id": "O1I2oDiabiE",
     "title": "DEATH WARRANT | Hollywood Blockbuster Action Full Movie Hindi Dubbed | Jason, Hu Chen, Bassem",
     "url": "https://www.youtube.com/watch?v=O1I2oDiabiE",
@@ -504,21 +531,12 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "VGWzvM3rkXs",
-    "title": "THE MONGOLS - Hollywood Movie Hindi Dubbed | T. Altanshagai, B. Amarcanihan | Hindi Action Movie",
-    "url": "https://www.youtube.com/watch?v=VGWzvM3rkXs",
-    "channel": "Dimension Pictures",
-    "thumbnail": "https://i.ytimg.com/vi/VGWzvM3rkXs/hqdefault.jpg",
-    "duration": 5262,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "C4XcEYLaU9M",
-    "title": "SIX GHOSTS | Hindi Dubbed | Ryan Reynolds | Mélanie Laurent | Hollywood Action Thriller Movie",
-    "url": "https://www.youtube.com/watch?v=C4XcEYLaU9M",
-    "channel": "Boba Movies",
-    "thumbnail": "https://i.ytimg.com/vi/C4XcEYLaU9M/hqdefault.jpg",
-    "duration": 7332,
+    "id": "8eHCaytSUtY",
+    "title": " Avengers Doomsday : Hindi dubbed HD 2026 #avengersdoomsday  #hindidubbed ",
+    "url": "https://www.youtube.com/watch?v=8eHCaytSUtY",
+    "channel": "Az1295 Superheroes",
+    "thumbnail": "https://i.ytimg.com/vi/8eHCaytSUtY/hqdefault.jpg",
+    "duration": 11814,
     "category": "hollywood_movies"
   },
   {
@@ -540,39 +558,21 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "v8Po_2C4Mz8",
-    "title": "PARIS AFFAIR - Full Hollywood Movie Hindi Dubbed | Louis, Lily-Rose | Hindi Romantic Comedy Movie",
-    "url": "https://www.youtube.com/watch?v=v8Po_2C4Mz8",
+    "id": "cfyp8uKZPHM",
+    "title": "ESCAPE FROM PARADISE - Hollywood Movie Hindi Dubbed | Anna Loos, Bernhard | Hollywood Action Movie",
+    "url": "https://www.youtube.com/watch?v=cfyp8uKZPHM",
     "channel": "Majestic Movies Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/v8Po_2C4Mz8/hqdefault.jpg",
-    "duration": 4438,
+    "thumbnail": "https://i.ytimg.com/vi/cfyp8uKZPHM/hqdefault.jpg",
+    "duration": 5254,
     "category": "hollywood_movies"
   },
   {
-    "id": "sw1DcthXkMo",
-    "title": "Rampage Full Movie in Hindi Dubbed 2026 |Latest Hollywood Scifi Action Adventure Full Movie in Hindi",
-    "url": "https://www.youtube.com/watch?v=sw1DcthXkMo",
-    "channel": "Starring Raghav Movies",
-    "thumbnail": "https://i.ytimg.com/vi/sw1DcthXkMo/hqdefault.jpg",
-    "duration": 5794,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "df4aHqHzXbM",
-    "title": "THE WORLD'S DEADLIEST ASSASSIN | Episodes 5-10 | HINDI DUBBED | Cineverse Movies",
-    "url": "https://www.youtube.com/watch?v=df4aHqHzXbM",
-    "channel": "Cineverse Movies and 2 more",
-    "thumbnail": "https://i.ytimg.com/vi/df4aHqHzXbM/hqdefault.jpg",
-    "duration": 15181,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "8eHCaytSUtY",
-    "title": " Avengers Doomsday : Hindi dubbed HD 2026 #avengersdoomsday  #hindidubbed ",
-    "url": "https://www.youtube.com/watch?v=8eHCaytSUtY",
-    "channel": "Az1295 Superheroes",
-    "thumbnail": "https://i.ytimg.com/vi/8eHCaytSUtY/hqdefault.jpg",
-    "duration": 11814,
+    "id": "VGWzvM3rkXs",
+    "title": "THE MONGOLS - Hollywood Movie Hindi Dubbed | T. Altanshagai, B. Amarcanihan | Hindi Action Movie",
+    "url": "https://www.youtube.com/watch?v=VGWzvM3rkXs",
+    "channel": "Dimension Pictures",
+    "thumbnail": "https://i.ytimg.com/vi/VGWzvM3rkXs/hqdefault.jpg",
+    "duration": 5262,
     "category": "hollywood_movies"
   },
   {
@@ -585,12 +585,21 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "cvTKVPBhvXw",
-    "title": "Kishkindhapuri (2026) South Hindi Dubbed Crime Thriller Movie | Anupama Parameswaran, Bellamkonda",
-    "url": "https://www.youtube.com/watch?v=cvTKVPBhvXw",
-    "channel": "Eagle Home Entertainments",
-    "thumbnail": "https://i.ytimg.com/vi/cvTKVPBhvXw/hqdefault.jpg",
-    "duration": 7481,
+    "id": "Hapt3WqKUZ0",
+    "title": "Thor: Ragnarok (2017) Full Movie in Hindi Dubbed | Thor | Hela | Hollywood Action Adventure Movie",
+    "url": "https://www.youtube.com/watch?v=Hapt3WqKUZ0",
+    "channel": "movie zone 20M",
+    "thumbnail": "https://i.ytimg.com/vi/Hapt3WqKUZ0/hqdefault.jpg",
+    "duration": 7831,
+    "category": "hollywood_movies"
+  },
+  {
+    "id": "BD7Chi3LASo",
+    "title": "G-Force (2009) Full Movie Hindi Dubbed | Action Comedy Adventure | Hollywood Movie Hindi",
+    "url": "https://www.youtube.com/watch?v=BD7Chi3LASo",
+    "channel": "SCARY_MOVIES_90",
+    "thumbnail": "https://i.ytimg.com/vi/BD7Chi3LASo/hqdefault.jpg",
+    "duration": 4811,
     "category": "hollywood_movies"
   },
   {
@@ -603,21 +612,12 @@
     "category": "hollywood_movies"
   },
   {
-    "id": "mm_iJnNM1nM",
-    "title": "2035 ICE BLAST - Full Hollywood Movie Hindi Dubbed | Dana B, Joe C | Action Adventure Sci-fi Movie",
-    "url": "https://www.youtube.com/watch?v=mm_iJnNM1nM",
-    "channel": "Majestic Movies Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/mm_iJnNM1nM/hqdefault.jpg",
-    "duration": 4814,
-    "category": "hollywood_movies"
-  },
-  {
-    "id": "E5yyemjIS7Y",
-    "title": "Rise of AI (2026) Full Movie Hindi Dubbed | Sci-Fi Action Thriller | Hollywood Movie HD | War Movie",
-    "url": "https://www.youtube.com/watch?v=E5yyemjIS7Y",
-    "channel": "Hollywood Hindi Dub",
-    "thumbnail": "https://i.ytimg.com/vi/E5yyemjIS7Y/hqdefault.jpg",
-    "duration": 4884,
+    "id": "uBe7VOtgjl8",
+    "title": "Jab Aik Shakhs Ki Ghalti Ne Kai Duniyaon Ke Khatarnak Dushmanon Ko Aik Hi Duniya Mein La Khara Kiya!",
+    "url": "https://www.youtube.com/watch?v=uBe7VOtgjl8",
+    "channel": "CinemoraMoviesHQ",
+    "thumbnail": "https://i.ytimg.com/vi/uBe7VOtgjl8/hqdefault.jpg",
+    "duration": 8885,
     "category": "hollywood_movies"
   }
 ]
