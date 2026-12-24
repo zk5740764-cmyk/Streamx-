@@ -1,7 +1,16 @@
 [
   {
+    "id": "vKhEwAI9WzY",
+    "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
+    "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY",
+    "channel": "Gamer Robot",
+    "thumbnail": "https://i.ytimg.com/vi/vKhEwAI9WzY/hqdefault.jpg",
+    "duration": 924,
+    "category": "gaming"
+  },
+  {
     "id": "KQ7JhWzwF1U",
-    "title": "The Good, the Bad and the Ugly of Gaming in 2026",
+    "title": "2026 in Gaming: The Good, the Bad & the Ugly",
     "url": "https://www.youtube.com/watch?v=KQ7JhWzwF1U",
     "channel": "GmanLives",
     "thumbnail": "https://i.ytimg.com/vi/KQ7JhWzwF1U/hqdefault.jpg",
@@ -18,57 +27,30 @@
     "category": "gaming"
   },
   {
-    "id": "StgSnwAMdoc",
-    "title": "My TOP 10 Favorite Games of 2026",
-    "url": "https://www.youtube.com/watch?v=StgSnwAMdoc",
-    "channel": "Force Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/StgSnwAMdoc/hqdefault.jpg",
-    "duration": 1439,
+    "id": "cNB9CcrSBd0",
+    "title": "GameSpot's Top 10 Games of 2026",
+    "url": "https://www.youtube.com/watch?v=cNB9CcrSBd0",
+    "channel": "GameSpot",
+    "thumbnail": "https://i.ytimg.com/vi/cNB9CcrSBd0/hqdefault.jpg",
+    "duration": 1460,
     "category": "gaming"
   },
   {
-    "id": "iArDzz2IujQ",
-    "title": "20 MOST Disappointing Games of 2026",
-    "url": "https://www.youtube.com/watch?v=iArDzz2IujQ",
-    "channel": "gameranx",
-    "thumbnail": "https://i.ytimg.com/vi/iArDzz2IujQ/hqdefault.jpg",
-    "duration": 1982,
+    "id": "1dubTv_G9No",
+    "title": "15 Most BRUTALLY ADDICTIVE Games of 2026 You Definitely Need To Play",
+    "url": "https://www.youtube.com/watch?v=1dubTv_G9No",
+    "channel": "GamingBolt",
+    "thumbnail": "https://i.ytimg.com/vi/1dubTv_G9No/hqdefault.jpg",
+    "duration": 561,
     "category": "gaming"
   },
   {
-    "id": "1MZF9Lmqb2I",
-    "title": "My Top 10 Video Games of 2026",
-    "url": "https://www.youtube.com/watch?v=1MZF9Lmqb2I",
-    "channel": "Jason Schreier",
-    "thumbnail": "https://i.ytimg.com/vi/1MZF9Lmqb2I/hqdefault.jpg",
-    "duration": 1200,
-    "category": "gaming"
-  },
-  {
-    "id": "1U8P07aMVzU",
-    "title": "If I Started a Gaming Channel in 2026, I'd Do This",
-    "url": "https://www.youtube.com/watch?v=1U8P07aMVzU",
-    "channel": "vidIQ and Austin John Plays",
-    "thumbnail": "https://i.ytimg.com/vi/1U8P07aMVzU/hqdefault.jpg",
-    "duration": 654,
-    "category": "gaming"
-  },
-  {
-    "id": "DEZqBzuZarQ",
-    "title": "The Ten-ish Best Games of 2026",
-    "url": "https://www.youtube.com/watch?v=DEZqBzuZarQ",
-    "channel": "Jacob Geller",
-    "thumbnail": "https://i.ytimg.com/vi/DEZqBzuZarQ/hqdefault.jpg",
-    "duration": 1854,
-    "category": "gaming"
-  },
-  {
-    "id": "LSKR1NUtAM4",
-    "title": "$100 Every Second You Survive 6 Stars",
-    "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4",
-    "channel": "MrBeast Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/LSKR1NUtAM4/hqdefault.jpg",
-    "duration": 900,
+    "id": "zaHMVZ9e5A0",
+    "title": "2026 Was The WORST Year in Gaming History",
+    "url": "https://www.youtube.com/watch?v=zaHMVZ9e5A0",
+    "channel": "Just Play Old Games",
+    "thumbnail": "https://i.ytimg.com/vi/zaHMVZ9e5A0/hqdefault.jpg",
+    "duration": 790,
     "category": "gaming"
   },
   {
@@ -81,12 +63,102 @@
     "category": "gaming"
   },
   {
-    "id": "trT5jT-nGJo",
-    "title": "The State of Retro Gaming in 2026...",
-    "url": "https://www.youtube.com/watch?v=trT5jT-nGJo",
-    "channel": "Modern Vintage Gamer",
-    "thumbnail": "https://i.ytimg.com/vi/trT5jT-nGJo/hqdefault.jpg",
-    "duration": 859,
+    "id": "GQoZzEX_tFg",
+    "title": "BEST GAMES 2026 - Happy Console Gamer",
+    "url": "https://www.youtube.com/watch?v=GQoZzEX_tFg",
+    "channel": "HappyConsoleGamer",
+    "thumbnail": "https://i.ytimg.com/vi/GQoZzEX_tFg/hqdefault.jpg",
+    "duration": 1211,
+    "category": "gaming"
+  },
+  {
+    "id": "iArDzz2IujQ",
+    "title": "20 MOST Disappointing Games of 2026",
+    "url": "https://www.youtube.com/watch?v=iArDzz2IujQ",
+    "channel": "gameranx",
+    "thumbnail": "https://i.ytimg.com/vi/iArDzz2IujQ/hqdefault.jpg",
+    "duration": 1982,
+    "category": "gaming"
+  },
+  {
+    "id": "ljiAQb9m5io",
+    "title": "My Favorite Moments Of Gaming In 2026",
+    "url": "https://www.youtube.com/watch?v=ljiAQb9m5io",
+    "channel": "Mortismal Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/ljiAQb9m5io/hqdefault.jpg",
+    "duration": 835,
+    "category": "gaming"
+  },
+  {
+    "id": "DEZqBzuZarQ",
+    "title": "The Ten-ish Best Games of 2026",
+    "url": "https://www.youtube.com/watch?v=DEZqBzuZarQ",
+    "channel": "Jacob Geller",
+    "thumbnail": "https://i.ytimg.com/vi/DEZqBzuZarQ/hqdefault.jpg",
+    "duration": 1854,
+    "category": "gaming"
+  },
+  {
+    "id": "samdMIiwfaU",
+    "title": "The 10 Best Quest VR Games You Should Be Playing In 2026!",
+    "url": "https://www.youtube.com/watch?v=samdMIiwfaU",
+    "channel": "Rhys Da King VR",
+    "thumbnail": "https://i.ytimg.com/vi/samdMIiwfaU/hqdefault.jpg",
+    "duration": 538,
+    "category": "gaming"
+  },
+  {
+    "id": "StgSnwAMdoc",
+    "title": "My TOP 10 Favorite Games of 2026",
+    "url": "https://www.youtube.com/watch?v=StgSnwAMdoc",
+    "channel": "Force Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/StgSnwAMdoc/hqdefault.jpg",
+    "duration": 1439,
+    "category": "gaming"
+  },
+  {
+    "id": "G67O4frD6pY",
+    "title": "I Played Over 100 VR Games in 2026. These Were The Best",
+    "url": "https://www.youtube.com/watch?v=G67O4frD6pY",
+    "channel": "Gamertag VR",
+    "thumbnail": "https://i.ytimg.com/vi/G67O4frD6pY/hqdefault.jpg",
+    "duration": 774,
+    "category": "gaming"
+  },
+  {
+    "id": "LSKR1NUtAM4",
+    "title": "$100 Every Second You Survive 6 Stars",
+    "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4",
+    "channel": "MrBeast Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/LSKR1NUtAM4/hqdefault.jpg",
+    "duration": 900,
+    "category": "gaming"
+  },
+  {
+    "id": "1U8P07aMVzU",
+    "title": "If I Started a Gaming Channel in 2026, I'd Do This",
+    "url": "https://www.youtube.com/watch?v=1U8P07aMVzU",
+    "channel": "vidIQ and Austin John Plays",
+    "thumbnail": "https://i.ytimg.com/vi/1U8P07aMVzU/hqdefault.jpg",
+    "duration": 654,
+    "category": "gaming"
+  },
+  {
+    "id": "1MZF9Lmqb2I",
+    "title": "My Top 10 Video Games of 2026",
+    "url": "https://www.youtube.com/watch?v=1MZF9Lmqb2I",
+    "channel": "Jason Schreier",
+    "thumbnail": "https://i.ytimg.com/vi/1MZF9Lmqb2I/hqdefault.jpg",
+    "duration": 1200,
+    "category": "gaming"
+  },
+  {
+    "id": "NE_wLPHhCcE",
+    "title": "Seattle Seahawks vs Philadelphia Eagles Game Highlights | 2026 NFL Season Week 15",
+    "url": "https://www.youtube.com/watch?v=NE_wLPHhCcE",
+    "channel": "NFL",
+    "thumbnail": "https://i.ytimg.com/vi/NE_wLPHhCcE/hqdefault.jpg",
+    "duration": 975,
     "category": "gaming"
   },
   {
@@ -108,150 +180,6 @@
     "category": "gaming"
   },
   {
-    "id": "ARkxp207nXk",
-    "title": "Sheru Bhai vs Pro Player 😱 Collection Versus 😈 कौन जीतेगा 🔥 Garena Free Fire 🔥",
-    "url": "https://www.youtube.com/watch?v=ARkxp207nXk",
-    "channel": "Y GAMING",
-    "thumbnail": "https://i.ytimg.com/vi/ARkxp207nXk/hqdefault.jpg",
-    "duration": 1044,
-    "category": "gaming"
-  },
-  {
-    "id": "9-_A3-oYIzM",
-    "title": "10 Video Game Things That DIED in 2026",
-    "url": "https://www.youtube.com/watch?v=9-_A3-oYIzM",
-    "channel": "gameranx",
-    "thumbnail": "https://i.ytimg.com/vi/9-_A3-oYIzM/hqdefault.jpg",
-    "duration": 881,
-    "category": "gaming"
-  },
-  {
-    "id": "gfhjFdF7fMI",
-    "title": "Cyberpunk 2077 is a COMPLETELY DIFFERENT GAME in 2026",
-    "url": "https://www.youtube.com/watch?v=gfhjFdF7fMI",
-    "channel": "gameranx",
-    "thumbnail": "https://i.ytimg.com/vi/gfhjFdF7fMI/hqdefault.jpg",
-    "duration": 1025,
-    "category": "gaming"
-  },
-  {
-    "id": "_xaVK1t8-iM",
-    "title": "The Simpsons Hit & Run (2027) - Official Announcement Trailer | The Game Awards 2026",
-    "url": "https://www.youtube.com/watch?v=_xaVK1t8-iM",
-    "channel": "IGN",
-    "thumbnail": "https://i.ytimg.com/vi/_xaVK1t8-iM/hqdefault.jpg",
-    "duration": 151,
-    "category": "gaming"
-  },
-  {
-    "id": "i72rQaXJ91k",
-    "title": "I made 100+ gaming videos. This is what I learned...",
-    "url": "https://www.youtube.com/watch?v=i72rQaXJ91k",
-    "channel": "finzar",
-    "thumbnail": "https://i.ytimg.com/vi/i72rQaXJ91k/hqdefault.jpg",
-    "duration": 577,
-    "category": "gaming"
-  },
-  {
-    "id": "riE0M_XOEgw",
-    "title": "Granny Live Gaming|Granwny Gameplay video live|Horror Escape Game",
-    "url": "https://www.youtube.com/watch?v=riE0M_XOEgw",
-    "channel": "Sonia x Gaming ",
-    "thumbnail": "https://i.ytimg.com/vi/riE0M_XOEgw/hqdefault.jpg",
-    "duration": 5825,
-    "category": "gaming"
-  },
-  {
-    "id": "lPjdzOs8Evk",
-    "title": "The World Competes for $5,000,000",
-    "url": "https://www.youtube.com/watch?v=lPjdzOs8Evk",
-    "channel": "MrBeast 2 and MrBeast",
-    "thumbnail": "https://i.ytimg.com/vi/lPjdzOs8Evk/hqdefault.jpg",
-    "duration": 2139,
-    "category": "gaming"
-  },
-  {
-    "id": "NE_wLPHhCcE",
-    "title": "Seattle Seahawks vs Philadelphia Eagles Game Highlights | 2026 NFL Season Week 15",
-    "url": "https://www.youtube.com/watch?v=NE_wLPHhCcE",
-    "channel": "NFL",
-    "thumbnail": "https://i.ytimg.com/vi/NE_wLPHhCcE/hqdefault.jpg",
-    "duration": 975,
-    "category": "gaming"
-  },
-  {
-    "id": "zaHMVZ9e5A0",
-    "title": "2026 Was The WORST Year in Gaming History",
-    "url": "https://www.youtube.com/watch?v=zaHMVZ9e5A0",
-    "channel": "Just Play Old Games",
-    "thumbnail": "https://i.ytimg.com/vi/zaHMVZ9e5A0/hqdefault.jpg",
-    "duration": 790,
-    "category": "gaming"
-  },
-  {
-    "id": "Hsgonmth8OE",
-    "title": "Your TOP 10 Nintendo Switch and Switch 2 Games of 2026 | 12 Days Of SwitchUp 2026 Day 11!",
-    "url": "https://www.youtube.com/watch?v=Hsgonmth8OE",
-    "channel": "SwitchUp",
-    "thumbnail": "https://i.ytimg.com/vi/Hsgonmth8OE/hqdefault.jpg",
-    "duration": 1400,
-    "category": "gaming"
-  },
-  {
-    "id": "CWcJd8CJ6Dg",
-    "title": "80 Kills😱 IN 2 GAME MY NEW YEAR BEST GROZA GAMEPLAY w/ HA*KER SKINS in NEW SEASON🔥 Pubg Mobile",
-    "url": "https://www.youtube.com/watch?v=CWcJd8CJ6Dg",
-    "channel": "Dayless PUBG",
-    "thumbnail": "https://i.ytimg.com/vi/CWcJd8CJ6Dg/hqdefault.jpg",
-    "duration": 1799,
-    "category": "gaming"
-  },
-  {
-    "id": "xceBb_U3ZyA",
-    "title": "Extreme Wipeout Challenge!",
-    "url": "https://www.youtube.com/watch?v=xceBb_U3ZyA",
-    "channel": "Stay Wild",
-    "thumbnail": "https://i.ytimg.com/vi/xceBb_U3ZyA/hqdefault.jpg",
-    "duration": 1313,
-    "category": "gaming"
-  },
-  {
-    "id": "yRPvVAcCiQ4",
-    "title": "i finally revealed my gaming setup..",
-    "url": "https://www.youtube.com/watch?v=yRPvVAcCiQ4",
-    "channel": "IBella",
-    "thumbnail": "https://i.ytimg.com/vi/yRPvVAcCiQ4/hqdefault.jpg",
-    "duration": 1506,
-    "category": "gaming"
-  },
-  {
-    "id": "ZDeaO8OvjSk",
-    "title": "I Challenged 4 Tech YouTubers to Build the Best $1000 Gaming PC [2026]",
-    "url": "https://www.youtube.com/watch?v=ZDeaO8OvjSk",
-    "channel": "Linus Tech Tips and 4 more",
-    "thumbnail": "https://i.ytimg.com/vi/ZDeaO8OvjSk/hqdefault.jpg",
-    "duration": 1851,
-    "category": "gaming"
-  },
-  {
-    "id": "zspgoJn3j8M",
-    "title": "It Takes Another Two - Official Reveal Trailer | The Game Awards 2026",
-    "url": "https://www.youtube.com/watch?v=zspgoJn3j8M",
-    "channel": "IGN",
-    "thumbnail": "https://i.ytimg.com/vi/zspgoJn3j8M/hqdefault.jpg",
-    "duration": 62,
-    "category": "gaming"
-  },
-  {
-    "id": "HVDLlG9KJ3w",
-    "title": "Sheru Bhai Bundle Giveaway #live #freefire #tondegamer",
-    "url": "https://www.youtube.com/watch?v=HVDLlG9KJ3w",
-    "channel": "Tonde Gamer",
-    "thumbnail": "https://i.ytimg.com/vi/HVDLlG9KJ3w/hqdefault.jpg",
-    "duration": 0,
-    "category": "gaming"
-  },
-  {
     "id": "Aj_GgXbnMik",
     "title": "Top 0009 vs Y GAMING 😱 New Legendary Bundle 😍 No Internet Prank 😈 Garena Free Fire 🔥",
     "url": "https://www.youtube.com/watch?v=Aj_GgXbnMik",
@@ -261,48 +189,12 @@
     "category": "gaming"
   },
   {
-    "id": "VvaK2x2V4zM",
-    "title": "2026's Biggest Retro Convention! Midwest Gaming Classic",
-    "url": "https://www.youtube.com/watch?v=VvaK2x2V4zM",
-    "channel": "LGR",
-    "thumbnail": "https://i.ytimg.com/vi/VvaK2x2V4zM/hqdefault.jpg",
-    "duration": 1048,
-    "category": "gaming"
-  },
-  {
-    "id": "GhnCQ9EsYSE",
-    "title": "MY FIRST DAY OF TRAINING IN FOOTBALL GAME",
-    "url": "https://www.youtube.com/watch?v=GhnCQ9EsYSE",
-    "channel": "Techno Gamerz",
-    "thumbnail": "https://i.ytimg.com/vi/GhnCQ9EsYSE/hqdefault.jpg",
-    "duration": 2322,
-    "category": "gaming"
-  },
-  {
-    "id": "LLejfBSnKPk",
-    "title": "Gaming Setup / Room Tour! - 2026 - Ultimate Small Room Setup!",
-    "url": "https://www.youtube.com/watch?v=LLejfBSnKPk",
-    "channel": "ScorpioTech",
-    "thumbnail": "https://i.ytimg.com/vi/LLejfBSnKPk/hqdefault.jpg",
-    "duration": 1240,
-    "category": "gaming"
-  },
-  {
-    "id": "casgaAIJcSs",
-    "title": "The Weeknd, Michael McDonald, Justice “My Only Vice” & “Starting From Zero” GTAVI - The Game Awards",
-    "url": "https://www.youtube.com/watch?v=casgaAIJcSs",
-    "channel": "The Weeknd and 4 more",
-    "thumbnail": "https://i.ytimg.com/vi/casgaAIJcSs/hqdefault.jpg",
-    "duration": 339,
-    "category": "gaming"
-  },
-  {
-    "id": "6hsBs67hwDk",
-    "title": "How to Build (and Upgrade) a $500 Gaming PC in 2026",
-    "url": "https://www.youtube.com/watch?v=6hsBs67hwDk",
-    "channel": "Zach's Tech Turf",
-    "thumbnail": "https://i.ytimg.com/vi/6hsBs67hwDk/hqdefault.jpg",
-    "duration": 1093,
+    "id": "NhyX_-iove8",
+    "title": "This Is The Most UNDERRATED Game of 2026",
+    "url": "https://www.youtube.com/watch?v=NhyX_-iove8",
+    "channel": "GamingBolt",
+    "thumbnail": "https://i.ytimg.com/vi/NhyX_-iove8/hqdefault.jpg",
+    "duration": 567,
     "category": "gaming"
   },
   {
@@ -315,129 +207,12 @@
     "category": "gaming"
   },
   {
-    "id": "-ekexJrMGok",
-    "title": "I JOINED GAMES THAT NOBODY PLAYS ANYMORE IN ROBLOX !!",
-    "url": "https://www.youtube.com/watch?v=-ekexJrMGok",
-    "channel": "Shivang Mini",
-    "thumbnail": "https://i.ytimg.com/vi/-ekexJrMGok/hqdefault.jpg",
-    "duration": 1177,
-    "category": "gaming"
-  },
-  {
-    "id": "jCJIjEkGbNo",
-    "title": "I ENTERED THE TOWER OF NIGHTMARES… AND THIS MONSTER FOUND ME! | ROBLOX",
-    "url": "https://www.youtube.com/watch?v=jCJIjEkGbNo",
-    "channel": "Gaming Engineer",
-    "thumbnail": "https://i.ytimg.com/vi/jCJIjEkGbNo/hqdefault.jpg",
-    "duration": 1300,
-    "category": "gaming"
-  },
-  {
-    "id": "HMMk3sKxDc4",
-    "title": "WILL I GET THE 0001 BUNDLE?",
-    "url": "https://www.youtube.com/watch?v=HMMk3sKxDc4",
-    "channel": "SATVIK",
-    "thumbnail": "https://i.ytimg.com/vi/HMMk3sKxDc4/hqdefault.jpg",
-    "duration": 2524,
-    "category": "gaming"
-  },
-  {
-    "id": "c3ZTkL1XTfw",
-    "title": "Atlanta Falcons vs Washington Commanders Game Highlights | 2026 NFL Season Week 15",
-    "url": "https://www.youtube.com/watch?v=c3ZTkL1XTfw",
-    "channel": "NFL",
-    "thumbnail": "https://i.ytimg.com/vi/c3ZTkL1XTfw/hqdefault.jpg",
-    "duration": 842,
-    "category": "gaming"
-  },
-  {
-    "id": "_cm_9FguTPc",
-    "title": "TOP 10 NEW ANDROID GAMES IN DECEMBER 2026 🔥 | HIGH GRAPHICS",
-    "url": "https://www.youtube.com/watch?v=_cm_9FguTPc",
-    "channel": "Android World",
-    "thumbnail": "https://i.ytimg.com/vi/_cm_9FguTPc/hqdefault.jpg",
-    "duration": 576,
-    "category": "gaming"
-  },
-  {
-    "id": "U_aXJ69MUIQ",
-    "title": "Claim FREE Steam Games on Lenovo 🎁 Complete Tutorial (2026)",
-    "url": "https://www.youtube.com/watch?v=U_aXJ69MUIQ",
-    "channel": "Duggal Badmos",
-    "thumbnail": "https://i.ytimg.com/vi/U_aXJ69MUIQ/hqdefault.jpg",
-    "duration": 112,
-    "category": "gaming"
-  },
-  {
-    "id": "d_SnBmcg9_8",
-    "title": "ADLEY ELF ESCAPE from SCHOOL!!  Niko Pranks the Teacher! Playing Family Roblox games for Christmas",
-    "url": "https://www.youtube.com/watch?v=d_SnBmcg9_8",
-    "channel": "G for Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/d_SnBmcg9_8/hqdefault.jpg",
-    "duration": 1593,
-    "category": "gaming"
-  },
-  {
-    "id": "mlFxxNsExJc",
-    "title": "Know My Name ft. True Damage (Official Music Video) | League of Legends Worlds 2026 Anthem",
-    "url": "https://www.youtube.com/watch?v=mlFxxNsExJc",
-    "channel": "League of Legends and 3 more",
-    "thumbnail": "https://i.ytimg.com/vi/mlFxxNsExJc/hqdefault.jpg",
-    "duration": 257,
-    "category": "gaming"
-  },
-  {
-    "id": "u1BDP3PrY24",
-    "title": "Cyberpunk 2077 Just Put The Gaming Industry On Notice",
-    "url": "https://www.youtube.com/watch?v=u1BDP3PrY24",
-    "channel": "Open World Games",
-    "thumbnail": "https://i.ytimg.com/vi/u1BDP3PrY24/hqdefault.jpg",
-    "duration": 1316,
-    "category": "gaming"
-  },
-  {
-    "id": "9wOPdhsRvsA",
-    "title": "ROBLOX THE HOB!",
-    "url": "https://www.youtube.com/watch?v=9wOPdhsRvsA",
-    "channel": "Foltyn",
-    "thumbnail": "https://i.ytimg.com/vi/9wOPdhsRvsA/hqdefault.jpg",
-    "duration": 1778,
-    "category": "gaming"
-  },
-  {
-    "id": "nWK5mRk0VSg",
-    "title": "2026 gaming is about to get crazy",
-    "url": "https://www.youtube.com/watch?v=nWK5mRk0VSg",
-    "channel": "Jake Baldino",
-    "thumbnail": "https://i.ytimg.com/vi/nWK5mRk0VSg/hqdefault.jpg",
-    "duration": 1362,
-    "category": "gaming"
-  },
-  {
-    "id": "7d861qafACU",
-    "title": "I Got Trapped on a Ghost Island",
-    "url": "https://www.youtube.com/watch?v=7d861qafACU",
-    "channel": "Live Insaan",
-    "thumbnail": "https://i.ytimg.com/vi/7d861qafACU/hqdefault.jpg",
-    "duration": 2517,
-    "category": "gaming"
-  },
-  {
-    "id": "32LZg7c1yFc",
-    "title": "Editing Gaming Videos in DaVinci Resolve - The Ultimate Beginner's Guide",
-    "url": "https://www.youtube.com/watch?v=32LZg7c1yFc",
-    "channel": "Casey Faris",
-    "thumbnail": "https://i.ytimg.com/vi/32LZg7c1yFc/hqdefault.jpg",
-    "duration": 2582,
-    "category": "gaming"
-  },
-  {
-    "id": "auZAhnvclGA",
-    "title": "CS Ranked Lo Preeti Ex Lover Dorikaduuu.. 💔😭|| @SRB_SCB_Is_Live || #frrefire #love #scb srb",
-    "url": "https://www.youtube.com/watch?v=auZAhnvclGA",
-    "channel": "SRB & SCB Is Live",
-    "thumbnail": "https://i.ytimg.com/vi/auZAhnvclGA/hqdefault.jpg",
-    "duration": 462,
+    "id": "5sdT_UvTdVE",
+    "title": "10 Most Underrated Games of 2026",
+    "url": "https://www.youtube.com/watch?v=5sdT_UvTdVE",
+    "channel": "WhatCulture Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/5sdT_UvTdVE/hqdefault.jpg",
+    "duration": 1428,
     "category": "gaming"
   },
   {
@@ -450,21 +225,237 @@
     "category": "gaming"
   },
   {
+    "id": "_aJ2nWMvlwo",
+    "title": "First Time Playing With My WIFE❤️",
+    "url": "https://www.youtube.com/watch?v=_aJ2nWMvlwo",
+    "channel": "Laka Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/_aJ2nWMvlwo/hqdefault.jpg",
+    "duration": 682,
+    "category": "gaming"
+  },
+  {
+    "id": "lPjdzOs8Evk",
+    "title": "The World Competes for $5,000,000",
+    "url": "https://www.youtube.com/watch?v=lPjdzOs8Evk",
+    "channel": "MrBeast 2 and MrBeast",
+    "thumbnail": "https://i.ytimg.com/vi/lPjdzOs8Evk/hqdefault.jpg",
+    "duration": 2139,
+    "category": "gaming"
+  },
+  {
+    "id": "xceBb_U3ZyA",
+    "title": "Last To Fall Wins $10,000!",
+    "url": "https://www.youtube.com/watch?v=xceBb_U3ZyA",
+    "channel": "Stay Wild",
+    "thumbnail": "https://i.ytimg.com/vi/xceBb_U3ZyA/hqdefault.jpg",
+    "duration": 1313,
+    "category": "gaming"
+  },
+  {
+    "id": "GhnCQ9EsYSE",
+    "title": "MY FIRST DAY OF TRAINING IN FOOTBALL GAME",
+    "url": "https://www.youtube.com/watch?v=GhnCQ9EsYSE",
+    "channel": "Techno Gamerz",
+    "thumbnail": "https://i.ytimg.com/vi/GhnCQ9EsYSE/hqdefault.jpg",
+    "duration": 2322,
+    "category": "gaming"
+  },
+  {
+    "id": "trT5jT-nGJo",
+    "title": "The State of Retro Gaming in 2026...",
+    "url": "https://www.youtube.com/watch?v=trT5jT-nGJo",
+    "channel": "Modern Vintage Gamer",
+    "thumbnail": "https://i.ytimg.com/vi/trT5jT-nGJo/hqdefault.jpg",
+    "duration": 859,
+    "category": "gaming"
+  },
+  {
+    "id": "9-_A3-oYIzM",
+    "title": "10 Video Game Things That DIED in 2026",
+    "url": "https://www.youtube.com/watch?v=9-_A3-oYIzM",
+    "channel": "gameranx",
+    "thumbnail": "https://i.ytimg.com/vi/9-_A3-oYIzM/hqdefault.jpg",
+    "duration": 881,
+    "category": "gaming"
+  },
+  {
+    "id": "i72rQaXJ91k",
+    "title": "I made 100+ gaming videos. This is what I learned...",
+    "url": "https://www.youtube.com/watch?v=i72rQaXJ91k",
+    "channel": "finzar",
+    "thumbnail": "https://i.ytimg.com/vi/i72rQaXJ91k/hqdefault.jpg",
+    "duration": 577,
+    "category": "gaming"
+  },
+  {
+    "id": "yRPvVAcCiQ4",
+    "title": "i finally revealed my gaming setup..",
+    "url": "https://www.youtube.com/watch?v=yRPvVAcCiQ4",
+    "channel": "IBella",
+    "thumbnail": "https://i.ytimg.com/vi/yRPvVAcCiQ4/hqdefault.jpg",
+    "duration": 1506,
+    "category": "gaming"
+  },
+  {
+    "id": "t8ShsJ9E9Uk",
+    "title": "Franklin Stole Every FBI Vehicle in GTA 5 | SHINCHAN and CHOP",
+    "url": "https://www.youtube.com/watch?v=t8ShsJ9E9Uk",
+    "channel": "HAMID-T GAMING",
+    "thumbnail": "https://i.ytimg.com/vi/t8ShsJ9E9Uk/hqdefault.jpg",
+    "duration": 2346,
+    "category": "gaming"
+  },
+  {
+    "id": "riE0M_XOEgw",
+    "title": "Granny Live Gaming|Granwny Gameplay video live|Horror Escape Game",
+    "url": "https://www.youtube.com/watch?v=riE0M_XOEgw",
+    "channel": "Sonia x Gaming ",
+    "thumbnail": "https://i.ytimg.com/vi/riE0M_XOEgw/hqdefault.jpg",
+    "duration": 5825,
+    "category": "gaming"
+  },
+  {
+    "id": "_xaVK1t8-iM",
+    "title": "The Simpsons Hit & Run (2027) - Official Announcement Trailer | The Game Awards 2026",
+    "url": "https://www.youtube.com/watch?v=_xaVK1t8-iM",
+    "channel": "IGN",
+    "thumbnail": "https://i.ytimg.com/vi/_xaVK1t8-iM/hqdefault.jpg",
+    "duration": 151,
+    "category": "gaming"
+  },
+  {
+    "id": "dpY_RgR95vw",
+    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
+    "url": "https://www.youtube.com/watch?v=dpY_RgR95vw",
+    "channel": "ProBoii",
+    "thumbnail": "https://i.ytimg.com/vi/dpY_RgR95vw/hqdefault.jpg",
+    "duration": 1972,
+    "category": "gaming"
+  },
+  {
+    "id": "yHGVnMap0FI",
+    "title": "Top 15 Best PC Games of 2026",
+    "url": "https://www.youtube.com/watch?v=yHGVnMap0FI",
+    "channel": "GamingBolt",
+    "thumbnail": "https://i.ytimg.com/vi/yHGVnMap0FI/hqdefault.jpg",
+    "duration": 571,
+    "category": "gaming"
+  },
+  {
+    "id": "EdUelsctDp4",
+    "title": "Adley's CRAZY BABY CHRiSTMAS on Roblox!!  Family Tree, Decorating, & Presents! Niko's fun new game",
+    "url": "https://www.youtube.com/watch?v=EdUelsctDp4",
+    "channel": "G for Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/EdUelsctDp4/hqdefault.jpg",
+    "duration": 1625,
+    "category": "gaming"
+  },
+  {
+    "id": "zspgoJn3j8M",
+    "title": "It Takes Another Two - Official Reveal Trailer | The Game Awards 2026",
+    "url": "https://www.youtube.com/watch?v=zspgoJn3j8M",
+    "channel": "IGN",
+    "thumbnail": "https://i.ytimg.com/vi/zspgoJn3j8M/hqdefault.jpg",
+    "duration": 62,
+    "category": "gaming"
+  },
+  {
+    "id": "bOt2FeqyA_U",
+    "title": "Driving Home Alone at Midnight was a Bad Idea (Ch13 Rest Stop Horror)",
+    "url": "https://www.youtube.com/watch?v=bOt2FeqyA_U",
+    "channel": "Live Insaan",
+    "thumbnail": "https://i.ytimg.com/vi/bOt2FeqyA_U/hqdefault.jpg",
+    "duration": 4084,
+    "category": "gaming"
+  },
+  {
+    "id": "iE-5yFbMae0",
+    "title": "Rich vs Poor 😭 Show me Emote 💔 देखो Kaise लिया Revenge 🤣 Garena Free Fire 🔥",
+    "url": "https://www.youtube.com/watch?v=iE-5yFbMae0",
+    "channel": "Y GAMING",
+    "thumbnail": "https://i.ytimg.com/vi/iE-5yFbMae0/hqdefault.jpg",
+    "duration": 713,
+    "category": "gaming"
+  },
+  {
+    "id": "ZDeaO8OvjSk",
+    "title": "I Challenged 4 Tech YouTubers to Build the Best $1000 Gaming PC [2026]",
+    "url": "https://www.youtube.com/watch?v=ZDeaO8OvjSk",
+    "channel": "Linus Tech Tips and 4 more",
+    "thumbnail": "https://i.ytimg.com/vi/ZDeaO8OvjSk/hqdefault.jpg",
+    "duration": 1851,
+    "category": "gaming"
+  },
+  {
+    "id": "azd_0D0nTrs",
+    "title": "12 Best-Reviewed Games You NEED to Play Before the Year Ends",
+    "url": "https://www.youtube.com/watch?v=azd_0D0nTrs",
+    "channel": "IGN",
+    "thumbnail": "https://i.ytimg.com/vi/azd_0D0nTrs/hqdefault.jpg",
+    "duration": 908,
+    "category": "gaming"
+  },
+  {
+    "id": "WwuXa539VFQ",
+    "title": "Opening My Dream Christmas Present!",
+    "url": "https://www.youtube.com/watch?v=WwuXa539VFQ",
+    "channel": "The Royalty Family",
+    "thumbnail": "https://i.ytimg.com/vi/WwuXa539VFQ/hqdefault.jpg",
+    "duration": 1260,
+    "category": "gaming"
+  },
+  {
+    "id": "Ra0Et3EUPqo",
+    "title": "I Played Most BAKWAS Games Ever",
+    "url": "https://www.youtube.com/watch?v=Ra0Et3EUPqo",
+    "channel": "Mythpat",
+    "thumbnail": "https://i.ytimg.com/vi/Ra0Et3EUPqo/hqdefault.jpg",
+    "duration": 1087,
+    "category": "gaming"
+  },
+  {
+    "id": "cf_DWy5F7oU",
+    "title": "Who Got No. 00001 in Indian & Bd Server 🤔 Review & Gameplay",
+    "url": "https://www.youtube.com/watch?v=cf_DWy5F7oU",
+    "channel": "Tonde Gamer",
+    "thumbnail": "https://i.ytimg.com/vi/cf_DWy5F7oU/hqdefault.jpg",
+    "duration": 1622,
+    "category": "gaming"
+  },
+  {
+    "id": "fDP-Qc5Z8Z8",
+    "title": "Steam Winter Sale 2026 Highlights",
+    "url": "https://www.youtube.com/watch?v=fDP-Qc5Z8Z8",
+    "channel": "Mortismal Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/fDP-Qc5Z8Z8/hqdefault.jpg",
+    "duration": 724,
+    "category": "gaming"
+  },
+  {
+    "id": "6hsBs67hwDk",
+    "title": "How to Build (and Upgrade) a $500 Gaming PC in 2026",
+    "url": "https://www.youtube.com/watch?v=6hsBs67hwDk",
+    "channel": "Zach's Tech Turf",
+    "thumbnail": "https://i.ytimg.com/vi/6hsBs67hwDk/hqdefault.jpg",
+    "duration": 1093,
+    "category": "gaming"
+  },
+  {
+    "id": "Du4gnGxkmtY",
+    "title": "10 BEST Nintendo Games of 2026",
+    "url": "https://www.youtube.com/watch?v=Du4gnGxkmtY",
+    "channel": "MojoPlays",
+    "thumbnail": "https://i.ytimg.com/vi/Du4gnGxkmtY/hqdefault.jpg",
+    "duration": 803,
+    "category": "gaming"
+  },
+  {
     "id": "li-D8etvYDs",
     "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 1 | 24 Aug 2026 | Teaser",
     "url": "https://www.youtube.com/watch?v=li-D8etvYDs",
     "channel": "SET India",
     "thumbnail": "https://i.ytimg.com/vi/li-D8etvYDs/hqdefault.jpg",
     "duration": 618,
-    "category": "gaming"
-  },
-  {
-    "id": "1XXJI5hyDx0",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 50 | 26 Oct 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=1XXJI5hyDx0",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/1XXJI5hyDx0/hqdefault.jpg",
-    "duration": 636,
     "category": "gaming"
   },
   {
@@ -477,12 +468,30 @@
     "category": "gaming"
   },
   {
-    "id": "QH-OEFKkuOk",
-    "title": "ALL NEW UPDATE 2026 CHEAT CODES in Indian Bike Driving 3D NEW UPDATE 2026",
-    "url": "https://www.youtube.com/watch?v=QH-OEFKkuOk",
-    "channel": "Vishu The Gamer",
-    "thumbnail": "https://i.ytimg.com/vi/QH-OEFKkuOk/hqdefault.jpg",
-    "duration": 626,
+    "id": "1XXJI5hyDx0",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 50 | 26 Oct 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=1XXJI5hyDx0",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/1XXJI5hyDx0/hqdefault.jpg",
+    "duration": 636,
+    "category": "gaming"
+  },
+  {
+    "id": "3o474hhwDHM",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 34 | 2 Oct 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=3o474hhwDHM",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/3o474hhwDHM/hqdefault.jpg",
+    "duration": 627,
+    "category": "gaming"
+  },
+  {
+    "id": "L3xqM7KwWKk",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 62 | 11 Nov 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=L3xqM7KwWKk",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/L3xqM7KwWKk/hqdefault.jpg",
+    "duration": 619,
     "category": "gaming"
   },
   {
@@ -495,11 +504,29 @@
     "category": "gaming"
   },
   {
-    "id": "L3xqM7KwWKk",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 62 | 11 Nov 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=L3xqM7KwWKk",
+    "id": "FzAIc9vtAjk",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 2 | 25 Aug 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=FzAIc9vtAjk",
     "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/L3xqM7KwWKk/hqdefault.jpg",
+    "thumbnail": "https://i.ytimg.com/vi/FzAIc9vtAjk/hqdefault.jpg",
+    "duration": 623,
+    "category": "gaming"
+  },
+  {
+    "id": "m62vsxJPpN4",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 19 | 13 Sep 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=m62vsxJPpN4",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/m62vsxJPpN4/hqdefault.jpg",
+    "duration": 624,
+    "category": "gaming"
+  },
+  {
+    "id": "M8Od3MM59lg",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 70 | 23 Nov 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=M8Od3MM59lg",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/M8Od3MM59lg/hqdefault.jpg",
     "duration": 619,
     "category": "gaming"
   },
@@ -513,174 +540,12 @@
     "category": "gaming"
   },
   {
-    "id": "3o474hhwDHM",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 34 | 2 Oct 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=3o474hhwDHM",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/3o474hhwDHM/hqdefault.jpg",
-    "duration": 627,
-    "category": "gaming"
-  },
-  {
-    "id": "FzAIc9vtAjk",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 2 | 25 Aug 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=FzAIc9vtAjk",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/FzAIc9vtAjk/hqdefault.jpg",
-    "duration": 623,
-    "category": "gaming"
-  },
-  {
-    "id": "ipn4Yb9e2GA",
-    "title": "DRIVING A HOMEMADE DIY LOCO (THE BEAST)",
-    "url": "https://www.youtube.com/watch?v=ipn4Yb9e2GA",
-    "channel": "Great Indian Gamiing",
-    "thumbnail": "https://i.ytimg.com/vi/ipn4Yb9e2GA/hqdefault.jpg",
-    "duration": 1991,
-    "category": "gaming"
-  },
-  {
-    "id": "xvA5C1X7Cfk",
-    "title": "Abhishek ने किया Harssh की नाक में दम |Indian Game Show With Bharti & Harssh|New Year Countdown 2027",
-    "url": "https://www.youtube.com/watch?v=xvA5C1X7Cfk",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/xvA5C1X7Cfk/hqdefault.jpg",
-    "duration": 2134,
-    "category": "gaming"
-  },
-  {
-    "id": "m62vsxJPpN4",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 19 | 13 Sep 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=m62vsxJPpN4",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/m62vsxJPpN4/hqdefault.jpg",
-    "duration": 624,
-    "category": "gaming"
-  },
-  {
-    "id": "CxCCZPCbD90",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 3 | 26 Aug 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=CxCCZPCbD90",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/CxCCZPCbD90/hqdefault.jpg",
-    "duration": 620,
-    "category": "gaming"
-  },
-  {
-    "id": "HZN_0_goVeg",
-    "title": "Jannat ने बोला Bharti को Bulldozer | Indian Game Show With Bharti & Harssh | New Year Countdown 2027",
-    "url": "https://www.youtube.com/watch?v=HZN_0_goVeg",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/HZN_0_goVeg/hqdefault.jpg",
-    "duration": 2424,
-    "category": "gaming"
-  },
-  {
-    "id": "Q-5pV3aTwPQ",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 36 | 7 Oct 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=Q-5pV3aTwPQ",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/Q-5pV3aTwPQ/hqdefault.jpg",
-    "duration": 626,
-    "category": "gaming"
-  },
-  {
-    "id": "iA1B_vn4xCs",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 14 | 8 Sep 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=iA1B_vn4xCs",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/iA1B_vn4xCs/hqdefault.jpg",
-    "duration": 626,
-    "category": "gaming"
-  },
-  {
-    "id": "aWha-pYI_vQ",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 41 | 13 Oct 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=aWha-pYI_vQ",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/aWha-pYI_vQ/hqdefault.jpg",
-    "duration": 621,
-    "category": "gaming"
-  },
-  {
-    "id": "1hwVUwOsUFI",
-    "title": "Jannat ने भेजा Abhishek को रिश्ता | Indian Game Show With Bharti & Harssh | New Year Countdown 2027",
-    "url": "https://www.youtube.com/watch?v=1hwVUwOsUFI",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/1hwVUwOsUFI/hqdefault.jpg",
-    "duration": 2458,
-    "category": "gaming"
-  },
-  {
-    "id": "OxoJ5jwSkjk",
-    "title": "TELANGANA VS MAHARASHTRA || SEMI FINAL MATCH KHELO INDIA YOUTH GAMES KABADDI TELANGANA ",
-    "url": "https://www.youtube.com/watch?v=OxoJ5jwSkjk",
-    "channel": "MKA SPORTS ",
-    "thumbnail": "https://i.ytimg.com/vi/OxoJ5jwSkjk/hqdefault.jpg",
-    "duration": 1555,
-    "category": "gaming"
-  },
-  {
-    "id": "ljN8DV9KfMI",
-    "title": "आखिर कैसे Pool में गिर पड़ी Bharti? |Indian Game Show With Bharti & Harssh | New Year Countdown 2027",
-    "url": "https://www.youtube.com/watch?v=ljN8DV9KfMI",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/ljN8DV9KfMI/hqdefault.jpg",
-    "duration": 2519,
-    "category": "gaming"
-  },
-  {
-    "id": "v7AXh7U8ESM",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 40 | 12 Oct 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=v7AXh7U8ESM",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/v7AXh7U8ESM/hqdefault.jpg",
-    "duration": 624,
-    "category": "gaming"
-  },
-  {
-    "id": "YOKTqyOTibQ",
-    "title": "The Indian Game Show - With Bharti & Harssh | Ep 65 | Coming Up Next | द इंडियन गेम शो",
-    "url": "https://www.youtube.com/watch?v=YOKTqyOTibQ",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/YOKTqyOTibQ/hqdefault.jpg",
-    "duration": 79,
-    "category": "gaming"
-  },
-  {
-    "id": "Qri4qCQVTCw",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 51 | 27 Oct 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=Qri4qCQVTCw",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/Qri4qCQVTCw/hqdefault.jpg",
-    "duration": 630,
-    "category": "gaming"
-  },
-  {
     "id": "ucutHcE75wM",
     "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 49 | 23 Oct 2026 | Teaser",
     "url": "https://www.youtube.com/watch?v=ucutHcE75wM",
     "channel": "SET India",
     "thumbnail": "https://i.ytimg.com/vi/ucutHcE75wM/hqdefault.jpg",
     "duration": 618,
-    "category": "gaming"
-  },
-  {
-    "id": "GR5aiONbGWs",
-    "title": "Indian Game Show With Bharti And Harssh | New Season | Watch Now On Sony Entertainment Television",
-    "url": "https://www.youtube.com/watch?v=GR5aiONbGWs",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/GR5aiONbGWs/hqdefault.jpg",
-    "duration": 946,
-    "category": "gaming"
-  },
-  {
-    "id": "IPvFx1la5X8",
-    "title": "I FINALLY MADE SOME PROFIT FROM FOREST",
-    "url": "https://www.youtube.com/watch?v=IPvFx1la5X8",
-    "channel": "Great Indian Gamiing",
-    "thumbnail": "https://i.ytimg.com/vi/IPvFx1la5X8/hqdefault.jpg",
-    "duration": 1640,
     "category": "gaming"
   },
   {
@@ -693,6 +558,105 @@
     "category": "gaming"
   },
   {
+    "id": "QH-OEFKkuOk",
+    "title": "ALL NEW UPDATE 2026 CHEAT CODES in Indian Bike Driving 3D NEW UPDATE 2026",
+    "url": "https://www.youtube.com/watch?v=QH-OEFKkuOk",
+    "channel": "Vishu The Gamer",
+    "thumbnail": "https://i.ytimg.com/vi/QH-OEFKkuOk/hqdefault.jpg",
+    "duration": 626,
+    "category": "gaming"
+  },
+  {
+    "id": "1hwVUwOsUFI",
+    "title": "Jannat ने भेजा Abhishek को रिश्ता | Indian Game Show With Bharti & Harssh | New Year Countdown 2027",
+    "url": "https://www.youtube.com/watch?v=1hwVUwOsUFI",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/1hwVUwOsUFI/hqdefault.jpg",
+    "duration": 2458,
+    "category": "gaming"
+  },
+  {
+    "id": "CxCCZPCbD90",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 3 | 26 Aug 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=CxCCZPCbD90",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/CxCCZPCbD90/hqdefault.jpg",
+    "duration": 620,
+    "category": "gaming"
+  },
+  {
+    "id": "ipn4Yb9e2GA",
+    "title": "DRIVING A HOMEMADE DIY LOCO (THE BEAST)",
+    "url": "https://www.youtube.com/watch?v=ipn4Yb9e2GA",
+    "channel": "Great Indian Gamiing",
+    "thumbnail": "https://i.ytimg.com/vi/ipn4Yb9e2GA/hqdefault.jpg",
+    "duration": 1991,
+    "category": "gaming"
+  },
+  {
+    "id": "v7AXh7U8ESM",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 40 | 12 Oct 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=v7AXh7U8ESM",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/v7AXh7U8ESM/hqdefault.jpg",
+    "duration": 624,
+    "category": "gaming"
+  },
+  {
+    "id": "iA1B_vn4xCs",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 14 | 8 Sep 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=iA1B_vn4xCs",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/iA1B_vn4xCs/hqdefault.jpg",
+    "duration": 626,
+    "category": "gaming"
+  },
+  {
+    "id": "Q-5pV3aTwPQ",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 36 | 7 Oct 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=Q-5pV3aTwPQ",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/Q-5pV3aTwPQ/hqdefault.jpg",
+    "duration": 626,
+    "category": "gaming"
+  },
+  {
+    "id": "cQrDyXs7fVU",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 69 | 20 Nov 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=cQrDyXs7fVU",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/cQrDyXs7fVU/hqdefault.jpg",
+    "duration": 641,
+    "category": "gaming"
+  },
+  {
+    "id": "xvA5C1X7Cfk",
+    "title": "Abhishek ने किया Harssh की नाक में दम |Indian Game Show With Bharti & Harssh|New Year Countdown 2027",
+    "url": "https://www.youtube.com/watch?v=xvA5C1X7Cfk",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/xvA5C1X7Cfk/hqdefault.jpg",
+    "duration": 2134,
+    "category": "gaming"
+  },
+  {
+    "id": "_tMaEFCC3s8",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 6 | 31 Aug 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=_tMaEFCC3s8",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/_tMaEFCC3s8/hqdefault.jpg",
+    "duration": 622,
+    "category": "gaming"
+  },
+  {
+    "id": "aWha-pYI_vQ",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 41 | 13 Oct 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=aWha-pYI_vQ",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/aWha-pYI_vQ/hqdefault.jpg",
+    "duration": 621,
+    "category": "gaming"
+  },
+  {
     "id": "yigjTEk8VoI",
     "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 45 | 19 Oct 2026 | Teaser",
     "url": "https://www.youtube.com/watch?v=yigjTEk8VoI",
@@ -702,12 +666,21 @@
     "category": "gaming"
   },
   {
-    "id": "_hc3-6YECuU",
-    "title": "I Tried \"EVERY\" Realistic Indian Games On Mobile !!",
-    "url": "https://www.youtube.com/watch?v=_hc3-6YECuU",
-    "channel": "The Orevo",
-    "thumbnail": "https://i.ytimg.com/vi/_hc3-6YECuU/hqdefault.jpg",
-    "duration": 473,
+    "id": "ljN8DV9KfMI",
+    "title": "आखिर कैसे Pool में गिर पड़ी Bharti? |Indian Game Show With Bharti & Harssh | New Year Countdown 2027",
+    "url": "https://www.youtube.com/watch?v=ljN8DV9KfMI",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/ljN8DV9KfMI/hqdefault.jpg",
+    "duration": 2519,
+    "category": "gaming"
+  },
+  {
+    "id": "lYt77TXonx8",
+    "title": "GTA 6 Is Out. Who Actually Makes Money From It?",
+    "url": "https://www.youtube.com/watch?v=lYt77TXonx8",
+    "channel": "Breakdown",
+    "thumbnail": "https://i.ytimg.com/vi/lYt77TXonx8/hqdefault.jpg",
+    "duration": 1828,
     "category": "gaming"
   },
   {
@@ -720,30 +693,21 @@
     "category": "gaming"
   },
   {
-    "id": "kf78GT6TSjY",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 25 | 21 Sep 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=kf78GT6TSjY",
+    "id": "k_ee0Q98BxY",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 35 | 5 Oct 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=k_ee0Q98BxY",
     "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/kf78GT6TSjY/hqdefault.jpg",
-    "duration": 623,
+    "thumbnail": "https://i.ytimg.com/vi/k_ee0Q98BxY/hqdefault.jpg",
+    "duration": 627,
     "category": "gaming"
   },
   {
-    "id": "eEK2ONfAWyY",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 26 | 22 Sep 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=eEK2ONfAWyY",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/eEK2ONfAWyY/hqdefault.jpg",
-    "duration": 626,
-    "category": "gaming"
-  },
-  {
-    "id": "M8Od3MM59lg",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 70 | 23 Nov 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=M8Od3MM59lg",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/M8Od3MM59lg/hqdefault.jpg",
-    "duration": 619,
+    "id": "QUeu8iHJCbo",
+    "title": "🛑Hindi🛑LIVE- INDIA vs SRI LANKA, 2nd T20🛑IND vs SL 2026🛑CRICKET 26 GAMEPLAY🛑LIVE MATCH STREAMING🏏",
+    "url": "https://www.youtube.com/watch?v=QUeu8iHJCbo",
+    "channel": "AKELA Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/QUeu8iHJCbo/hqdefault.jpg",
+    "duration": 6354,
     "category": "gaming"
   },
   {
@@ -756,21 +720,30 @@
     "category": "gaming"
   },
   {
+    "id": "eEK2ONfAWyY",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 26 | 22 Sep 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=eEK2ONfAWyY",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/eEK2ONfAWyY/hqdefault.jpg",
+    "duration": 626,
+    "category": "gaming"
+  },
+  {
+    "id": "GR5aiONbGWs",
+    "title": "Indian Game Show With Bharti And Harssh | New Season | Watch Now On Sony Entertainment Television",
+    "url": "https://www.youtube.com/watch?v=GR5aiONbGWs",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/GR5aiONbGWs/hqdefault.jpg",
+    "duration": 946,
+    "category": "gaming"
+  },
+  {
     "id": "aEduVCqH8Ng",
     "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 53 | 29 Oct 2026 | Teaser",
     "url": "https://www.youtube.com/watch?v=aEduVCqH8Ng",
     "channel": "SET India",
     "thumbnail": "https://i.ytimg.com/vi/aEduVCqH8Ng/hqdefault.jpg",
     "duration": 629,
-    "category": "gaming"
-  },
-  {
-    "id": "k_ee0Q98BxY",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 35 | 5 Oct 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=k_ee0Q98BxY",
-    "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/k_ee0Q98BxY/hqdefault.jpg",
-    "duration": 627,
     "category": "gaming"
   },
   {
@@ -783,57 +756,282 @@
     "category": "gaming"
   },
   {
-    "id": "z-jDWbL2vZk",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 13 | 7 Sep 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=z-jDWbL2vZk",
+    "id": "kf78GT6TSjY",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 25 | 21 Sep 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=kf78GT6TSjY",
     "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/z-jDWbL2vZk/hqdefault.jpg",
-    "duration": 628,
+    "thumbnail": "https://i.ytimg.com/vi/kf78GT6TSjY/hqdefault.jpg",
+    "duration": 623,
     "category": "gaming"
   },
   {
-    "id": "pWB3SLSvWaA",
-    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 58 | 5 Nov 2026 | Teaser",
-    "url": "https://www.youtube.com/watch?v=pWB3SLSvWaA",
+    "id": "_vIpS9ZQ4kA",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 62 | 11 Nov 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=_vIpS9ZQ4kA",
     "channel": "SET India",
-    "thumbnail": "https://i.ytimg.com/vi/pWB3SLSvWaA/hqdefault.jpg",
-    "duration": 633,
+    "thumbnail": "https://i.ytimg.com/vi/_vIpS9ZQ4kA/hqdefault.jpg",
+    "duration": 623,
     "category": "gaming"
   },
   {
-    "id": "2BzzL39yxYU",
-    "title": "THE GAME AWARDS 2026: Official Livestream (The Weeknd, The Witcher 4, Lady Gaga, BioShock)",
-    "url": "https://www.youtube.com/watch?v=2BzzL39yxYU",
-    "channel": "thegameawards",
-    "thumbnail": "https://i.ytimg.com/vi/2BzzL39yxYU/hqdefault.jpg",
-    "duration": 13937,
+    "id": "XvDjyAqO8dg",
+    "title": "All SECRET CHEAT CODES of Sheru Bhai Game | New Update 2026 | Sheru Bhai Life Simulator ",
+    "url": "https://www.youtube.com/watch?v=XvDjyAqO8dg",
+    "channel": "Shyam Antal ",
+    "thumbnail": "https://i.ytimg.com/vi/XvDjyAqO8dg/hqdefault.jpg",
+    "duration": 606,
     "category": "gaming"
   },
   {
-    "id": "5nzFeW3CKwE",
-    "title": "WARRIORS at CLIPPERS | FULL GAME HIGHLIGHTS | December 23, 2026",
-    "url": "https://www.youtube.com/watch?v=5nzFeW3CKwE",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/5nzFeW3CKwE/hqdefault.jpg",
-    "duration": 949,
+    "id": "jGKjlomyC3A",
+    "title": "playing Indian YouTubers Lafda Simulator 😂  I made funniest ChatGPT Games",
+    "url": "https://www.youtube.com/watch?v=jGKjlomyC3A",
+    "channel": "MythPlays",
+    "thumbnail": "https://i.ytimg.com/vi/jGKjlomyC3A/hqdefault.jpg",
+    "duration": 922,
     "category": "gaming"
   },
   {
-    "id": "LwBkFMtVqrY",
-    "title": "TIMBERWOLVES at BUCKS | FULL GAME HIGHLIGHTS | December 23, 2026",
-    "url": "https://www.youtube.com/watch?v=LwBkFMtVqrY",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/LwBkFMtVqrY/hqdefault.jpg",
-    "duration": 993,
+    "id": "uuo34C-nd6w",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 20 | 14 Sep 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=uuo34C-nd6w",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/uuo34C-nd6w/hqdefault.jpg",
+    "duration": 626,
     "category": "gaming"
   },
   {
-    "id": "G4hlUVIUKrg",
-    "title": "ROCKETS at 76ERS | FULL GAME HIGHLIGHTS | December 23, 2026",
-    "url": "https://www.youtube.com/watch?v=G4hlUVIUKrg",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/G4hlUVIUKrg/hqdefault.jpg",
-    "duration": 972,
+    "id": "ZwrB0gbfHrU",
+    "title": "NEW! Indian Game Show - With Bharti And Harssh | Ep 61 | 10 Nov 2026 | Teaser",
+    "url": "https://www.youtube.com/watch?v=ZwrB0gbfHrU",
+    "channel": "SET India",
+    "thumbnail": "https://i.ytimg.com/vi/ZwrB0gbfHrU/hqdefault.jpg",
+    "duration": 627,
+    "category": "gaming"
+  },
+  {
+    "id": "Kec4q3BQjCY",
+    "title": "FINALLY CHAMP AGAIN - s1mple - Best Plays @ ZOWIE eXTREMESLAND Asia Open 2026 | HIGHLIGHTS",
+    "url": "https://www.youtube.com/watch?v=Kec4q3BQjCY",
+    "channel": "Gouldy - CS Channel",
+    "thumbnail": "https://i.ytimg.com/vi/Kec4q3BQjCY/hqdefault.jpg",
+    "duration": 481,
+    "category": "gaming"
+  },
+  {
+    "id": "q8cYJ7AG1v8",
+    "title": "Arsenal 3-2 Man Utd | Highlights | Premier League",
+    "url": "https://www.youtube.com/watch?v=q8cYJ7AG1v8",
+    "channel": "Manchester United",
+    "thumbnail": "https://i.ytimg.com/vi/q8cYJ7AG1v8/hqdefault.jpg",
+    "duration": 127,
+    "category": "gaming"
+  },
+  {
+    "id": "gfhjFdF7fMI",
+    "title": "Cyberpunk 2077 is a COMPLETELY DIFFERENT GAME in 2026",
+    "url": "https://www.youtube.com/watch?v=gfhjFdF7fMI",
+    "channel": "gameranx",
+    "thumbnail": "https://i.ytimg.com/vi/gfhjFdF7fMI/hqdefault.jpg",
+    "duration": 1025,
+    "category": "gaming"
+  },
+  {
+    "id": "rQktXy53cak",
+    "title": "Steam Winter Sale is AWESOME (2026)",
+    "url": "https://www.youtube.com/watch?v=rQktXy53cak",
+    "channel": "Woaley",
+    "thumbnail": "https://i.ytimg.com/vi/rQktXy53cak/hqdefault.jpg",
+    "duration": 830,
+    "category": "gaming"
+  },
+  {
+    "id": "kBUir84CjHQ",
+    "title": "1 in 1,000,000 Gaming Moments!",
+    "url": "https://www.youtube.com/watch?v=kBUir84CjHQ",
+    "channel": "Red Arcade",
+    "thumbnail": "https://i.ytimg.com/vi/kBUir84CjHQ/hqdefault.jpg",
+    "duration": 1201,
+    "category": "gaming"
+  },
+  {
+    "id": "lfffQWjqbXY",
+    "title": "2026 Highlights (Nintendo Switch 2 / Nintendo Switch)",
+    "url": "https://www.youtube.com/watch?v=lfffQWjqbXY",
+    "channel": "Nintendo UK",
+    "thumbnail": "https://i.ytimg.com/vi/lfffQWjqbXY/hqdefault.jpg",
+    "duration": 296,
+    "category": "gaming"
+  },
+  {
+    "id": "RA3LWE-OogE",
+    "title": "Die 20 besten Spiele 2026 – Das sind unsere Games des Jahres!",
+    "url": "https://www.youtube.com/watch?v=RA3LWE-OogE",
+    "channel": "PC Games",
+    "thumbnail": "https://i.ytimg.com/vi/RA3LWE-OogE/hqdefault.jpg",
+    "duration": 1205,
+    "category": "gaming"
+  },
+  {
+    "id": "md9r57AJI7g",
+    "title": "HIGHLIGHTS | Deportivo 0-3 Real Madrid | LaLiga",
+    "url": "https://www.youtube.com/watch?v=md9r57AJI7g",
+    "channel": "Real Madrid",
+    "thumbnail": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
+    "duration": 186,
+    "category": "gaming"
+  },
+  {
+    "id": "RUNJM_dDatU",
+    "title": "GRAND-FINAL! GOSH (BC.Game) vs TYLOO - HIGHLIGHTS | ZOWIE eXTREMESLAND 2026 - CS2",
+    "url": "https://www.youtube.com/watch?v=RUNJM_dDatU",
+    "channel": "eSportsTV",
+    "thumbnail": "https://i.ytimg.com/vi/RUNJM_dDatU/hqdefault.jpg",
+    "duration": 1986,
+    "category": "gaming"
+  },
+  {
+    "id": "O6nlnDjXzRs",
+    "title": "Best of 2026 Masters Agility Championship 🐶 Westminster Dog Show",
+    "url": "https://www.youtube.com/watch?v=O6nlnDjXzRs",
+    "channel": "FOX Sports",
+    "thumbnail": "https://i.ytimg.com/vi/O6nlnDjXzRs/hqdefault.jpg",
+    "duration": 1390,
+    "category": "gaming"
+  },
+  {
+    "id": "PTTNBnYKBkY",
+    "title": "Best Rated Games ONLY! Steam WINTER SALE 2026 - 60 Best Games!",
+    "url": "https://www.youtube.com/watch?v=PTTNBnYKBkY",
+    "channel": "ColdBeer",
+    "thumbnail": "https://i.ytimg.com/vi/PTTNBnYKBkY/hqdefault.jpg",
+    "duration": 2976,
+    "category": "gaming"
+  },
+  {
+    "id": "48_TvkRAeO0",
+    "title": "These are YOUR gaming highlights of 2026 - according to Steam",
+    "url": "https://www.youtube.com/watch?v=48_TvkRAeO0",
+    "channel": "GameStar",
+    "thumbnail": "https://i.ytimg.com/vi/48_TvkRAeO0/hqdefault.jpg",
+    "duration": 1083,
+    "category": "gaming"
+  },
+  {
+    "id": "zA5-GTAY4jg",
+    "title": "16 Games, One Legacy - Esports Nations Cup 2026",
+    "url": "https://www.youtube.com/watch?v=zA5-GTAY4jg",
+    "channel": "ENC",
+    "thumbnail": "https://i.ytimg.com/vi/zA5-GTAY4jg/hqdefault.jpg",
+    "duration": 117,
+    "category": "gaming"
+  },
+  {
+    "id": "UPop31DHwVY",
+    "title": "HIGHLIGHTS | Man City 2-1 Hull City | Haaland double earns three points for the Blues!",
+    "url": "https://www.youtube.com/watch?v=UPop31DHwVY",
+    "channel": "Man City",
+    "thumbnail": "https://i.ytimg.com/vi/UPop31DHwVY/hqdefault.jpg",
+    "duration": 137,
+    "category": "gaming"
+  },
+  {
+    "id": "lV9F2_HtyFk",
+    "title": "These 2026 Games Made Even the Biggest Blockbusters Jealous!",
+    "url": "https://www.youtube.com/watch?v=lV9F2_HtyFk",
+    "channel": "GameStar",
+    "thumbnail": "https://i.ytimg.com/vi/lV9F2_HtyFk/hqdefault.jpg",
+    "duration": 498,
+    "category": "gaming"
+  },
+  {
+    "id": "RckpRbqydTk",
+    "title": "Armored Core: Prisoner's Vigil - Official Reveal Trailer | The Game Awards 2026",
+    "url": "https://www.youtube.com/watch?v=RckpRbqydTk",
+    "channel": "IGN",
+    "thumbnail": "https://i.ytimg.com/vi/RckpRbqydTk/hqdefault.jpg",
+    "duration": 180,
+    "category": "gaming"
+  },
+  {
+    "id": "CEALR9SQAHI",
+    "title": "Adios Apache: Carlos Tevez Farewell | Full Match Highlights | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=CEALR9SQAHI",
+    "channel": "ESPN FC",
+    "thumbnail": "https://i.ytimg.com/vi/CEALR9SQAHI/hqdefault.jpg",
+    "duration": 1240,
+    "category": "gaming"
+  },
+  {
+    "id": "wBrkvY-mpi0",
+    "title": "Upcoming Games in 2027 | PS5 Games",
+    "url": "https://www.youtube.com/watch?v=wBrkvY-mpi0",
+    "channel": "PlayStation",
+    "thumbnail": "https://i.ytimg.com/vi/wBrkvY-mpi0/hqdefault.jpg",
+    "duration": 118,
+    "category": "gaming"
+  },
+  {
+    "id": "k1l_O-4M5LM",
+    "title": "PGA Tour players reveal their BEST SHOT of the 2026 season",
+    "url": "https://www.youtube.com/watch?v=k1l_O-4M5LM",
+    "channel": "PGA Tour",
+    "thumbnail": "https://i.ytimg.com/vi/k1l_O-4M5LM/hqdefault.jpg",
+    "duration": 582,
+    "category": "gaming"
+  },
+  {
+    "id": "B-taCPl_W3g",
+    "title": "GRAND FINAL! Spacestation Gaming vs Falcons - Official Highlights – RLCS World Championship 2026",
+    "url": "https://www.youtube.com/watch?v=B-taCPl_W3g",
+    "channel": "RLCS Highlights",
+    "thumbnail": "https://i.ytimg.com/vi/B-taCPl_W3g/hqdefault.jpg",
+    "duration": 984,
+    "category": "gaming"
+  },
+  {
+    "id": "6XNIj1UVTmo",
+    "title": "2026 Optum Golf Channel Games | Extended Highlights | Golf Channel",
+    "url": "https://www.youtube.com/watch?v=6XNIj1UVTmo",
+    "channel": "Golf Channel",
+    "thumbnail": "https://i.ytimg.com/vi/6XNIj1UVTmo/hqdefault.jpg",
+    "duration": 1454,
+    "category": "gaming"
+  },
+  {
+    "id": "v0ir6SF-xsw",
+    "title": "My TOP 10 indie games of 2026",
+    "url": "https://www.youtube.com/watch?v=v0ir6SF-xsw",
+    "channel": "Rogan 🎮 gaming nonsense",
+    "thumbnail": "https://i.ytimg.com/vi/v0ir6SF-xsw/hqdefault.jpg",
+    "duration": 1095,
+    "category": "gaming"
+  },
+  {
+    "id": "2SCNR2NWPmU",
+    "title": "BLG vs HLE Highlights ALL GAMES | Worlds 2026 Day 8 Bilibili Gaming vs Hanwha Life Esports",
+    "url": "https://www.youtube.com/watch?v=2SCNR2NWPmU",
+    "channel": "Kaza LoL Esports Highlights",
+    "thumbnail": "https://i.ytimg.com/vi/2SCNR2NWPmU/hqdefault.jpg",
+    "duration": 937,
+    "category": "gaming"
+  },
+  {
+    "id": "Hk-sK1D56gA",
+    "title": "S1MPLE! GOSH (BC.Game) vs 6yuBoJlbl - HIGHLIGHTS | ZOWIE eXTREMESLAND Asia Open 2026 - CS2",
+    "url": "https://www.youtube.com/watch?v=Hk-sK1D56gA",
+    "channel": "eSportsTV",
+    "thumbnail": "https://i.ytimg.com/vi/Hk-sK1D56gA/hqdefault.jpg",
+    "duration": 1040,
+    "category": "gaming"
+  },
+  {
+    "id": "QRckPKKmp34",
+    "title": "Frisco Bowl 2026 - New Mexico vs Liberty Full Game Highlights (College Football 27 Sim)",
+    "url": "https://www.youtube.com/watch?v=QRckPKKmp34",
+    "channel": "Sports Gaming Universe",
+    "thumbnail": "https://i.ytimg.com/vi/QRckPKKmp34/hqdefault.jpg",
+    "duration": 1932,
     "category": "gaming"
   },
   {
@@ -846,264 +1044,12 @@
     "category": "gaming"
   },
   {
-    "id": "Ey_qw1NoLEo",
-    "title": "MAVERICKS at KINGS | FULL GAME HIGHLIGHTS | December 23, 2026",
-    "url": "https://www.youtube.com/watch?v=Ey_qw1NoLEo",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/Ey_qw1NoLEo/hqdefault.jpg",
-    "duration": 1024,
-    "category": "gaming"
-  },
-  {
-    "id": "vbkRV_l15YQ",
-    "title": "HORNETS at MAGIC | FULL GAME HIGHLIGHTS | December 23, 2026",
-    "url": "https://www.youtube.com/watch?v=vbkRV_l15YQ",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/vbkRV_l15YQ/hqdefault.jpg",
-    "duration": 996,
-    "category": "gaming"
-  },
-  {
-    "id": "VMRihtoiFz8",
-    "title": "NUGGETS at LAKERS | FULL GAME HIGHLIGHTS | December 23, 2026",
-    "url": "https://www.youtube.com/watch?v=VMRihtoiFz8",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/VMRihtoiFz8/hqdefault.jpg",
-    "duration": 1084,
-    "category": "gaming"
-  },
-  {
-    "id": "J_ypL3QvjsI",
-    "title": "PISTONS at HAWKS | FULL GAME HIGHLIGHTS | December 23, 2026",
-    "url": "https://www.youtube.com/watch?v=J_ypL3QvjsI",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/J_ypL3QvjsI/hqdefault.jpg",
-    "duration": 1001,
-    "category": "gaming"
-  },
-  {
-    "id": "4viL6BiV6U8",
-    "title": "SUNS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 21, 2026",
-    "url": "https://www.youtube.com/watch?v=4viL6BiV6U8",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/4viL6BiV6U8/hqdefault.jpg",
-    "duration": 977,
-    "category": "gaming"
-  },
-  {
-    "id": "ck2QURNPudw",
-    "title": "BULLS at HEAT | FULL GAME HIGHLIGHTS | December 23, 2026",
-    "url": "https://www.youtube.com/watch?v=ck2QURNPudw",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/ck2QURNPudw/hqdefault.jpg",
-    "duration": 1119,
-    "category": "gaming"
-  },
-  {
-    "id": "a0H09IPIdjo",
-    "title": "CAVALIERS at WIZARDS | FULL GAME HIGHLIGHTS | December 23, 2026",
-    "url": "https://www.youtube.com/watch?v=a0H09IPIdjo",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/a0H09IPIdjo/hqdefault.jpg",
-    "duration": 953,
-    "category": "gaming"
-  },
-  {
-    "id": "bSjRPB8D8XQ",
-    "title": "Houston Rockets vs Philadelphia 76ers Full Game Highlights - December 23, 2026 | NBA Season",
-    "url": "https://www.youtube.com/watch?v=bSjRPB8D8XQ",
-    "channel": "GAMETIME HIGHLIGHTS",
-    "thumbnail": "https://i.ytimg.com/vi/bSjRPB8D8XQ/hqdefault.jpg",
-    "duration": 580,
-    "category": "gaming"
-  },
-  {
-    "id": "73exliMSYmA",
-    "title": "MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, 2026",
-    "url": "https://www.youtube.com/watch?v=73exliMSYmA",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/73exliMSYmA/hqdefault.jpg",
-    "duration": 984,
-    "category": "gaming"
-  },
-  {
-    "id": "qCy6T-_Eytk",
-    "title": "Golden State Warriors vs Los Angeles Clippers Full Game Highlights - December 23, 2026 | NBA Season",
-    "url": "https://www.youtube.com/watch?v=qCy6T-_Eytk",
-    "channel": "GAMETIME HIGHLIGHTS",
-    "thumbnail": "https://i.ytimg.com/vi/qCy6T-_Eytk/hqdefault.jpg",
-    "duration": 592,
-    "category": "gaming"
-  },
-  {
-    "id": "cwAeVortx4Y",
-    "title": "TRAIL BLAZERS at CELTICS | FULL GAME HIGHLIGHTS | December 23, 2026",
-    "url": "https://www.youtube.com/watch?v=cwAeVortx4Y",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/cwAeVortx4Y/hqdefault.jpg",
-    "duration": 911,
-    "category": "gaming"
-  },
-  {
-    "id": "9wXkmY6wV-8",
-    "title": "New England Patriots at Kansas City Chiefs Game Highlights | 2026 NFL Season",
-    "url": "https://www.youtube.com/watch?v=9wXkmY6wV-8",
-    "channel": "New England Patriots",
-    "thumbnail": "https://i.ytimg.com/vi/9wXkmY6wV-8/hqdefault.jpg",
-    "duration": 301,
-    "category": "gaming"
-  },
-  {
-    "id": "FX6AyPwfWuI",
-    "title": "Miami Heat vs Chicago Bulls Full Game Highlights - December 23, 2026 | NBA Season",
-    "url": "https://www.youtube.com/watch?v=FX6AyPwfWuI",
-    "channel": "GAMETIME HIGHLIGHTS",
-    "thumbnail": "https://i.ytimg.com/vi/FX6AyPwfWuI/hqdefault.jpg",
-    "duration": 595,
-    "category": "gaming"
-  },
-  {
-    "id": "eP_kS0-FqNo",
-    "title": "Every Single Game Recap from Sunday Afternoon | 2026 NFL Season Week 15",
-    "url": "https://www.youtube.com/watch?v=eP_kS0-FqNo",
-    "channel": "NFL",
-    "thumbnail": "https://i.ytimg.com/vi/eP_kS0-FqNo/hqdefault.jpg",
-    "duration": 9121,
-    "category": "gaming"
-  },
-  {
-    "id": "0DHR5-NUETc",
-    "title": "Minnesota Timberwolves vs Milwaukee Bucks Full Game Highlights - December 23, 2026 | NBA Season",
-    "url": "https://www.youtube.com/watch?v=0DHR5-NUETc",
-    "channel": "GAMETIME HIGHLIGHTS",
-    "thumbnail": "https://i.ytimg.com/vi/0DHR5-NUETc/hqdefault.jpg",
-    "duration": 583,
-    "category": "gaming"
-  },
-  {
-    "id": "9UtO5jxLSwQ",
-    "title": "Highlights | 2026 Optum Golf Channel Games: Subway 14-Club Challenge | Golf Channel",
-    "url": "https://www.youtube.com/watch?v=9UtO5jxLSwQ",
-    "channel": "Golf Channel",
-    "thumbnail": "https://i.ytimg.com/vi/9UtO5jxLSwQ/hqdefault.jpg",
-    "duration": 565,
-    "category": "gaming"
-  },
-  {
-    "id": "EZzoQceM_CA",
-    "title": "Highlights | 2026 Optum Golf Channel Games: Team Relay | Golf Channel",
-    "url": "https://www.youtube.com/watch?v=EZzoQceM_CA",
-    "channel": "Golf Channel",
-    "thumbnail": "https://i.ytimg.com/vi/EZzoQceM_CA/hqdefault.jpg",
-    "duration": 1086,
-    "category": "gaming"
-  },
-  {
-    "id": "3GTFUGKELog",
-    "title": "Boston Celtics vs Portland Trail Blazers Full Game Highlights - December 23, 2026 | NBA Season",
-    "url": "https://www.youtube.com/watch?v=3GTFUGKELog",
-    "channel": "GAMETIME HIGHLIGHTS",
-    "thumbnail": "https://i.ytimg.com/vi/3GTFUGKELog/hqdefault.jpg",
-    "duration": 589,
-    "category": "gaming"
-  },
-  {
-    "id": "ec771omkfUM",
-    "title": "KINGS at HEAT | FULL GAME HIGHLIGHTS | December 20, 2026",
-    "url": "https://www.youtube.com/watch?v=ec771omkfUM",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/ec771omkfUM/hqdefault.jpg",
-    "duration": 904,
-    "category": "gaming"
-  },
-  {
-    "id": "QIu0yeVk9Kg",
-    "title": "PISTONS at CELTICS | FULL GAME HIGHLIGHTS | December 20, 2026",
-    "url": "https://www.youtube.com/watch?v=QIu0yeVk9Kg",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/QIu0yeVk9Kg/hqdefault.jpg",
-    "duration": 974,
-    "category": "gaming"
-  },
-  {
-    "id": "SnJzZXpCSDE",
-    "title": "BUCKS at SPURS | FULL GAME HIGHLIGHTS | December 21, 2026",
-    "url": "https://www.youtube.com/watch?v=SnJzZXpCSDE",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/SnJzZXpCSDE/hqdefault.jpg",
-    "duration": 1005,
-    "category": "gaming"
-  },
-  {
-    "id": "TWp6Wkz9DtE",
-    "title": "PACERS at LAKERS | FULL GAME HIGHLIGHTS | December 21, 2026",
-    "url": "https://www.youtube.com/watch?v=TWp6Wkz9DtE",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/TWp6Wkz9DtE/hqdefault.jpg",
-    "duration": 1089,
-    "category": "gaming"
-  },
-  {
-    "id": "MKzJAKs34gQ",
-    "title": "Golden State Warriors vs Dallas Mavericks Full Game Highlights - December 22, 2026 | NBA Season",
-    "url": "https://www.youtube.com/watch?v=MKzJAKs34gQ",
-    "channel": "GAMETIME HIGHLIGHTS",
-    "thumbnail": "https://i.ytimg.com/vi/MKzJAKs34gQ/hqdefault.jpg",
-    "duration": 594,
-    "category": "gaming"
-  },
-  {
-    "id": "NC6fuHhQTbs",
-    "title": "Indianapolis Colts vs Tennessee Titans Game Highlights | 2026 NFL Season Week 15",
-    "url": "https://www.youtube.com/watch?v=NC6fuHhQTbs",
-    "channel": "NFL",
-    "thumbnail": "https://i.ytimg.com/vi/NC6fuHhQTbs/hqdefault.jpg",
-    "duration": 688,
-    "category": "gaming"
-  },
-  {
-    "id": "oAQ-ONdafHc",
-    "title": "Los Angeles Lakers vs Indiana Pacers Full Game Highlights - December 21, 2026 | NBA Season",
-    "url": "https://www.youtube.com/watch?v=oAQ-ONdafHc",
-    "channel": "GAMETIME HIGHLIGHTS",
-    "thumbnail": "https://i.ytimg.com/vi/oAQ-ONdafHc/hqdefault.jpg",
-    "duration": 577,
-    "category": "gaming"
-  },
-  {
-    "id": "6iyYo27-ZUQ",
-    "title": "76ERS at HORNETS | FULL GAME HIGHLIGHTS | December 21, 2026",
-    "url": "https://www.youtube.com/watch?v=6iyYo27-ZUQ",
-    "channel": "NBA",
-    "thumbnail": "https://i.ytimg.com/vi/6iyYo27-ZUQ/hqdefault.jpg",
-    "duration": 974,
-    "category": "gaming"
-  },
-  {
-    "id": "anpMOkl_di8",
-    "title": "THE REAL KING OF SNIPER🔥BEST GAMEPLAY with AWM + GROZA | PUBG Mobile - BGMI",
-    "url": "https://www.youtube.com/watch?v=anpMOkl_di8",
+    "id": "ktAdA3lDWm4",
+    "title": "MY NEW SEASON BEST PROMOTION MATCH GAMEPLAY😍PUBG Mobile - BGMI",
+    "url": "https://www.youtube.com/watch?v=ktAdA3lDWm4",
     "channel": "Fatih GAMING",
-    "thumbnail": "https://i.ytimg.com/vi/anpMOkl_di8/hqdefault.jpg",
-    "duration": 1065,
-    "category": "gaming"
-  },
-  {
-    "id": "I-vnWqrsVTU",
-    "title": "NEW SEASON HARDEST PROMOTION MATCH GAMEPLAY🥶PUBG Mobile - BGMI",
-    "url": "https://www.youtube.com/watch?v=I-vnWqrsVTU",
-    "channel": "Fatih GAMING",
-    "thumbnail": "https://i.ytimg.com/vi/I-vnWqrsVTU/hqdefault.jpg",
-    "duration": 1213,
-    "category": "gaming"
-  },
-  {
-    "id": "cMPe9gBi1gE",
-    "title": "ULTIMATE ROYAL AGGRESSIVE LOBBY VS WMAX | JANWAR GAMEPLAY ON LIVE! | BGMI LIVE",
-    "url": "https://www.youtube.com/watch?v=cMPe9gBi1gE",
-    "channel": "Max Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/cMPe9gBi1gE/hqdefault.jpg",
-    "duration": 0,
+    "thumbnail": "https://i.ytimg.com/vi/ktAdA3lDWm4/hqdefault.jpg",
+    "duration": 1063,
     "category": "gaming"
   },
   {
@@ -1116,30 +1062,12 @@
     "category": "gaming"
   },
   {
-    "id": "StIpvAf5RSw",
-    "title": "‼️9+ Pro STREAMERS vs Athena Gaming in UltimateRoyale - Athena Gaming Back after 5 years ?💀",
-    "url": "https://www.youtube.com/watch?v=StIpvAf5RSw",
-    "channel": "Zodd Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/StIpvAf5RSw/hqdefault.jpg",
-    "duration": 1288,
-    "category": "gaming"
-  },
-  {
-    "id": "ktAdA3lDWm4",
-    "title": "MY NEW SEASON BEST PROMOTION MATCH GAMEPLAY😍PUBG Mobile - BGMI",
-    "url": "https://www.youtube.com/watch?v=ktAdA3lDWm4",
+    "id": "I-vnWqrsVTU",
+    "title": "NEW SEASON HARDEST PROMOTION MATCH GAMEPLAY🥶PUBG Mobile - BGMI",
+    "url": "https://www.youtube.com/watch?v=I-vnWqrsVTU",
     "channel": "Fatih GAMING",
-    "thumbnail": "https://i.ytimg.com/vi/ktAdA3lDWm4/hqdefault.jpg",
-    "duration": 1063,
-    "category": "gaming"
-  },
-  {
-    "id": "lu-L8T9cGfc",
-    "title": "IMPOSSIBLE CLUTCHES OF 10 KD PLAYER 🔥 BIXI OP Intense Solo vs Squad Conqueror Gameplay | BGMI",
-    "url": "https://www.youtube.com/watch?v=lu-L8T9cGfc",
-    "channel": "Bixi OP",
-    "thumbnail": "https://i.ytimg.com/vi/lu-L8T9cGfc/hqdefault.jpg",
-    "duration": 1156,
+    "thumbnail": "https://i.ytimg.com/vi/I-vnWqrsVTU/hqdefault.jpg",
+    "duration": 1213,
     "category": "gaming"
   },
   {
@@ -1152,30 +1080,21 @@
     "category": "gaming"
   },
   {
-    "id": "42FOco13otk",
-    "title": "58KILLS!😱 NEW MAX X-SUIT GAMEPLAY in ACE PROMOTION MATCH 🔥 PUBG Mobile I BGMI",
-    "url": "https://www.youtube.com/watch?v=42FOco13otk",
-    "channel": "VALE",
-    "thumbnail": "https://i.ytimg.com/vi/42FOco13otk/hqdefault.jpg",
-    "duration": 1578,
+    "id": "anpMOkl_di8",
+    "title": "THE REAL KING OF SNIPER🔥BEST GAMEPLAY with AWM + GROZA | PUBG Mobile - BGMI",
+    "url": "https://www.youtube.com/watch?v=anpMOkl_di8",
+    "channel": "Fatih GAMING",
+    "thumbnail": "https://i.ytimg.com/vi/anpMOkl_di8/hqdefault.jpg",
+    "duration": 1065,
     "category": "gaming"
   },
   {
-    "id": "VBlIlpUckd8",
-    "title": "wow😍 NEW HUNTERS MODE BEST SNIPER GAMEPLAY in NEW SEASON🔥 Pubg Mobile",
-    "url": "https://www.youtube.com/watch?v=VBlIlpUckd8",
-    "channel": "Dayless PUBG",
-    "thumbnail": "https://i.ytimg.com/vi/VBlIlpUckd8/hqdefault.jpg",
-    "duration": 1242,
-    "category": "gaming"
-  },
-  {
-    "id": "zMBAfxEiJrM",
-    "title": "Real Bixi OP vs 7 STREAMERS 🔥 Streamers Reported & Called me Hacker in Live | BGMI Gameplay",
-    "url": "https://www.youtube.com/watch?v=zMBAfxEiJrM",
-    "channel": "Real BixiOP",
-    "thumbnail": "https://i.ytimg.com/vi/zMBAfxEiJrM/hqdefault.jpg",
-    "duration": 1336,
+    "id": "PBpPsAdzQHs",
+    "title": "80 KILLS🔥 IN 2 MATCHES NEW SEASON FASTEST RUSH GAMEPLAY😍 PUBG Mobile - BGMI",
+    "url": "https://www.youtube.com/watch?v=PBpPsAdzQHs",
+    "channel": "Fatih GAMING",
+    "thumbnail": "https://i.ytimg.com/vi/PBpPsAdzQHs/hqdefault.jpg",
+    "duration": 1072,
     "category": "gaming"
   },
   {
@@ -1188,39 +1107,75 @@
     "category": "gaming"
   },
   {
-    "id": "I-h4GN905CI",
-    "title": "ONTO THE NEXT ONE! 😇| TOURNAMENT HIGHLIGHTS 💛| ADMINO GAMING",
-    "url": "https://www.youtube.com/watch?v=I-h4GN905CI",
-    "channel": "ADMINO Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/I-h4GN905CI/hqdefault.jpg",
-    "duration": 500,
+    "id": "zMBAfxEiJrM",
+    "title": "Real Bixi OP vs 7 STREAMERS 🔥 Streamers Reported & Called me Hacker in Live | BGMI Gameplay",
+    "url": "https://www.youtube.com/watch?v=zMBAfxEiJrM",
+    "channel": "Real BixiOP",
+    "thumbnail": "https://i.ytimg.com/vi/zMBAfxEiJrM/hqdefault.jpg",
+    "duration": 1336,
     "category": "gaming"
   },
   {
-    "id": "2cTJL8-9juE",
-    "title": "NEW GLACIER x BGMI LIVE | NEW UPDATE 4.7",
-    "url": "https://www.youtube.com/watch?v=2cTJL8-9juE",
-    "channel": "GtxPreet",
-    "thumbnail": "https://i.ytimg.com/vi/2cTJL8-9juE/hqdefault.jpg",
-    "duration": 0,
+    "id": "Bcny57ScAYY",
+    "title": "30 SOLO KILLS 😱MOST AGGRESSIVE GAMEPLAY EVER! 🔥 INSANE CLUTCHES IN BGMI #jonathangaming ❤️",
+    "url": "https://www.youtube.com/watch?v=Bcny57ScAYY",
+    "channel": "SRE LIVE YT2.0",
+    "thumbnail": "https://i.ytimg.com/vi/Bcny57ScAYY/hqdefault.jpg",
+    "duration": 1621,
     "category": "gaming"
   },
   {
-    "id": "bNqJ75qYMos",
-    "title": "LEVINHO NEW UPDATE 4.7 GAMEPLAY | PUBG MOBILE 🔥",
-    "url": "https://www.youtube.com/watch?v=bNqJ75qYMos",
-    "channel": "Levinho",
-    "thumbnail": "https://i.ytimg.com/vi/bNqJ75qYMos/hqdefault.jpg",
-    "duration": 1145,
+    "id": "k5thok3w7A4",
+    "title": "JONATHAN GAMING 🔥| 40 KILLS |AGGRESSIVE GAMEPLAY🤯 | SOLO 15 KILLS | BGMI ",
+    "url": "https://www.youtube.com/watch?v=k5thok3w7A4",
+    "channel": "B U N N Y G A M I N G",
+    "thumbnail": "https://i.ytimg.com/vi/k5thok3w7A4/hqdefault.jpg",
+    "duration": 1269,
     "category": "gaming"
   },
   {
-    "id": "7OJ0AcPvCuw",
-    "title": "BGMI LIVE KANNADA | BGMI 4.7 UPDATE | KANNADA BGMI LIVE #bgmi #shortslive #shortsfeed #pubg #short",
-    "url": "https://www.youtube.com/watch?v=7OJ0AcPvCuw",
-    "channel": "AnuShubha Live",
-    "thumbnail": "https://i.ytimg.com/vi/7OJ0AcPvCuw/hqdefault.jpg",
-    "duration": 0,
+    "id": "oguPHKrcUZw",
+    "title": "Am I India's BEST *Ultimate Royale Player? 🔱",
+    "url": "https://www.youtube.com/watch?v=oguPHKrcUZw",
+    "channel": "KemO",
+    "thumbnail": "https://i.ytimg.com/vi/oguPHKrcUZw/hqdefault.jpg",
+    "duration": 1040,
+    "category": "gaming"
+  },
+  {
+    "id": "CUccnnyVUgQ",
+    "title": "SOLO VS SQUAD IN BGMI BREAKING MY OWN RECORDS | BGMI GAMEPLAY #2",
+    "url": "https://www.youtube.com/watch?v=CUccnnyVUgQ",
+    "channel": "Total Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/CUccnnyVUgQ/hqdefault.jpg",
+    "duration": 1510,
+    "category": "gaming"
+  },
+  {
+    "id": "4VqPOvekKvg",
+    "title": "JONATHAN IS BACK 🔥 || BGMI NEW GAMEPLAY || JONATHAN NEW 4.7 UPDATE GAMEPLA VIDEOS",
+    "url": "https://www.youtube.com/watch?v=4VqPOvekKvg",
+    "channel": "DKGY",
+    "thumbnail": "https://i.ytimg.com/vi/4VqPOvekKvg/hqdefault.jpg",
+    "duration": 2725,
+    "category": "gaming"
+  },
+  {
+    "id": "CWcJd8CJ6Dg",
+    "title": "80 Kills😱 IN 2 GAME MY NEW YEAR BEST GROZA GAMEPLAY w/ HA*KER SKINS in NEW SEASON🔥 Pubg Mobile",
+    "url": "https://www.youtube.com/watch?v=CWcJd8CJ6Dg",
+    "channel": "Dayless PUBG",
+    "thumbnail": "https://i.ytimg.com/vi/CWcJd8CJ6Dg/hqdefault.jpg",
+    "duration": 1799,
+    "category": "gaming"
+  },
+  {
+    "id": "MOUYtojDa0w",
+    "title": "DOMINATING SCRIMS WITH TEAM | BGMI LIVE @LoLzZzGaming  #iQOO #iQOO16s​",
+    "url": "https://www.youtube.com/watch?v=MOUYtojDa0w",
+    "channel": "LoLzZz Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/MOUYtojDa0w/hqdefault.jpg",
+    "duration": 20449,
     "category": "gaming"
   },
   {
@@ -1242,75 +1197,30 @@
     "category": "gaming"
   },
   {
-    "id": "PNV5ZjwRZGU",
-    "title": "Bixi OP vs CRAZIEST CONQUEROR LOBBY 🔥 Intense Solo vs Squad Gameplay & Clutches | BGMI",
-    "url": "https://www.youtube.com/watch?v=PNV5ZjwRZGU",
-    "channel": "Bixi OP",
-    "thumbnail": "https://i.ytimg.com/vi/PNV5ZjwRZGU/hqdefault.jpg",
-    "duration": 949,
+    "id": "A8DF6yYY_B0",
+    "title": "🥶T1 SCRIMS WITH @LoLzZzGaming  | BGMI LIVE ‪‪🔴​",
+    "url": "https://www.youtube.com/watch?v=A8DF6yYY_B0",
+    "channel": "Mayur Gaming React",
+    "thumbnail": "https://i.ytimg.com/vi/A8DF6yYY_B0/hqdefault.jpg",
+    "duration": 9109,
     "category": "gaming"
   },
   {
-    "id": "8W50tGEcEuA",
-    "title": "LoLzZz TM8's & 10+ Streamers Vs @FaithPlayzZzYT ",
-    "url": "https://www.youtube.com/watch?v=8W50tGEcEuA",
-    "channel": "Faith PlayzZz",
-    "thumbnail": "https://i.ytimg.com/vi/8W50tGEcEuA/hqdefault.jpg",
-    "duration": 1048,
+    "id": "I-h4GN905CI",
+    "title": "ONTO THE NEXT ONE! 😇| TOURNAMENT HIGHLIGHTS 💛| ADMINO GAMING",
+    "url": "https://www.youtube.com/watch?v=I-h4GN905CI",
+    "channel": "ADMINO Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/I-h4GN905CI/hqdefault.jpg",
+    "duration": 500,
     "category": "gaming"
   },
   {
-    "id": "soUGfOxVL9M",
-    "title": "CRYOVEIL WITCH CRATE OPENING! | RUSH GAMEPLAY WMAX | BGMI LIVE",
-    "url": "https://www.youtube.com/watch?v=soUGfOxVL9M",
-    "channel": "Max Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/soUGfOxVL9M/hqdefault.jpg",
-    "duration": 11175,
-    "category": "gaming"
-  },
-  {
-    "id": "w9KJWqYxcLs",
-    "title": "70 KILLS🔥IN 20 MINUTES NEW FASTEST RUSH GAMEPLAY🥵PUBG Mobile - BGMI",
-    "url": "https://www.youtube.com/watch?v=w9KJWqYxcLs",
-    "channel": "Fatih GAMING",
-    "thumbnail": "https://i.ytimg.com/vi/w9KJWqYxcLs/hqdefault.jpg",
-    "duration": 1196,
-    "category": "gaming"
-  },
-  {
-    "id": "GcZgGvPnw6M",
-    "title": "41 SOLO KILLS😱 MY NEW SEASON BEST SPIDERMAN GAMEPLAY🔥PUBG Mobile - BGMI",
-    "url": "https://www.youtube.com/watch?v=GcZgGvPnw6M",
-    "channel": "Fatih GAMING",
-    "thumbnail": "https://i.ytimg.com/vi/GcZgGvPnw6M/hqdefault.jpg",
-    "duration": 984,
-    "category": "gaming"
-  },
-  {
-    "id": "QtjPQfHY5PA",
-    "title": "BGMI KI DUNIYA ME WAPSI | #iQOO16",
-    "url": "https://www.youtube.com/watch?v=QtjPQfHY5PA",
-    "channel": "MortaL",
-    "thumbnail": "https://i.ytimg.com/vi/QtjPQfHY5PA/hqdefault.jpg",
-    "duration": 11395,
-    "category": "gaming"
-  },
-  {
-    "id": "oguPHKrcUZw",
-    "title": "Am I India's BEST *Ultimate Royale Player? 🔱",
-    "url": "https://www.youtube.com/watch?v=oguPHKrcUZw",
-    "channel": "KemO",
-    "thumbnail": "https://i.ytimg.com/vi/oguPHKrcUZw/hqdefault.jpg",
-    "duration": 1040,
-    "category": "gaming"
-  },
-  {
-    "id": "hSVrqDX2ykw",
-    "title": "20 KD Player Vs Pro Streamers + TDM Players They Called me H@CKER 🔥1v4 Clutches !🧠 #bgmi",
-    "url": "https://www.youtube.com/watch?v=hSVrqDX2ykw",
-    "channel": "Froakie Gaming ",
-    "thumbnail": "https://i.ytimg.com/vi/hSVrqDX2ykw/hqdefault.jpg",
-    "duration": 1511,
+    "id": "HAhgV8phFvQ",
+    "title": "BGMI LIVE  | Round2hell | Wasim Gaming",
+    "url": "https://www.youtube.com/watch?v=HAhgV8phFvQ",
+    "channel": "Wasim Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/HAhgV8phFvQ/hqdefault.jpg",
+    "duration": 19300,
     "category": "gaming"
   },
   {
@@ -1323,12 +1233,39 @@
     "category": "gaming"
   },
   {
-    "id": "zgwEWArl0SA",
-    "title": "60 KILLS😱IN 2 MATCHES NEW SEASON BEST PROMOTION MATCH GAMEPLAY😍PUBG Mobile - BGMI",
-    "url": "https://www.youtube.com/watch?v=zgwEWArl0SA",
+    "id": "StIpvAf5RSw",
+    "title": "‼️9+ Pro STREAMERS vs Athena Gaming in UltimateRoyale - Athena Gaming Back after 5 years ?💀",
+    "url": "https://www.youtube.com/watch?v=StIpvAf5RSw",
+    "channel": "Zodd Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/StIpvAf5RSw/hqdefault.jpg",
+    "duration": 1288,
+    "category": "gaming"
+  },
+  {
+    "id": "w9KJWqYxcLs",
+    "title": "70 KILLS🔥IN 20 MINUTES NEW FASTEST RUSH GAMEPLAY🥵PUBG Mobile - BGMI",
+    "url": "https://www.youtube.com/watch?v=w9KJWqYxcLs",
     "channel": "Fatih GAMING",
-    "thumbnail": "https://i.ytimg.com/vi/zgwEWArl0SA/hqdefault.jpg",
-    "duration": 1209,
+    "thumbnail": "https://i.ytimg.com/vi/w9KJWqYxcLs/hqdefault.jpg",
+    "duration": 1196,
+    "category": "gaming"
+  },
+  {
+    "id": "7yG50Bc01rg",
+    "title": "41 Solo Kills!!😱 MY NEW SEASON BEST GAMEPLAY in PUBG Mobile😍 BGMI",
+    "url": "https://www.youtube.com/watch?v=7yG50Bc01rg",
+    "channel": "Fatih GAMING",
+    "thumbnail": "https://i.ytimg.com/vi/7yG50Bc01rg/hqdefault.jpg",
+    "duration": 1015,
+    "category": "gaming"
+  },
+  {
+    "id": "soUGfOxVL9M",
+    "title": "CRYOVEIL WITCH CRATE OPENING! | RUSH GAMEPLAY WMAX | BGMI LIVE",
+    "url": "https://www.youtube.com/watch?v=soUGfOxVL9M",
+    "channel": "Max Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/soUGfOxVL9M/hqdefault.jpg",
+    "duration": 11175,
     "category": "gaming"
   },
   {
@@ -1341,21 +1278,39 @@
     "category": "gaming"
   },
   {
-    "id": "win5cdH0yBs",
-    "title": "MP40💪99% Headshot🎯28 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
-    "url": "https://www.youtube.com/watch?v=win5cdH0yBs",
-    "channel": "LYUNA FF",
-    "thumbnail": "https://i.ytimg.com/vi/win5cdH0yBs/hqdefault.jpg",
-    "duration": 1212,
+    "id": "cMPe9gBi1gE",
+    "title": "ULTIMATE ROYAL AGGRESSIVE LOBBY VS WMAX | JANWAR GAMEPLAY ON LIVE! | BGMI LIVE",
+    "url": "https://www.youtube.com/watch?v=cMPe9gBi1gE",
+    "channel": "Max Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/cMPe9gBi1gE/hqdefault.jpg",
+    "duration": 11466,
     "category": "gaming"
   },
   {
-    "id": "tsNEH8lrDB0",
-    "title": "FROST AWM💪99% Headshot🎯36 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
-    "url": "https://www.youtube.com/watch?v=tsNEH8lrDB0",
-    "channel": "LYUNA FF",
-    "thumbnail": "https://i.ytimg.com/vi/tsNEH8lrDB0/hqdefault.jpg",
-    "duration": 1612,
+    "id": "w0EblQC7WBI",
+    "title": "78 KILLS🔥IN 20 MINUTES NEW FASTEST RUSH GAMEPLAY🥵PUBG Mobile - BGMI",
+    "url": "https://www.youtube.com/watch?v=w0EblQC7WBI",
+    "channel": "Fatih GAMING",
+    "thumbnail": "https://i.ytimg.com/vi/w0EblQC7WBI/hqdefault.jpg",
+    "duration": 1280,
+    "category": "gaming"
+  },
+  {
+    "id": "GNGrwXtixmU",
+    "title": "PLAYING LEGEND LOBBY IN ULTIMATE ROYALE ❤️‍🔥 BGMI LIVE w BIXI",
+    "url": "https://www.youtube.com/watch?v=GNGrwXtixmU",
+    "channel": "Bixi OP",
+    "thumbnail": "https://i.ytimg.com/vi/GNGrwXtixmU/hqdefault.jpg",
+    "duration": 13636,
+    "category": "gaming"
+  },
+  {
+    "id": "PNV5ZjwRZGU",
+    "title": "Bixi OP vs CRAZIEST CONQUEROR LOBBY 🔥 Intense Solo vs Squad Gameplay & Clutches | BGMI",
+    "url": "https://www.youtube.com/watch?v=PNV5ZjwRZGU",
+    "channel": "Bixi OP",
+    "thumbnail": "https://i.ytimg.com/vi/PNV5ZjwRZGU/hqdefault.jpg",
+    "duration": 949,
     "category": "gaming"
   },
   {
@@ -1368,6 +1323,15 @@
     "category": "gaming"
   },
   {
+    "id": "tsNEH8lrDB0",
+    "title": "FROST AWM💪99% Headshot🎯36 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=tsNEH8lrDB0",
+    "channel": "LYUNA FF",
+    "thumbnail": "https://i.ytimg.com/vi/tsNEH8lrDB0/hqdefault.jpg",
+    "duration": 1612,
+    "category": "gaming"
+  },
+  {
     "id": "cLIQkjDW1es",
     "title": "FROSTY SNOWMAN⛄99% Headshot🎯34 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
     "url": "https://www.youtube.com/watch?v=cLIQkjDW1es",
@@ -1377,48 +1341,39 @@
     "category": "gaming"
   },
   {
-    "id": "M1vLAT7BA5Y",
-    "title": "🔴 Free Fire LIVE 🖥️ | ⚡ Headshot King Is Back | MADDY FF #freefire #live #maddyff",
-    "url": "https://www.youtube.com/watch?v=M1vLAT7BA5Y",
-    "channel": "Only MADDY",
-    "thumbnail": "https://i.ytimg.com/vi/M1vLAT7BA5Y/hqdefault.jpg",
-    "duration": 0,
-    "category": "gaming"
-  },
-  {
-    "id": "z_JBDnQBQEI",
-    "title": "BEN10👽99% Headshot🎯31 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
-    "url": "https://www.youtube.com/watch?v=z_JBDnQBQEI",
+    "id": "win5cdH0yBs",
+    "title": "MP40💪99% Headshot🎯28 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=win5cdH0yBs",
     "channel": "LYUNA FF",
-    "thumbnail": "https://i.ytimg.com/vi/z_JBDnQBQEI/hqdefault.jpg",
-    "duration": 1514,
+    "thumbnail": "https://i.ytimg.com/vi/win5cdH0yBs/hqdefault.jpg",
+    "duration": 1212,
     "category": "gaming"
   },
   {
-    "id": "hl84QLPB_5k",
-    "title": "SOLO VS SQUAD Full Gameplay ☀️ 42 Kills Unlucky",
-    "url": "https://www.youtube.com/watch?v=hl84QLPB_5k",
-    "channel": "BILLO GAMING",
-    "thumbnail": "https://i.ytimg.com/vi/hl84QLPB_5k/hqdefault.jpg",
-    "duration": 1556,
+    "id": "MsoAYMQJIfg",
+    "title": "25 KILLS + BOOYAH 🏆 | BR RANKED SOLO VS SQUAD | HANDCAM FULL GAMEPLAY | SMOOTH RUSH | FREE FIRE",
+    "url": "https://www.youtube.com/watch?v=MsoAYMQJIfg",
+    "channel": "MiniGamer",
+    "thumbnail": "https://i.ytimg.com/vi/MsoAYMQJIfg/hqdefault.jpg",
+    "duration": 490,
     "category": "gaming"
   },
   {
-    "id": "zzSscDN6aQ0",
-    "title": "Free Fire Live 🔥 New CS Rank 😱 #shortlive  #freefire #freefirelive #rggamer",
-    "url": "https://www.youtube.com/watch?v=zzSscDN6aQ0",
-    "channel": "RG Gamer Live",
-    "thumbnail": "https://i.ytimg.com/vi/zzSscDN6aQ0/hqdefault.jpg",
-    "duration": 0,
+    "id": "w6xnSkfr1iY",
+    "title": "77 kills 💪 M4A1+MP5 99%Headshot Rate ⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=w6xnSkfr1iY",
+    "channel": "RETRO ATTACK FF",
+    "thumbnail": "https://i.ytimg.com/vi/w6xnSkfr1iY/hqdefault.jpg",
+    "duration": 1638,
     "category": "gaming"
   },
   {
-    "id": "LHbDIUP1auQ",
-    "title": "World Record? 36 Kills in Duo vs Squad Must Watch Gameplay - Garena Free Fire",
-    "url": "https://www.youtube.com/watch?v=LHbDIUP1auQ",
-    "channel": "Total Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/LHbDIUP1auQ/hqdefault.jpg",
-    "duration": 1017,
+    "id": "ComCeX-h0r0",
+    "title": "WINTERLAND 2026❄️ 99% Headshot🎯27 Kill⚡|Duo vs Squad Full Gameplay | iPhone 16 Pro Max📱| Free Fire",
+    "url": "https://www.youtube.com/watch?v=ComCeX-h0r0",
+    "channel": "Black Heart FF ",
+    "thumbnail": "https://i.ytimg.com/vi/ComCeX-h0r0/hqdefault.jpg",
+    "duration": 1039,
     "category": "gaming"
   },
   {
@@ -1431,138 +1386,120 @@
     "category": "gaming"
   },
   {
-    "id": "3qgdTOyfUcM",
-    "title": "WOODPECKER💪99% Headshot🎯28 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
-    "url": "https://www.youtube.com/watch?v=3qgdTOyfUcM",
-    "channel": "LYUNA FF",
-    "thumbnail": "https://i.ytimg.com/vi/3qgdTOyfUcM/hqdefault.jpg",
-    "duration": 1401,
+    "id": "2zLE85Wo9z0",
+    "title": "free fire gameplay 2 finger handcam 🎀 infinix gt 20 pro ",
+    "url": "https://www.youtube.com/watch?v=2zLE85Wo9z0",
+    "channel": "AMOR IS LIVE",
+    "thumbnail": "https://i.ytimg.com/vi/2zLE85Wo9z0/hqdefault.jpg",
+    "duration": 892,
     "category": "gaming"
   },
   {
-    "id": "7-QXGy7MOOo",
-    "title": "❄️OB56 NEW WINTERLAND🥶UPDATE FREE FIRE TAMIL | BOOYAH STREAK PUSHING 🔥|FFK PRASANTH",
-    "url": "https://www.youtube.com/watch?v=7-QXGy7MOOo",
-    "channel": "FFK Prasanth",
-    "thumbnail": "https://i.ytimg.com/vi/7-QXGy7MOOo/hqdefault.jpg",
-    "duration": 0,
+    "id": "BOyj_t-a9JM",
+    "title": "SKORP+SKS💪99% Headshot🎯42 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=BOyj_t-a9JM",
+    "channel": "Asif Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/BOyj_t-a9JM/hqdefault.jpg",
+    "duration": 1069,
     "category": "gaming"
   },
   {
-    "id": "SEFE4F7YRig",
-    "title": "STORM SCORP💪99% Headshot🎯31 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
-    "url": "https://www.youtube.com/watch?v=SEFE4F7YRig",
-    "channel": "LYUNA FF",
-    "thumbnail": "https://i.ytimg.com/vi/SEFE4F7YRig/hqdefault.jpg",
-    "duration": 1265,
+    "id": "Hy6vn0FER5g",
+    "title": "78 kills 💪 WOODPECKER+MP40 99%Headshot Rate ⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=Hy6vn0FER5g",
+    "channel": "RETRO ATTACK FF",
+    "thumbnail": "https://i.ytimg.com/vi/Hy6vn0FER5g/hqdefault.jpg",
+    "duration": 1651,
     "category": "gaming"
   },
   {
-    "id": "WuWDodQDDyo",
-    "title": "Crazy Lobby 🤯 90% Headshot Rate ⚡| Squad Vs Squad🪂[ Full Gameplay ] intel i5 🖥 Freefire",
-    "url": "https://www.youtube.com/watch?v=WuWDodQDDyo",
-    "channel": "Anika Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/WuWDodQDDyo/hqdefault.jpg",
-    "duration": 962,
+    "id": "FhDtKLlmDzY",
+    "title": "Free Fire Ultra graphics Iphone 6s 25kill gameplay + 1gb ram+MACRO 2026🔥",
+    "url": "https://www.youtube.com/watch?v=FhDtKLlmDzY",
+    "channel": "ESPORT HAND CAM",
+    "thumbnail": "https://i.ytimg.com/vi/FhDtKLlmDzY/hqdefault.jpg",
+    "duration": 961,
     "category": "gaming"
   },
   {
-    "id": "8v8YsrPRQy0",
-    "title": "[B2K] 31 KILLS Insane Free Fire Gameplay 🔥#freefire #garenafreefire #b2k",
-    "url": "https://www.youtube.com/watch?v=8v8YsrPRQy0",
-    "channel": "Born2Kill",
-    "thumbnail": "https://i.ytimg.com/vi/8v8YsrPRQy0/hqdefault.jpg",
-    "duration": 638,
+    "id": "d24BxwCwzic",
+    "title": "67 kills 💪 SCAR+MP40 99%Headshot Rate ⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=d24BxwCwzic",
+    "channel": "RETRO ATTACK FF",
+    "thumbnail": "https://i.ytimg.com/vi/d24BxwCwzic/hqdefault.jpg",
+    "duration": 1613,
     "category": "gaming"
   },
   {
-    "id": "TLIHyWuzDVo",
-    "title": "WINTER EVENT + UMP 💪 99% Headshot🎯 96 Kills⚡| 1 VS 4 IMPOSSÍVEL? 😈 FREE FIRE SOLO",
-    "url": "https://www.youtube.com/watch?v=TLIHyWuzDVo",
-    "channel": "EPIC FF YT",
-    "thumbnail": "https://i.ytimg.com/vi/TLIHyWuzDVo/hqdefault.jpg",
-    "duration": 1968,
-    "category": "gaming"
-  },
-  {
-    "id": "B9Sxzd6Haac",
-    "title": "38 Kill 💪M4A1+UMP 99%Headshot Rate ⚡| Solo Vs Squad 🪂[ Full Gameplay ] FreeFire",
-    "url": "https://www.youtube.com/watch?v=B9Sxzd6Haac",
+    "id": "oUDwJRa2f5U",
+    "title": "27 Kill❄️WINTERLAND AWM+AWM 99%Headshot Rate ⚡| Solo Vs Squad🪂[ Full Gameplay ] intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=oUDwJRa2f5U",
     "channel": "INDIAN AWM",
-    "thumbnail": "https://i.ytimg.com/vi/B9Sxzd6Haac/hqdefault.jpg",
-    "duration": 1064,
+    "thumbnail": "https://i.ytimg.com/vi/oUDwJRa2f5U/hqdefault.jpg",
+    "duration": 1326,
     "category": "gaming"
   },
   {
-    "id": "7ZbUtJdT9bI",
-    "title": "New Gun+UMP 💪99% Headshot🎯79 Kills⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
-    "url": "https://www.youtube.com/watch?v=7ZbUtJdT9bI",
-    "channel": "NADIYA FF 2.0",
-    "thumbnail": "https://i.ytimg.com/vi/7ZbUtJdT9bI/hqdefault.jpg",
-    "duration": 1686,
+    "id": "7fzDoM8IpZU",
+    "title": "30 Kill❄️WOODPECKER+UMP 99%Headshot Rate ⚡| Duo Vs Squad🪂[ Full Gameplay ] intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=7fzDoM8IpZU",
+    "channel": "INDIAN AWM",
+    "thumbnail": "https://i.ytimg.com/vi/7fzDoM8IpZU/hqdefault.jpg",
+    "duration": 1202,
     "category": "gaming"
   },
   {
-    "id": "mzpTzkcL93E",
-    "title": "SOLO VS SQUAD WITH**🤫 | GARENA FREE FIRE GAMEPLAY",
-    "url": "https://www.youtube.com/watch?v=mzpTzkcL93E",
-    "channel": "Total Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/mzpTzkcL93E/hqdefault.jpg",
-    "duration": 917,
+    "id": "oa_8cF9XnWQ",
+    "title": "AC80+SKORP💪99% Headshot🎯38 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=oa_8cF9XnWQ",
+    "channel": "Asif Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/oa_8cF9XnWQ/hqdefault.jpg",
+    "duration": 988,
     "category": "gaming"
   },
   {
-    "id": "1rDNVAjj9ro",
-    "title": "FROM ZERO TO MILLIONAIRE: Slither.io Cash Grind LIVE! #live #livestream #gaming",
-    "url": "https://www.youtube.com/watch?v=1rDNVAjj9ro",
-    "channel": "NEWK GAMING OP",
-    "thumbnail": "https://i.ytimg.com/vi/1rDNVAjj9ro/hqdefault.jpg",
-    "duration": 0,
+    "id": "3mx5xfOeb4I",
+    "title": "WINTERLAND 2026❄️PARAFAL+UMP 99%Headshot Rate ⚡| Duo Vs Squad🪂[ Full Gameplay ] intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=3mx5xfOeb4I",
+    "channel": "INDIAN AWM",
+    "thumbnail": "https://i.ytimg.com/vi/3mx5xfOeb4I/hqdefault.jpg",
+    "duration": 1423,
     "category": "gaming"
   },
   {
-    "id": "ai_bE3G0vY0",
-    "title": "🔴24/7 Super Mario Marathon Livestream 👲👸🍄 [CLASSIC GAMES] 🎮",
-    "url": "https://www.youtube.com/watch?v=ai_bE3G0vY0",
-    "channel": "Game Master TV",
-    "thumbnail": "https://i.ytimg.com/vi/ai_bE3G0vY0/hqdefault.jpg",
-    "duration": 0,
+    "id": "o99WJq7i0A4",
+    "title": "WOODPECKER💪99% Headshot🎯44 Kill⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=o99WJq7i0A4",
+    "channel": "Asif Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/o99WJq7i0A4/hqdefault.jpg",
+    "duration": 863,
     "category": "gaming"
   },
   {
-    "id": "CFsbUPtZtrs",
-    "title": "GTA V Live 🔥| #gta #gtav #gtavlive #shortsfeed #gaming",
-    "url": "https://www.youtube.com/watch?v=CFsbUPtZtrs",
-    "channel": "ZOCO GAMING 2.0",
-    "thumbnail": "https://i.ytimg.com/vi/CFsbUPtZtrs/hqdefault.jpg",
-    "duration": 0,
+    "id": "DSes0XO1nkc",
+    "title": "32 Kill 💪 NEW GUN M7 +MP40 99%Headshot Rate ⚡| Solo Vs Squad 🪂[ Full Gameplay ] intel i7💻Freefire",
+    "url": "https://www.youtube.com/watch?v=DSes0XO1nkc",
+    "channel": "INDIAN AWM",
+    "thumbnail": "https://i.ytimg.com/vi/DSes0XO1nkc/hqdefault.jpg",
+    "duration": 1200,
     "category": "gaming"
   },
   {
-    "id": "y8kg545yI6g",
-    "title": "Pistols Only Livestream!",
-    "url": "https://www.youtube.com/watch?v=y8kg545yI6g",
-    "channel": "KG Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/y8kg545yI6g/hqdefault.jpg",
-    "duration": 3271,
+    "id": "IqKbqWmZ44c",
+    "title": "79 kills 💪 WOODPECKER+MP40 99%Headshot Rate ⚡| Solo Vs Squad Full Gameplay | intel i5 🖥 Freefire",
+    "url": "https://www.youtube.com/watch?v=IqKbqWmZ44c",
+    "channel": "RETRO ATTACK FF",
+    "thumbnail": "https://i.ytimg.com/vi/IqKbqWmZ44c/hqdefault.jpg",
+    "duration": 1672,
     "category": "gaming"
   },
   {
-    "id": "hwG3bvxkSJQ",
-    "title": "The Last Of Us | 24/7 STREAM The Complete Story | 3 Full Games [Grounded Difficulty]",
-    "url": "https://www.youtube.com/watch?v=hwG3bvxkSJQ",
-    "channel": "SourceSpy91",
-    "thumbnail": "https://i.ytimg.com/vi/hwG3bvxkSJQ/hqdefault.jpg",
-    "duration": 0,
-    "category": "gaming"
-  },
-  {
-    "id": "0OAHjyMJiTA",
-    "title": "🔴 24/7 RESIDENT EVIL Community Stream❗Eat/Sleep/Study/Relax❗by Weiss Network TV",
-    "url": "https://www.youtube.com/watch?v=0OAHjyMJiTA",
-    "channel": "Weiss Network TV",
-    "thumbnail": "https://i.ytimg.com/vi/0OAHjyMJiTA/hqdefault.jpg",
-    "duration": 0,
+    "id": "WY4dN_RJh-8",
+    "title": "🔴 LIVE! - INFINITE WIN STREAK 45+ in FORTNITE! (NEVER LOSING)",
+    "url": "https://www.youtube.com/watch?v=WY4dN_RJh-8",
+    "channel": "Typical Gamer",
+    "thumbnail": "https://i.ytimg.com/vi/WY4dN_RJh-8/hqdefault.jpg",
+    "duration": 25354,
     "category": "gaming"
   },
   {
@@ -1571,42 +1508,6 @@
     "url": "https://www.youtube.com/watch?v=EVAcnp2ZYI0",
     "channel": "GameGrumps",
     "thumbnail": "https://i.ytimg.com/vi/EVAcnp2ZYI0/hqdefault.jpg",
-    "duration": 0,
-    "category": "gaming"
-  },
-  {
-    "id": "pHXnjGL3QUU",
-    "title": "🔴24/7 Playstation [PS1] Classic Games Walkthroughs",
-    "url": "https://www.youtube.com/watch?v=pHXnjGL3QUU",
-    "channel": "Kawaii Games",
-    "thumbnail": "https://i.ytimg.com/vi/pHXnjGL3QUU/hqdefault.jpg",
-    "duration": 0,
-    "category": "gaming"
-  },
-  {
-    "id": "bKLA5UgPVkQ",
-    "title": "If I Started Streaming Games in 2026, I’d Do This!",
-    "url": "https://www.youtube.com/watch?v=bKLA5UgPVkQ",
-    "channel": "MidnightMan",
-    "thumbnail": "https://i.ytimg.com/vi/bKLA5UgPVkQ/hqdefault.jpg",
-    "duration": 1002,
-    "category": "gaming"
-  },
-  {
-    "id": "oM4L1nCU7xI",
-    "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
-    "url": "https://www.youtube.com/watch?v=oM4L1nCU7xI",
-    "channel": "HWC Gamerz",
-    "thumbnail": "https://i.ytimg.com/vi/oM4L1nCU7xI/hqdefault.jpg",
-    "duration": 0,
-    "category": "gaming"
-  },
-  {
-    "id": "YDVgsFehO_k",
-    "title": "🔴 GTA 5 LIVE WITH UMESHGAMINGLIVE 🤯#gta5online #gta5 #shortsfeed #shortlive",
-    "url": "https://www.youtube.com/watch?v=YDVgsFehO_k",
-    "channel": "UMESH GAMING LIVE",
-    "thumbnail": "https://i.ytimg.com/vi/YDVgsFehO_k/hqdefault.jpg",
     "duration": 0,
     "category": "gaming"
   },
@@ -1629,12 +1530,12 @@
     "category": "gaming"
   },
   {
-    "id": "Hpl6AKXcv-U",
-    "title": "WARDOGS | Livestream Announcement",
-    "url": "https://www.youtube.com/watch?v=Hpl6AKXcv-U",
-    "channel": "BULKHEAD",
-    "thumbnail": "https://i.ytimg.com/vi/Hpl6AKXcv-U/hqdefault.jpg",
-    "duration": 302,
+    "id": "ZGt4s0mdedc",
+    "title": "Hi ",
+    "url": "https://www.youtube.com/watch?v=ZGt4s0mdedc",
+    "channel": "Orrie Damon",
+    "thumbnail": "https://i.ytimg.com/vi/ZGt4s0mdedc/hqdefault.jpg",
+    "duration": 3645,
     "category": "gaming"
   },
   {
@@ -1647,6 +1548,42 @@
     "category": "gaming"
   },
   {
+    "id": "ai_bE3G0vY0",
+    "title": "🔴24/7 Super Mario Marathon Livestream 👲👸🍄 [CLASSIC GAMES] 🎮",
+    "url": "https://www.youtube.com/watch?v=ai_bE3G0vY0",
+    "channel": "Game Master TV",
+    "thumbnail": "https://i.ytimg.com/vi/ai_bE3G0vY0/hqdefault.jpg",
+    "duration": 0,
+    "category": "gaming"
+  },
+  {
+    "id": "bKLA5UgPVkQ",
+    "title": "If I Started Streaming Games in 2026, I’d Do This!",
+    "url": "https://www.youtube.com/watch?v=bKLA5UgPVkQ",
+    "channel": "MidnightMan",
+    "thumbnail": "https://i.ytimg.com/vi/bKLA5UgPVkQ/hqdefault.jpg",
+    "duration": 1002,
+    "category": "gaming"
+  },
+  {
+    "id": "pHXnjGL3QUU",
+    "title": "🔴24/7 Playstation [PS1] Classic Games Walkthroughs",
+    "url": "https://www.youtube.com/watch?v=pHXnjGL3QUU",
+    "channel": "Kawaii Games",
+    "thumbnail": "https://i.ytimg.com/vi/pHXnjGL3QUU/hqdefault.jpg",
+    "duration": 0,
+    "category": "gaming"
+  },
+  {
+    "id": "2BzzL39yxYU",
+    "title": "THE GAME AWARDS 2026: Official Livestream (The Weeknd, The Witcher 4, Lady Gaga, BioShock)",
+    "url": "https://www.youtube.com/watch?v=2BzzL39yxYU",
+    "channel": "thegameawards",
+    "thumbnail": "https://i.ytimg.com/vi/2BzzL39yxYU/hqdefault.jpg",
+    "duration": 13937,
+    "category": "gaming"
+  },
+  {
     "id": "TEjqE6kl9Ek",
     "title": "Hunting Down the LEGENDARY IBEX!!! (Livestream)",
     "url": "https://www.youtube.com/watch?v=TEjqE6kl9Ek",
@@ -1656,21 +1593,84 @@
     "category": "gaming"
   },
   {
-    "id": "ZGt4s0mdedc",
-    "title": "GAMES LIVESTREAM!!! ///kahoot///",
-    "url": "https://www.youtube.com/watch?v=ZGt4s0mdedc",
-    "channel": "Orrie Damon",
-    "thumbnail": "https://i.ytimg.com/vi/ZGt4s0mdedc/hqdefault.jpg",
-    "duration": 3645,
+    "id": "e4btzGOXd_g",
+    "title": "🔴24/7 Old School DMZ Archives Live Stream",
+    "url": "https://www.youtube.com/watch?v=e4btzGOXd_g",
+    "channel": "ON1C+",
+    "thumbnail": "https://i.ytimg.com/vi/e4btzGOXd_g/hqdefault.jpg",
+    "duration": 0,
     "category": "gaming"
   },
   {
-    "id": "_joOFfmjnJQ",
-    "title": "GTA 5 SHORTS LIVE #gaming",
-    "url": "https://www.youtube.com/watch?v=_joOFfmjnJQ",
-    "channel": "Raajoo Gaming",
-    "thumbnail": "https://i.ytimg.com/vi/_joOFfmjnJQ/hqdefault.jpg",
-    "duration": 3662,
+    "id": "y8kg545yI6g",
+    "title": "Pistols Only Livestream!",
+    "url": "https://www.youtube.com/watch?v=y8kg545yI6g",
+    "channel": "KG Gaming",
+    "thumbnail": "https://i.ytimg.com/vi/y8kg545yI6g/hqdefault.jpg",
+    "duration": 3271,
+    "category": "gaming"
+  },
+  {
+    "id": "q1ziIll2AQY",
+    "title": "FROM ZERO TO MILLIONAIRE: Slither.io Cash Grind LIVE! #live #livestream #gaming",
+    "url": "https://www.youtube.com/watch?v=q1ziIll2AQY",
+    "channel": "NEWK GAMING OP",
+    "thumbnail": "https://i.ytimg.com/vi/q1ziIll2AQY/hqdefault.jpg",
+    "duration": 8399,
+    "category": "gaming"
+  },
+  {
+    "id": "vX8sTIuKI-E",
+    "title": "My Viewers Keep Seeing A Ghost in My Livestream and it has me hitting new high notes (awesome game)",
+    "url": "https://www.youtube.com/watch?v=vX8sTIuKI-E",
+    "channel": "Kubz Scouts",
+    "thumbnail": "https://i.ytimg.com/vi/vX8sTIuKI-E/hqdefault.jpg",
+    "duration": 2782,
+    "category": "gaming"
+  },
+  {
+    "id": "RpRL0LPXykg",
+    "title": "🔴24/7 BrookHaven RP Playing With Viewers | Private BrookHaven Server | Xbox PS4 PC Mobile | (ReRun)",
+    "url": "https://www.youtube.com/watch?v=RpRL0LPXykg",
+    "channel": "SunDry",
+    "thumbnail": "https://i.ytimg.com/vi/RpRL0LPXykg/hqdefault.jpg",
+    "duration": 0,
+    "category": "gaming"
+  },
+  {
+    "id": "vcHzXRSuJHQ",
+    "title": "OHMWRECKER LIVE! #97 - HALLOWEEN: THE GAME LIVESTREAM! 🔪",
+    "url": "https://www.youtube.com/watch?v=vcHzXRSuJHQ",
+    "channel": "Ohmwrecker / Maskedgamer",
+    "thumbnail": "https://i.ytimg.com/vi/vcHzXRSuJHQ/hqdefault.jpg",
+    "duration": 26577,
+    "category": "gaming"
+  },
+  {
+    "id": "Hpl6AKXcv-U",
+    "title": "WARDOGS | Livestream Announcement",
+    "url": "https://www.youtube.com/watch?v=Hpl6AKXcv-U",
+    "channel": "BULKHEAD",
+    "thumbnail": "https://i.ytimg.com/vi/Hpl6AKXcv-U/hqdefault.jpg",
+    "duration": 302,
+    "category": "gaming"
+  },
+  {
+    "id": "oGFRSXg5BAA",
+    "title": "FROM ZERO TO MILLIONAIRE: Slither.io Cash Grind LIVE! #live #livestream #gaming",
+    "url": "https://www.youtube.com/watch?v=oGFRSXg5BAA",
+    "channel": "NEWK GAMING OP",
+    "thumbnail": "https://i.ytimg.com/vi/oGFRSXg5BAA/hqdefault.jpg",
+    "duration": 11628,
+    "category": "gaming"
+  },
+  {
+    "id": "-ZUuNYk6xu0",
+    "title": "The Isle Livestream Shenanigans!",
+    "url": "https://www.youtube.com/watch?v=-ZUuNYk6xu0",
+    "channel": "TheGamingBeaver",
+    "thumbnail": "https://i.ytimg.com/vi/-ZUuNYk6xu0/hqdefault.jpg",
+    "duration": 14961,
     "category": "gaming"
   }
 ]
