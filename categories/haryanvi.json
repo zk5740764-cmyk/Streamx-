@@ -18,42 +18,6 @@
     "category": "haryanvi"
   },
   {
-    "id": "NvSoTQd84fs",
-    "title": "SAVDHAAN INDIA (Official Videos) Masoom Sharma | Khushi Baliyan, Swara Verma, New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=NvSoTQd84fs",
-    "channel": "Ban Kafila Music and Masoom Sharma",
-    "thumbnail": "https://i.ytimg.com/vi/NvSoTQd84fs/hqdefault.jpg",
-    "duration": 187,
-    "category": "haryanvi"
-  },
-  {
-    "id": "ZvXN0TcZLfQ",
-    "title": "Fortuner (Official Video) Gulshan Music,Jaat Nia,Ruchika Jangid | New Haryanvi Songs Haryanavi 2026",
-    "url": "https://www.youtube.com/watch?v=ZvXN0TcZLfQ",
-    "channel": "VATS RECORDS",
-    "thumbnail": "https://i.ytimg.com/vi/ZvXN0TcZLfQ/hqdefault.jpg",
-    "duration": 173,
-    "category": "haryanvi"
-  },
-  {
-    "id": "s7sf9Fn_9cM",
-    "title": "Nanhi Nanhi Boond (Full Video) | Kirti Kumar Satta, Peehu Yadav, Farmani Naaz | Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=s7sf9Fn_9cM",
-    "channel": "Vistaar Music",
-    "thumbnail": "https://i.ytimg.com/vi/s7sf9Fn_9cM/hqdefault.jpg",
-    "duration": 207,
-    "category": "haryanvi"
-  },
-  {
-    "id": "Dj__YR4EaCE",
-    "title": "Gulzaar Chhaniwala - Just Listen (Official Video) New Haryanvi Song 2026 | T-Series Haryanvi",
-    "url": "https://www.youtube.com/watch?v=Dj__YR4EaCE",
-    "channel": "T-SERIES HARYANVI",
-    "thumbnail": "https://i.ytimg.com/vi/Dj__YR4EaCE/hqdefault.jpg",
-    "duration": 169,
-    "category": "haryanvi"
-  },
-  {
     "id": "vPn-RPIqe4w",
     "title": "Burst Mode (Official Video) | Bintu Pabra | Shiva Choudhary | Sihag Muzik | Sarwang Music",
     "url": "https://www.youtube.com/watch?v=vPn-RPIqe4w",
@@ -69,6 +33,33 @@
     "channel": "Hit Music Global",
     "thumbnail": "https://i.ytimg.com/vi/JkvX6SSC_ro/hqdefault.jpg",
     "duration": 172,
+    "category": "haryanvi"
+  },
+  {
+    "id": "ZvXN0TcZLfQ",
+    "title": "Fortuner (Official Video) Gulshan Music,Jaat Nia,Ruchika Jangid | New Haryanvi Songs Haryanavi 2026",
+    "url": "https://www.youtube.com/watch?v=ZvXN0TcZLfQ",
+    "channel": "VATS RECORDS",
+    "thumbnail": "https://i.ytimg.com/vi/ZvXN0TcZLfQ/hqdefault.jpg",
+    "duration": 173,
+    "category": "haryanvi"
+  },
+  {
+    "id": "NvSoTQd84fs",
+    "title": "SAVDHAAN INDIA (Official Videos) Masoom Sharma | Khushi Baliyan, Swara Verma, New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=NvSoTQd84fs",
+    "channel": "Ban Kafila Music and Masoom Sharma",
+    "thumbnail": "https://i.ytimg.com/vi/NvSoTQd84fs/hqdefault.jpg",
+    "duration": 187,
+    "category": "haryanvi"
+  },
+  {
+    "id": "Dj__YR4EaCE",
+    "title": "Gulzaar Chhaniwala - Just Listen (Official Video) New Haryanvi Song 2026 | T-Series Haryanvi",
+    "url": "https://www.youtube.com/watch?v=Dj__YR4EaCE",
+    "channel": "T-SERIES HARYANVI",
+    "thumbnail": "https://i.ytimg.com/vi/Dj__YR4EaCE/hqdefault.jpg",
+    "duration": 169,
     "category": "haryanvi"
   },
   {
@@ -99,6 +90,33 @@
     "category": "haryanvi"
   },
   {
+    "id": "uSlwA5bFHQg",
+    "title": "Old Money | Khasa Aala Chahar &  Manya Yadav | Akshita Sharma | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=uSlwA5bFHQg",
+    "channel": "Zee Music Haryanvi",
+    "thumbnail": "https://i.ytimg.com/vi/uSlwA5bFHQg/hqdefault.jpg",
+    "duration": 197,
+    "category": "haryanvi"
+  },
+  {
+    "id": "s7sf9Fn_9cM",
+    "title": "Nanhi Nanhi Boond (Full Video) | Kirti Kumar Satta, Peehu Yadav, Farmani Naaz | Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=s7sf9Fn_9cM",
+    "channel": "Vistaar Music",
+    "thumbnail": "https://i.ytimg.com/vi/s7sf9Fn_9cM/hqdefault.jpg",
+    "duration": 207,
+    "category": "haryanvi"
+  },
+  {
+    "id": "w4Mk8ixhMZ0",
+    "title": "Hathkadiyan (Official Video) Amanraj Gill | Pragati | Gauhar Dhillon | New Haryanvi Songs 2026",
+    "url": "https://www.youtube.com/watch?v=w4Mk8ixhMZ0",
+    "channel": "Nav Haryanvi and Amanraj Gill",
+    "thumbnail": "https://i.ytimg.com/vi/w4Mk8ixhMZ0/hqdefault.jpg",
+    "duration": 179,
+    "category": "haryanvi"
+  },
+  {
     "id": "cE1zx0k8PTE",
     "title": "Ye Kya Baat Hui (Music Video) | Bintu Pabra, Shiva Choudhary, Khushi Verma | New Haryanvi Songs 2026",
     "url": "https://www.youtube.com/watch?v=cE1zx0k8PTE",
@@ -117,39 +135,12 @@
     "category": "haryanvi"
   },
   {
-    "id": "PPYTDfFFlJc",
-    "title": "Ek Baar (Official Video) Bintu Pabra | New Haryanvi Song 2026 | T-Series Haryanvi",
-    "url": "https://www.youtube.com/watch?v=PPYTDfFFlJc",
-    "channel": "T-SERIES HARYANVI",
-    "thumbnail": "https://i.ytimg.com/vi/PPYTDfFFlJc/hqdefault.jpg",
-    "duration": 151,
-    "category": "haryanvi"
-  },
-  {
     "id": "4KLFF1Vz2yg",
     "title": "Lootere (Official Video) Bintu Pabra ft. Shiva Choudhary | New Haryanvi Song 2026 | Dollar Music",
     "url": "https://www.youtube.com/watch?v=4KLFF1Vz2yg",
     "channel": "Dollar Music",
     "thumbnail": "https://i.ytimg.com/vi/4KLFF1Vz2yg/hqdefault.jpg",
     "duration": 231,
-    "category": "haryanvi"
-  },
-  {
-    "id": "w4Mk8ixhMZ0",
-    "title": "Hathkadiyan (Official Video) Amanraj Gill | Pragati | Gauhar Dhillon | New Haryanvi Songs 2026",
-    "url": "https://www.youtube.com/watch?v=w4Mk8ixhMZ0",
-    "channel": "Nav Haryanvi and Amanraj Gill",
-    "thumbnail": "https://i.ytimg.com/vi/w4Mk8ixhMZ0/hqdefault.jpg",
-    "duration": 179,
-    "category": "haryanvi"
-  },
-  {
-    "id": "VjHC_47XEdI",
-    "title": "Chori Teri Aankhya Pe (Official Video) Masoom Sharma | Pranjal Dahiya | Aman J | New Haryanvi Song",
-    "url": "https://www.youtube.com/watch?v=VjHC_47XEdI",
-    "channel": "Laado Music",
-    "thumbnail": "https://i.ytimg.com/vi/VjHC_47XEdI/hqdefault.jpg",
-    "duration": 216,
     "category": "haryanvi"
   },
   {
@@ -162,15 +153,6 @@
     "category": "haryanvi"
   },
   {
-    "id": "PMptadpX4UQ",
-    "title": "NO PLATES (Official Video) Bintu Pabra & Shiva Chaudhary | Pranjal Dahiya | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=PMptadpX4UQ",
-    "channel": "Mahra Tora",
-    "thumbnail": "https://i.ytimg.com/vi/PMptadpX4UQ/hqdefault.jpg",
-    "duration": 213,
-    "category": "haryanvi"
-  },
-  {
     "id": "5-qqDGxTC80",
     "title": "Gundey Aage (Official Video) Naveen Chaudhary | Shiva Choudhary | New Haryanvi Song 2026",
     "url": "https://www.youtube.com/watch?v=5-qqDGxTC80",
@@ -180,30 +162,21 @@
     "category": "haryanvi"
   },
   {
-    "id": "5SDucXWeu74",
-    "title": "Tedi Medi (Official Video) - Sumit Parta | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=5SDucXWeu74",
-    "channel": "Sumit Parta",
-    "thumbnail": "https://i.ytimg.com/vi/5SDucXWeu74/hqdefault.jpg",
-    "duration": 146,
+    "id": "PPYTDfFFlJc",
+    "title": "Ek Baar (Official Video) Bintu Pabra | New Haryanvi Song 2026 | T-Series Haryanvi",
+    "url": "https://www.youtube.com/watch?v=PPYTDfFFlJc",
+    "channel": "T-SERIES HARYANVI",
+    "thumbnail": "https://i.ytimg.com/vi/PPYTDfFFlJc/hqdefault.jpg",
+    "duration": 151,
     "category": "haryanvi"
   },
   {
-    "id": "1UBBH99U_LU",
-    "title": "Bhola Jaat (Official Video) Bintu Pabra | Manisha Sharma | Shivani Yadav | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=1UBBH99U_LU",
-    "channel": "Nav Haryanvi and Bintu Pabra",
-    "thumbnail": "https://i.ytimg.com/vi/1UBBH99U_LU/hqdefault.jpg",
-    "duration": 179,
-    "category": "haryanvi"
-  },
-  {
-    "id": "uSlwA5bFHQg",
-    "title": "Old Money | Khasa Aala Chahar &  Manya Yadav | Akshita Sharma | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=uSlwA5bFHQg",
-    "channel": "Zee Music Haryanvi",
-    "thumbnail": "https://i.ytimg.com/vi/uSlwA5bFHQg/hqdefault.jpg",
-    "duration": 197,
+    "id": "VjHC_47XEdI",
+    "title": "Chori Teri Aankhya Pe (Official Video) Masoom Sharma | Pranjal Dahiya | Aman J | New Haryanvi Song",
+    "url": "https://www.youtube.com/watch?v=VjHC_47XEdI",
+    "channel": "Laado Music",
+    "thumbnail": "https://i.ytimg.com/vi/VjHC_47XEdI/hqdefault.jpg",
+    "duration": 216,
     "category": "haryanvi"
   },
   {
@@ -216,48 +189,21 @@
     "category": "haryanvi"
   },
   {
-    "id": "waA0XNRUEiA",
-    "title": "Signature (Official Video) Mohit Ladhotiya ft. Nidhi Negi | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=waA0XNRUEiA",
-    "channel": "Mohit Ladhotiya",
-    "thumbnail": "https://i.ytimg.com/vi/waA0XNRUEiA/hqdefault.jpg",
-    "duration": 165,
+    "id": "1UBBH99U_LU",
+    "title": "Bhola Jaat (Official Video) Bintu Pabra | Manisha Sharma | Shivani Yadav | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=1UBBH99U_LU",
+    "channel": "Nav Haryanvi and Bintu Pabra",
+    "thumbnail": "https://i.ytimg.com/vi/1UBBH99U_LU/hqdefault.jpg",
+    "duration": 179,
     "category": "haryanvi"
   },
   {
-    "id": "PCNJRSKbWao",
-    "title": "Tedi Medi (8K Special Edition) - Sumit Parta | Haryanvi Song",
-    "url": "https://www.youtube.com/watch?v=PCNJRSKbWao",
-    "channel": "Sumit Parta",
-    "thumbnail": "https://i.ytimg.com/vi/PCNJRSKbWao/hqdefault.jpg",
-    "duration": 146,
-    "category": "haryanvi"
-  },
-  {
-    "id": "cElqmtXVCek",
-    "title": "✓Gori Chitti (Official Video) Shiva Choudhary | Arohi Raghav | New Haryanvi Song 2026 | DJ Song",
-    "url": "https://www.youtube.com/watch?v=cElqmtXVCek",
-    "channel": "Prime Records Haryanvi",
-    "thumbnail": "https://i.ytimg.com/vi/cElqmtXVCek/hqdefault.jpg",
-    "duration": 177,
-    "category": "haryanvi"
-  },
-  {
-    "id": "djv0XCcB9QE",
-    "title": "60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=djv0XCcB9QE",
-    "channel": "Bajewala Records Haryanvi",
-    "thumbnail": "https://i.ytimg.com/vi/djv0XCcB9QE/hqdefault.jpg",
-    "duration": 185,
-    "category": "haryanvi"
-  },
-  {
-    "id": "Yt4E-bbwDpk",
-    "title": "Chhori Bawli (Official Video) Naveen Chaudhary | Mahi Dhaka | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=Yt4E-bbwDpk",
-    "channel": "The Music Lab",
-    "thumbnail": "https://i.ytimg.com/vi/Yt4E-bbwDpk/hqdefault.jpg",
-    "duration": 172,
+    "id": "uqHCAhlwlX0",
+    "title": "GULZAAR CHHANIWALA - Daade ( Official Video ) | Manisha Sharma | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=uqHCAhlwlX0",
+    "channel": "T-SERIES HARYANVI and Gulzaar Chhaniwala",
+    "thumbnail": "https://i.ytimg.com/vi/uqHCAhlwlX0/hqdefault.jpg",
+    "duration": 195,
     "category": "haryanvi"
   },
   {
@@ -270,6 +216,15 @@
     "category": "haryanvi"
   },
   {
+    "id": "djv0XCcB9QE",
+    "title": "60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=djv0XCcB9QE",
+    "channel": "Bajewala Records Haryanvi",
+    "thumbnail": "https://i.ytimg.com/vi/djv0XCcB9QE/hqdefault.jpg",
+    "duration": 185,
+    "category": "haryanvi"
+  },
+  {
     "id": "V42F11aGKyI",
     "title": "Tere Piche (Official Video) Sumit Parta | Xtacy | Sann Sarwang | Sarwang Music",
     "url": "https://www.youtube.com/watch?v=V42F11aGKyI",
@@ -279,21 +234,48 @@
     "category": "haryanvi"
   },
   {
-    "id": "qU5ezUVgovg",
-    "title": "Jaadu (Official Video) - Filmy & Rawme Hooda | Amor EP | Haryanvi Song | Real Music",
-    "url": "https://www.youtube.com/watch?v=qU5ezUVgovg",
-    "channel": "Real Music and Filmy",
-    "thumbnail": "https://i.ytimg.com/vi/qU5ezUVgovg/hqdefault.jpg",
-    "duration": 242,
+    "id": "knW59VAYtUs",
+    "title": "Bolero Badmashan Ki Gadi (Official Video) Masoom Sharma | Srishati Sharma | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=knW59VAYtUs",
+    "channel": "Tuffan Music",
+    "thumbnail": "https://i.ytimg.com/vi/knW59VAYtUs/hqdefault.jpg",
+    "duration": 193,
     "category": "haryanvi"
   },
   {
-    "id": "alX-ld96FpI",
-    "title": "Sintaa - Jadugarni ( Official Music Video)",
-    "url": "https://www.youtube.com/watch?v=alX-ld96FpI",
-    "channel": "Hit Music Global",
-    "thumbnail": "https://i.ytimg.com/vi/alX-ld96FpI/hqdefault.jpg",
-    "duration": 163,
+    "id": "waA0XNRUEiA",
+    "title": "Signature (Official Video) Mohit Ladhotiya ft. Nidhi Negi | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=waA0XNRUEiA",
+    "channel": "Mohit Ladhotiya",
+    "thumbnail": "https://i.ytimg.com/vi/waA0XNRUEiA/hqdefault.jpg",
+    "duration": 165,
+    "category": "haryanvi"
+  },
+  {
+    "id": "3mYZfHANRi4",
+    "title": "SUNDAR (Official Video) Aman Jaji, Harjeet Deewana, Rakesh Majreya, Je Bande Sadi, New Haryanvi Song",
+    "url": "https://www.youtube.com/watch?v=3mYZfHANRi4",
+    "channel": "Folk Station Haryanvi ",
+    "thumbnail": "https://i.ytimg.com/vi/3mYZfHANRi4/hqdefault.jpg",
+    "duration": 212,
+    "category": "haryanvi"
+  },
+  {
+    "id": "PMptadpX4UQ",
+    "title": "NO PLATES (Official Video) Bintu Pabra & Shiva Chaudhary | Pranjal Dahiya | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=PMptadpX4UQ",
+    "channel": "Mahra Tora",
+    "thumbnail": "https://i.ytimg.com/vi/PMptadpX4UQ/hqdefault.jpg",
+    "duration": 213,
+    "category": "haryanvi"
+  },
+  {
+    "id": "CwWoYOA_aQc",
+    "title": "Saadi Bholi (Official Video) Amanraj Gill | Pranjal Dahiya | New Haryanvi Songs 2026 | Nav Haryanvi",
+    "url": "https://www.youtube.com/watch?v=CwWoYOA_aQc",
+    "channel": "Nav Haryanvi and Amanraj Gill",
+    "thumbnail": "https://i.ytimg.com/vi/CwWoYOA_aQc/hqdefault.jpg",
+    "duration": 171,
     "category": "haryanvi"
   },
   {
@@ -315,93 +297,12 @@
     "category": "haryanvi"
   },
   {
-    "id": "hPnNZFio4-o",
-    "title": "Top Lugai (Official) Pardeep Boora | Pooja Hooda | Sandeep Surila | Neenu | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=hPnNZFio4-o",
-    "channel": "Pardeep Boora",
-    "thumbnail": "https://i.ytimg.com/vi/hPnNZFio4-o/hqdefault.jpg",
-    "duration": 147,
-    "category": "haryanvi"
-  },
-  {
-    "id": "uqHCAhlwlX0",
-    "title": "GULZAAR CHHANIWALA - Daade ( Official Video ) | Manisha Sharma | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=uqHCAhlwlX0",
-    "channel": "T-SERIES HARYANVI and Gulzaar Chhaniwala",
-    "thumbnail": "https://i.ytimg.com/vi/uqHCAhlwlX0/hqdefault.jpg",
-    "duration": 195,
-    "category": "haryanvi"
-  },
-  {
-    "id": "jUq6RJBBceQ",
-    "title": "Bachheri (Official Video) Masoom Sharma | Vikash Rajana, Srishati Sharma | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=jUq6RJBBceQ",
-    "channel": "Tuffan Music",
-    "thumbnail": "https://i.ytimg.com/vi/jUq6RJBBceQ/hqdefault.jpg",
-    "duration": 185,
-    "category": "haryanvi"
-  },
-  {
-    "id": "EKl6WlfT_qE",
-    "title": "Fitness (Official Video) Ajay Hooda | Shweta Mahara | Bali Sharma | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=EKl6WlfT_qE",
-    "channel": "T-SERIES HARYANVI",
-    "thumbnail": "https://i.ytimg.com/vi/EKl6WlfT_qE/hqdefault.jpg",
-    "duration": 180,
-    "category": "haryanvi"
-  },
-  {
-    "id": "9DsfE0U4kV0",
-    "title": "Ram Bachaye (Official Video) Shiva Choudhary | Jatin Pruthi | Sompal Assaniya|New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=9DsfE0U4kV0",
-    "channel": "Sky High Music",
-    "thumbnail": "https://i.ytimg.com/vi/9DsfE0U4kV0/hqdefault.jpg",
-    "duration": 226,
-    "category": "haryanvi"
-  },
-  {
-    "id": "DnNVMVpym98",
-    "title": "Nachungi Lugaiya Me (Official Video) Gulshan Music,Jaat Nia,Navya| New Haryanvi Songs Haryanavi 2026",
-    "url": "https://www.youtube.com/watch?v=DnNVMVpym98",
-    "channel": "Tammo Music",
-    "thumbnail": "https://i.ytimg.com/vi/DnNVMVpym98/hqdefault.jpg",
-    "duration": 228,
-    "category": "haryanvi"
-  },
-  {
-    "id": "our-qAW41U8",
-    "title": "Top Lugai - Pardeep Boora | Pooja Hooda | Sandeep Surila | Manisha Sharma| New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=our-qAW41U8",
-    "channel": "Mannat Records",
-    "thumbnail": "https://i.ytimg.com/vi/our-qAW41U8/hqdefault.jpg",
-    "duration": 147,
-    "category": "haryanvi"
-  },
-  {
-    "id": "B-naUXB1S00",
-    "title": "DUPATTA (Official Music Video) Billa Sonipat Ala | Shreya Kalra | Geet | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=B-naUXB1S00",
-    "channel": "All Good Music and Billa Sonipat Ala",
-    "thumbnail": "https://i.ytimg.com/vi/B-naUXB1S00/hqdefault.jpg",
-    "duration": 274,
-    "category": "haryanvi"
-  },
-  {
-    "id": "ixCItqPy52o",
-    "title": "Kaun Marvana (Official Video) Masoom Sharma | Priyam | Shivani Yadav | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=ixCItqPy52o",
-    "channel": "Nav Haryanvi",
-    "thumbnail": "https://i.ytimg.com/vi/ixCItqPy52o/hqdefault.jpg",
-    "duration": 197,
-    "category": "haryanvi"
-  },
-  {
-    "id": "lsBcMKVj18c",
-    "title": "DJ पे मोरनी (Official Video) Ajay Hooda | Gori Nagori | New Haryanvi DJ Song 2026 | DJ Pe Morni",
-    "url": "https://www.youtube.com/watch?v=lsBcMKVj18c",
-    "channel": "Ajay Hooda",
-    "thumbnail": "https://i.ytimg.com/vi/lsBcMKVj18c/hqdefault.jpg",
-    "duration": 166,
+    "id": "cElqmtXVCek",
+    "title": "✓Gori Chitti (Official Video) Shiva Choudhary | Arohi Raghav | New Haryanvi Song 2026 | DJ Song",
+    "url": "https://www.youtube.com/watch?v=cElqmtXVCek",
+    "channel": "Prime Records Haryanvi",
+    "thumbnail": "https://i.ytimg.com/vi/cElqmtXVCek/hqdefault.jpg",
+    "duration": 177,
     "category": "haryanvi"
   },
   {
@@ -414,21 +315,12 @@
     "category": "haryanvi"
   },
   {
-    "id": "oc0GBTDi0AY",
-    "title": "Copy Ram Ki (Official Video) Ajay Hooda | Kavita Joshi | New Haryanvi Song 2026 | Sonotek Music",
-    "url": "https://www.youtube.com/watch?v=oc0GBTDi0AY",
-    "channel": "Sonotek Music",
-    "thumbnail": "https://i.ytimg.com/vi/oc0GBTDi0AY/hqdefault.jpg",
-    "duration": 200,
-    "category": "haryanvi"
-  },
-  {
-    "id": "IXMF_OyvxHg",
-    "title": "Top Lugai - Pardeep Boora | Pooja Hooda | Sandeep Surila | Manisha Sharma| New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=IXMF_OyvxHg",
-    "channel": "Mannat Records",
-    "thumbnail": "https://i.ytimg.com/vi/IXMF_OyvxHg/hqdefault.jpg",
-    "duration": 147,
+    "id": "B-naUXB1S00",
+    "title": "DUPATTA (Official Music Video) Billa Sonipat Ala | Shreya Kalra | Geet | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=B-naUXB1S00",
+    "channel": "All Good Music and Billa Sonipat Ala",
+    "thumbnail": "https://i.ytimg.com/vi/B-naUXB1S00/hqdefault.jpg",
+    "duration": 274,
     "category": "haryanvi"
   },
   {
@@ -441,75 +333,57 @@
     "category": "haryanvi"
   },
   {
-    "id": "TpyXDg4bQBM",
-    "title": "Mithe Tere Bol Pari",
-    "url": "https://www.youtube.com/watch?v=TpyXDg4bQBM",
-    "channel": "Masoom Sharma",
-    "thumbnail": "https://i.ytimg.com/vi/TpyXDg4bQBM/hqdefault.jpg",
-    "duration": 163,
+    "id": "ixCItqPy52o",
+    "title": "Kaun Marvana (Official Video) Masoom Sharma | Priyam | Shivani Yadav | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=ixCItqPy52o",
+    "channel": "Nav Haryanvi",
+    "thumbnail": "https://i.ytimg.com/vi/ixCItqPy52o/hqdefault.jpg",
+    "duration": 197,
     "category": "haryanvi"
   },
   {
-    "id": "ju9ziWo9VPY",
-    "title": "SHARAAB (Official video) Sukhwinder Singh | Sapna Choudhary & Gautam Gulati | New Hindi Songs 2026",
-    "url": "https://www.youtube.com/watch?v=ju9ziWo9VPY",
-    "channel": "Western Beats",
-    "thumbnail": "https://i.ytimg.com/vi/ju9ziWo9VPY/hqdefault.jpg",
-    "duration": 157,
-    "category": "haryanvi"
-  },
-  {
-    "id": "oq7TZMqnT58",
-    "title": "Jhotte Jaame (झोटे जामे) Bintu Pabra | Prem Lata | Thought | Divya | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=oq7TZMqnT58",
-    "channel": "Mahra Tora",
-    "thumbnail": "https://i.ytimg.com/vi/oq7TZMqnT58/hqdefault.jpg",
-    "duration": 143,
-    "category": "haryanvi"
-  },
-  {
-    "id": "QtfvJTkoDQw",
-    "title": "Jethalal Babita (Music Video) | Harry Lather | New Haryanvi Song 2026 | DJ Song",
-    "url": "https://www.youtube.com/watch?v=QtfvJTkoDQw",
-    "channel": "Flame Music",
-    "thumbnail": "https://i.ytimg.com/vi/QtfvJTkoDQw/hqdefault.jpg",
+    "id": "Yt4E-bbwDpk",
+    "title": "Chhori Bawli (Official Video) Naveen Chaudhary | Mahi Dhaka | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=Yt4E-bbwDpk",
+    "channel": "The Music Lab",
+    "thumbnail": "https://i.ytimg.com/vi/Yt4E-bbwDpk/hqdefault.jpg",
     "duration": 172,
     "category": "haryanvi"
   },
   {
-    "id": "P6X36AvzxIs",
-    "title": "U Turn (Official Video) | KD Desirock | Shiva Choudhary | New Haryanvi Song | Haryanvi Pop",
-    "url": "https://www.youtube.com/watch?v=P6X36AvzxIs",
-    "channel": "Times Music Haryanvi",
-    "thumbnail": "https://i.ytimg.com/vi/P6X36AvzxIs/hqdefault.jpg",
-    "duration": 175,
+    "id": "9DsfE0U4kV0",
+    "title": "Ram Bachaye (Official Video) Shiva Choudhary | Jatin Pruthi | Sompal Assaniya|New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=9DsfE0U4kV0",
+    "channel": "Sky High Music",
+    "thumbnail": "https://i.ytimg.com/vi/9DsfE0U4kV0/hqdefault.jpg",
+    "duration": 226,
     "category": "haryanvi"
   },
   {
-    "id": "2RO1OcaUti4",
-    "title": "WHISKY - Narender Bhagana | Shweta Hooda & Sombir Khatak | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=2RO1OcaUti4",
-    "channel": "Ramya Records",
-    "thumbnail": "https://i.ytimg.com/vi/2RO1OcaUti4/hqdefault.jpg",
-    "duration": 244,
+    "id": "our-qAW41U8",
+    "title": "Top Lugai - Pardeep Boora | Pooja Hooda | Sandeep Surila | Manisha Sharma| New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=our-qAW41U8",
+    "channel": "Mannat Records",
+    "thumbnail": "https://i.ytimg.com/vi/our-qAW41U8/hqdefault.jpg",
+    "duration": 147,
     "category": "haryanvi"
   },
   {
-    "id": "13uG57cJbno",
-    "title": "Gora Rang (Official Video) Gulshan Music,Jaat Nia,Sandeep Surila | Jadya Ma Khili Khili Doop Bargi",
-    "url": "https://www.youtube.com/watch?v=13uG57cJbno",
-    "channel": "VATS RECORDS",
-    "thumbnail": "https://i.ytimg.com/vi/13uG57cJbno/hqdefault.jpg",
-    "duration": 262,
+    "id": "EKl6WlfT_qE",
+    "title": "Fitness (Official Video) Ajay Hooda | Shweta Mahara | Bali Sharma | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=EKl6WlfT_qE",
+    "channel": "T-SERIES HARYANVI",
+    "thumbnail": "https://i.ytimg.com/vi/EKl6WlfT_qE/hqdefault.jpg",
+    "duration": 180,
     "category": "haryanvi"
   },
   {
-    "id": "fJgjIuTt_fg",
-    "title": "Bottle Pe Bottle - Official Music Video | Sanket Upadhyay, Narender Bhagana | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=fJgjIuTt_fg",
-    "channel": "Prime Records Haryanvi",
-    "thumbnail": "https://i.ytimg.com/vi/fJgjIuTt_fg/hqdefault.jpg",
-    "duration": 196,
+    "id": "IXMF_OyvxHg",
+    "title": "Top Lugai - Pardeep Boora | Pooja Hooda | Sandeep Surila | Manisha Sharma| New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=IXMF_OyvxHg",
+    "channel": "Mannat Records",
+    "thumbnail": "https://i.ytimg.com/vi/IXMF_OyvxHg/hqdefault.jpg",
+    "duration": 147,
     "category": "haryanvi"
   },
   {
@@ -522,21 +396,66 @@
     "category": "haryanvi"
   },
   {
-    "id": "Tuocuf7AFyo",
-    "title": "JAWANI (Official Video) | Naveen Chaudhary & Khushi Baliyan | New Haryanvi Song | Nuravi Productions",
-    "url": "https://www.youtube.com/watch?v=Tuocuf7AFyo",
-    "channel": "Nuravi Productions Haryanvi and Naveen Chaudhary",
-    "thumbnail": "https://i.ytimg.com/vi/Tuocuf7AFyo/hqdefault.jpg",
-    "duration": 155,
+    "id": "n_Ldwov3uY8",
+    "title": "Gutthe Jod Lugai | Ajay Hooda | Kavita Joshi | Harjeet Deewana | Komal Choudhary | New Haryanvi Song",
+    "url": "https://www.youtube.com/watch?v=n_Ldwov3uY8",
+    "channel": "White Hill Dhaakad",
+    "thumbnail": "https://i.ytimg.com/vi/n_Ldwov3uY8/hqdefault.jpg",
+    "duration": 184,
     "category": "haryanvi"
   },
   {
-    "id": "4qqTPFZ1w2M",
-    "title": "Wannabe Jaat (Official Video) Vardan Blues | Ruby Choudhary | Latest Haryanvi Songs 2026 | UVM Urban",
-    "url": "https://www.youtube.com/watch?v=4qqTPFZ1w2M",
-    "channel": "UVM URBAN",
-    "thumbnail": "https://i.ytimg.com/vi/4qqTPFZ1w2M/hqdefault.jpg",
+    "id": "TpyXDg4bQBM",
+    "title": "Mithe Tere Bol Pari",
+    "url": "https://www.youtube.com/watch?v=TpyXDg4bQBM",
+    "channel": "Masoom Sharma",
+    "thumbnail": "https://i.ytimg.com/vi/TpyXDg4bQBM/hqdefault.jpg",
     "duration": 163,
+    "category": "haryanvi"
+  },
+  {
+    "id": "oc0GBTDi0AY",
+    "title": "Copy Ram Ki (Official Video) Ajay Hooda | Kavita Joshi | New Haryanvi Song 2026 | Sonotek Music",
+    "url": "https://www.youtube.com/watch?v=oc0GBTDi0AY",
+    "channel": "Sonotek Music",
+    "thumbnail": "https://i.ytimg.com/vi/oc0GBTDi0AY/hqdefault.jpg",
+    "duration": 200,
+    "category": "haryanvi"
+  },
+  {
+    "id": "KJgRMA3_rOc",
+    "title": "Top Lugai - Pardeep Boora | Pooja Hooda | Sandeep Surila | Manisha Sharma | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=KJgRMA3_rOc",
+    "channel": "Yesh Music Company ",
+    "thumbnail": "https://i.ytimg.com/vi/KJgRMA3_rOc/hqdefault.jpg",
+    "duration": 147,
+    "category": "haryanvi"
+  },
+  {
+    "id": "lsBcMKVj18c",
+    "title": "DJ पे मोरनी (Official Video) Ajay Hooda | Gori Nagori | New Haryanvi DJ Song 2026 | DJ Pe Morni",
+    "url": "https://www.youtube.com/watch?v=lsBcMKVj18c",
+    "channel": "Ajay Hooda",
+    "thumbnail": "https://i.ytimg.com/vi/lsBcMKVj18c/hqdefault.jpg",
+    "duration": 166,
+    "category": "haryanvi"
+  },
+  {
+    "id": "OmQB-LhY_Kk",
+    "title": "Narsimha | Masoom Sharma | New Haryanvi Song 2026 | Kay D, Neha Shukla | Latest Haryanvi Song",
+    "url": "https://www.youtube.com/watch?v=OmQB-LhY_Kk",
+    "channel": "T-SERIES HARYANVI",
+    "thumbnail": "https://i.ytimg.com/vi/OmQB-LhY_Kk/hqdefault.jpg",
+    "duration": 179,
+    "category": "haryanvi"
+  },
+  {
+    "id": "oq7TZMqnT58",
+    "title": "Jhotte Jaame (झोटे जामे) Bintu Pabra | Prem Lata | Thought | Divya | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=oq7TZMqnT58",
+    "channel": "Mahra Tora",
+    "thumbnail": "https://i.ytimg.com/vi/oq7TZMqnT58/hqdefault.jpg",
+    "duration": 143,
     "category": "haryanvi"
   },
   {
@@ -549,39 +468,39 @@
     "category": "haryanvi"
   },
   {
-    "id": "jhFcN82G5mk",
-    "title": "Mardana Khada - Amit Saini Rohtakiya, Feat. Mehak Bhatnagar | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=jhFcN82G5mk",
-    "channel": "T-SERIES HARYANVI",
-    "thumbnail": "https://i.ytimg.com/vi/jhFcN82G5mk/hqdefault.jpg",
-    "duration": 195,
+    "id": "alX-ld96FpI",
+    "title": "Sintaa - Jadugarni ( Official Music Video)",
+    "url": "https://www.youtube.com/watch?v=alX-ld96FpI",
+    "channel": "Hit Music Global",
+    "thumbnail": "https://i.ytimg.com/vi/alX-ld96FpI/hqdefault.jpg",
+    "duration": 163,
     "category": "haryanvi"
   },
   {
-    "id": "3mYZfHANRi4",
-    "title": "SUNDAR (Official Video) Aman Jaji, Harjeet Deewana, Rakesh Majreya, Je Bande Sadi, New Haryanvi Song",
-    "url": "https://www.youtube.com/watch?v=3mYZfHANRi4",
-    "channel": "Folk Station Haryanvi ",
-    "thumbnail": "https://i.ytimg.com/vi/3mYZfHANRi4/hqdefault.jpg",
-    "duration": 212,
+    "id": "Z1cHKm-Bww4",
+    "title": "KAHA SE (Official Video) Bintu Pabra | Pranjal Dahiya | Shiva Choudhary | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=Z1cHKm-Bww4",
+    "channel": "CRA Records",
+    "thumbnail": "https://i.ytimg.com/vi/Z1cHKm-Bww4/hqdefault.jpg",
+    "duration": 211,
     "category": "haryanvi"
   },
   {
-    "id": "YhM46N1fChQ",
-    "title": "Lady Luck (OfficialVideo) Devender Ahlawat | Pranjal Dahiya |Komal Chaudhary| New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=YhM46N1fChQ",
-    "channel": "Vibe Check Official and Devender Ahlawat",
-    "thumbnail": "https://i.ytimg.com/vi/YhM46N1fChQ/hqdefault.jpg",
-    "duration": 186,
+    "id": "YAZ2pHDXQV8",
+    "title": "Seet Lehar (Female Version) - Shiva Choudhary & Filmy | Official Video | Haryanvi Song | Real Music",
+    "url": "https://www.youtube.com/watch?v=YAZ2pHDXQV8",
+    "channel": "Real Music",
+    "thumbnail": "https://i.ytimg.com/vi/YAZ2pHDXQV8/hqdefault.jpg",
+    "duration": 209,
     "category": "haryanvi"
   },
   {
-    "id": "isD4IPW2hlE",
-    "title": "Kon Ho Tum (Official Video) | Shiva Choudhary, Sompal | Arvind Beniwal, Deepa | Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=isD4IPW2hlE",
-    "channel": "Vistaar Music",
-    "thumbnail": "https://i.ytimg.com/vi/isD4IPW2hlE/hqdefault.jpg",
-    "duration": 175,
+    "id": "5SDucXWeu74",
+    "title": "Tedi Medi (Official Video) - Sumit Parta | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=5SDucXWeu74",
+    "channel": "Sumit Parta",
+    "thumbnail": "https://i.ytimg.com/vi/5SDucXWeu74/hqdefault.jpg",
+    "duration": 146,
     "category": "haryanvi"
   },
   {
@@ -594,57 +513,111 @@
     "category": "haryanvi"
   },
   {
-    "id": "YrFqAuzrlX0",
-    "title": "Gurgaon (Official Video) - Filmy | Amor EP | Haryanvi Song | Real Music",
-    "url": "https://www.youtube.com/watch?v=YrFqAuzrlX0",
-    "channel": "Real Music and Filmy",
-    "thumbnail": "https://i.ytimg.com/vi/YrFqAuzrlX0/hqdefault.jpg",
-    "duration": 190,
+    "id": "yrjDEU9F1bw",
+    "title": "Bairi (Official Music Video) Virat, Miss Parul | Pradeep Solanki, Heena | New Rajasthani Song 2026",
+    "url": "https://www.youtube.com/watch?v=yrjDEU9F1bw",
+    "channel": "Jhoom Rajasthan",
+    "thumbnail": "https://i.ytimg.com/vi/yrjDEU9F1bw/hqdefault.jpg",
+    "duration": 195,
     "category": "haryanvi"
   },
   {
-    "id": "XEfi6T8TmJU",
-    "title": "Paisa (Official Music Video) Duryodhan Rana | Pyaari Nari | Hiten | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=XEfi6T8TmJU",
-    "channel": "Dollar Music and DURYODHAN 315",
-    "thumbnail": "https://i.ytimg.com/vi/XEfi6T8TmJU/hqdefault.jpg",
-    "duration": 183,
+    "id": "PCNJRSKbWao",
+    "title": "Tedi Medi (8K Special Edition) - Sumit Parta | Haryanvi Song",
+    "url": "https://www.youtube.com/watch?v=PCNJRSKbWao",
+    "channel": "Sumit Parta",
+    "thumbnail": "https://i.ytimg.com/vi/PCNJRSKbWao/hqdefault.jpg",
+    "duration": 146,
     "category": "haryanvi"
   },
   {
-    "id": "a9bHm3Iptek",
-    "title": "AMIT SAINI ROHTAKIYA : Face Kasuta (Official Video) Monika Mishra | New Haryanvi Songs 2026",
-    "url": "https://www.youtube.com/watch?v=a9bHm3Iptek",
+    "id": "DnNVMVpym98",
+    "title": "Nachungi Lugaiya Me (Official Video) Gulshan Music,Jaat Nia,Navya| New Haryanvi Songs Haryanavi 2026",
+    "url": "https://www.youtube.com/watch?v=DnNVMVpym98",
+    "channel": "Tammo Music",
+    "thumbnail": "https://i.ytimg.com/vi/DnNVMVpym98/hqdefault.jpg",
+    "duration": 228,
+    "category": "haryanvi"
+  },
+  {
+    "id": "P6X36AvzxIs",
+    "title": "U Turn (Official Video) | KD Desirock | Shiva Choudhary | New Haryanvi Song | Haryanvi Pop",
+    "url": "https://www.youtube.com/watch?v=P6X36AvzxIs",
+    "channel": "Times Music Haryanvi",
+    "thumbnail": "https://i.ytimg.com/vi/P6X36AvzxIs/hqdefault.jpg",
+    "duration": 175,
+    "category": "haryanvi"
+  },
+  {
+    "id": "vLqXgiNxmgY",
+    "title": "Masoom Sharma :‬ Hootran Aale | Sinta Bhai | Fiza Choudhary | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=vLqXgiNxmgY",
     "channel": "Haryanvi Bol",
-    "thumbnail": "https://i.ytimg.com/vi/a9bHm3Iptek/hqdefault.jpg",
-    "duration": 214,
+    "thumbnail": "https://i.ytimg.com/vi/vLqXgiNxmgY/hqdefault.jpg",
+    "duration": 188,
     "category": "haryanvi"
   },
   {
-    "id": "zjwNFWgLg8E",
-    "title": "Dial 100 (Official Video) | Sumit Parta | Pranjal Dahiya | New Haryanvi Songs Haryanavi 2026",
-    "url": "https://www.youtube.com/watch?v=zjwNFWgLg8E",
-    "channel": "JASN Records",
-    "thumbnail": "https://i.ytimg.com/vi/zjwNFWgLg8E/hqdefault.jpg",
-    "duration": 189,
+    "id": "zmQI8DR02EM",
+    "title": "Scorpio Kaali - Diler Kharkiya | Shiva Choudhary | Muskan Verma | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=zmQI8DR02EM",
+    "channel": "Diler Kharkiya",
+    "thumbnail": "https://i.ytimg.com/vi/zmQI8DR02EM/hqdefault.jpg",
+    "duration": 180,
     "category": "haryanvi"
   },
   {
-    "id": "knW59VAYtUs",
-    "title": "Bolero Badmashan Ki Gadi (Official Video) Masoom Sharma | Srishati Sharma | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=knW59VAYtUs",
-    "channel": "Tuffan Music",
-    "thumbnail": "https://i.ytimg.com/vi/knW59VAYtUs/hqdefault.jpg",
-    "duration": 193,
+    "id": "4qqTPFZ1w2M",
+    "title": "Wannabe Jaat (Official Video) Vardan Blues | Ruby Choudhary | Latest Haryanvi Songs 2026 | UVM Urban",
+    "url": "https://www.youtube.com/watch?v=4qqTPFZ1w2M",
+    "channel": "UVM URBAN",
+    "thumbnail": "https://i.ytimg.com/vi/4qqTPFZ1w2M/hqdefault.jpg",
+    "duration": 163,
     "category": "haryanvi"
   },
   {
-    "id": "n_Ldwov3uY8",
-    "title": "Gutthe Jod Lugai | Ajay Hooda | Kavita Joshi | Harjeet Deewana | Komal Choudhary | New Haryanvi Song",
-    "url": "https://www.youtube.com/watch?v=n_Ldwov3uY8",
-    "channel": "White Hill Dhaakad",
-    "thumbnail": "https://i.ytimg.com/vi/n_Ldwov3uY8/hqdefault.jpg",
-    "duration": 184,
+    "id": "41t0jHo1QWw",
+    "title": "L1 (Official Video) Mohit Ladhotiya | Fiza Choudhary | New Haryanvi Songs 2026 | Nav Haryanvi",
+    "url": "https://www.youtube.com/watch?v=41t0jHo1QWw",
+    "channel": "Nav Haryanvi",
+    "thumbnail": "https://i.ytimg.com/vi/41t0jHo1QWw/hqdefault.jpg",
+    "duration": 139,
+    "category": "haryanvi"
+  },
+  {
+    "id": "29rWe3fm7bE",
+    "title": "Masoom Sharma :‬ Prashasan | Sinta Bhai | Fiza Choudhary | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=29rWe3fm7bE",
+    "channel": "Haryanvi Bol",
+    "thumbnail": "https://i.ytimg.com/vi/29rWe3fm7bE/hqdefault.jpg",
+    "duration": 185,
+    "category": "haryanvi"
+  },
+  {
+    "id": "mhXUcrkV1O8",
+    "title": "Bhabhi (Official Video) - Ndee Kundu & Komal Chaudhary ft. Khushi Baliyan | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=mhXUcrkV1O8",
+    "channel": "Ndee Kundu and Real Music",
+    "thumbnail": "https://i.ytimg.com/vi/mhXUcrkV1O8/hqdefault.jpg",
+    "duration": 162,
+    "category": "haryanvi"
+  },
+  {
+    "id": "Tuv2n4xgJGY",
+    "title": "Top Haryanvi Hit Songs 2026 🔥 | Bairan, Sheesha, My Queen | Nonstop Playlist",
+    "url": "https://www.youtube.com/watch?v=Tuv2n4xgJGY",
+    "channel": "𝙑𝙚𝙡𝙫𝙚𝙩_𝙎𝙤𝙣𝙞𝙘",
+    "thumbnail": "https://i.ytimg.com/vi/Tuv2n4xgJGY/hqdefault.jpg",
+    "duration": 785,
+    "category": "haryanvi"
+  },
+  {
+    "id": "AsdEIaw9Wks",
+    "title": "Mithe Tere Bol Pari (Official) Masoom Sharma | Aman Jaji | Pranjal Dahiya | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=AsdEIaw9Wks",
+    "channel": "Folk Station Haryanvi ",
+    "thumbnail": "https://i.ytimg.com/vi/AsdEIaw9Wks/hqdefault.jpg",
+    "duration": 164,
     "category": "haryanvi"
   },
   {
@@ -666,30 +639,12 @@
     "category": "haryanvi"
   },
   {
-    "id": "cXpkvG4MuW4",
-    "title": "Uncha Nicha Rasta - New Haryanvi DJ Viral Song 2025 | Raj Mawar, Komal C | Bharti Choudhary Dance",
-    "url": "https://www.youtube.com/watch?v=cXpkvG4MuW4",
-    "channel": "Seema Films",
-    "thumbnail": "https://i.ytimg.com/vi/cXpkvG4MuW4/hqdefault.jpg",
-    "duration": 159,
-    "category": "haryanvi"
-  },
-  {
-    "id": "IJbKCP1f3HY",
-    "title": "NEW DJ HIT SONG || DJ PE LATH BAJWADE GI || JP SERIES || MASOOM SHARMA & A.K JATTI",
-    "url": "https://www.youtube.com/watch?v=IJbKCP1f3HY",
-    "channel": "JP Series",
-    "thumbnail": "https://i.ytimg.com/vi/IJbKCP1f3HY/hqdefault.jpg",
-    "duration": 283,
-    "category": "haryanvi"
-  },
-  {
-    "id": "__595cyzjlw",
-    "title": "୨ৎ 𝐇𝐚𝐫𝐲𝐚𝐧𝐯𝐢 𝐒𝐨𝐧𝐠𝐬 𝐓𝐨 𝐃𝐚𝐧𝐜𝐞 𝐎𝐧 💃🏻❤️‍🔥 | 𝐁𝐞𝐬𝐭 𝐇𝐚𝐫𝐲𝐚𝐧𝐯𝐢 𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭  [+ 𝐭𝐢𝐦𝐞𝐬𝐭𝐚𝐦𝐩𝐬🎧]",
-    "url": "https://www.youtube.com/watch?v=__595cyzjlw",
-    "channel": "𝐀𝐤𝐚𝐫𝐢² and 𝐀𝐤𝐚𝐫𝐢",
-    "thumbnail": "https://i.ytimg.com/vi/__595cyzjlw/hqdefault.jpg",
-    "duration": 1428,
+    "id": "hH7DNVSxhSA",
+    "title": "DJ Pe Morni (Lyrical Video) | DJ पे मोरनी | Ajay Hooda, Gori Nagori | New Haryanvi DJ Song 2026",
+    "url": "https://www.youtube.com/watch?v=hH7DNVSxhSA",
+    "channel": "Ajay Hooda",
+    "thumbnail": "https://i.ytimg.com/vi/hH7DNVSxhSA/hqdefault.jpg",
+    "duration": 162,
     "category": "haryanvi"
   },
   {
@@ -702,39 +657,21 @@
     "category": "haryanvi"
   },
   {
-    "id": "-F6AjkoGad8",
-    "title": "Lamba Lamba Ghunghat (Official Video) Ajay Hooda | Kavita Joshi | New Haryanvi Songs Haryanavi 2024",
-    "url": "https://www.youtube.com/watch?v=-F6AjkoGad8",
-    "channel": "Sonotek Music",
-    "thumbnail": "https://i.ytimg.com/vi/-F6AjkoGad8/hqdefault.jpg",
-    "duration": 210,
+    "id": "8BjMdoJHzqY",
+    "title": "Non Stop Haryanvi X Punjabi Mashup | Dj Shiv Chauhan | Naam Chale | Tag Awara Ke | Russian Bandana",
+    "url": "https://www.youtube.com/watch?v=8BjMdoJHzqY",
+    "channel": "Dj Shiv Chauhan",
+    "thumbnail": "https://i.ytimg.com/vi/8BjMdoJHzqY/hqdefault.jpg",
+    "duration": 1302,
     "category": "haryanvi"
   },
   {
-    "id": "fgYfAtbejpI",
-    "title": "Uncha Nicha Rasta - Nonstop Haryanvi Dj Song 2026 | Raj Mawar, Komal C | Bharti Choudhary Dance",
-    "url": "https://www.youtube.com/watch?v=fgYfAtbejpI",
-    "channel": "Seema Music",
-    "thumbnail": "https://i.ytimg.com/vi/fgYfAtbejpI/hqdefault.jpg",
-    "duration": 158,
-    "category": "haryanvi"
-  },
-  {
-    "id": "ou-litQ9hWQ",
-    "title": "SOLID BODY || Ajay Hooda & Anjali Raghav || Raju Punjabi & Sheenam || New song of 2015 || Mor Music",
-    "url": "https://www.youtube.com/watch?v=ou-litQ9hWQ",
+    "id": "Mlj0hdOG4QQ",
+    "title": "Bahu Kale Ki || Ajay Hooda || Gajender Phogat & Anu Kadyan || New D J song 2018 || Mor Music",
+    "url": "https://www.youtube.com/watch?v=Mlj0hdOG4QQ",
     "channel": "Mor Haryanvi",
-    "thumbnail": "https://i.ytimg.com/vi/ou-litQ9hWQ/hqdefault.jpg",
-    "duration": 177,
-    "category": "haryanvi"
-  },
-  {
-    "id": "PRiSzXKA2OY",
-    "title": "Hero Honda (Official Video) Khushi Baliyan, Punit Choudhary, Raj Mawar |New Haryanvi Songs Haryanavi",
-    "url": "https://www.youtube.com/watch?v=PRiSzXKA2OY",
-    "channel": "Black White Music",
-    "thumbnail": "https://i.ytimg.com/vi/PRiSzXKA2OY/hqdefault.jpg",
-    "duration": 179,
+    "thumbnail": "https://i.ytimg.com/vi/Mlj0hdOG4QQ/hqdefault.jpg",
+    "duration": 240,
     "category": "haryanvi"
   },
   {
@@ -747,120 +684,30 @@
     "category": "haryanvi"
   },
   {
-    "id": "hH7DNVSxhSA",
-    "title": "DJ Pe Morni (Lyrical Video) | DJ पे मोरनी | Ajay Hooda, Gori Nagori | New Haryanvi DJ Song 2026",
-    "url": "https://www.youtube.com/watch?v=hH7DNVSxhSA",
-    "channel": "Ajay Hooda",
-    "thumbnail": "https://i.ytimg.com/vi/hH7DNVSxhSA/hqdefault.jpg",
-    "duration": 162,
+    "id": "-F6AjkoGad8",
+    "title": "Lamba Lamba Ghunghat (Official Video) Ajay Hooda | Kavita Joshi | New Haryanvi Songs Haryanavi 2024",
+    "url": "https://www.youtube.com/watch?v=-F6AjkoGad8",
+    "channel": "Sonotek Music",
+    "thumbnail": "https://i.ytimg.com/vi/-F6AjkoGad8/hqdefault.jpg",
+    "duration": 210,
     "category": "haryanvi"
   },
   {
-    "id": "zv1cW3npnwE",
-    "title": "2026 SuperHit Haryanvi DJ Songs | Sapna Chaudhary | Fortuner | Kallo |Ajay Hooda | New Haryanvi 2026",
-    "url": "https://www.youtube.com/watch?v=zv1cW3npnwE",
-    "channel": "VATS RECORDS",
-    "thumbnail": "https://i.ytimg.com/vi/zv1cW3npnwE/hqdefault.jpg",
-    "duration": 2015,
+    "id": "PRiSzXKA2OY",
+    "title": "Hero Honda (Official Video) Khushi Baliyan, Punit Choudhary, Raj Mawar |New Haryanvi Songs Haryanavi",
+    "url": "https://www.youtube.com/watch?v=PRiSzXKA2OY",
+    "channel": "Black White Music",
+    "thumbnail": "https://i.ytimg.com/vi/PRiSzXKA2OY/hqdefault.jpg",
+    "duration": 179,
     "category": "haryanvi"
   },
   {
-    "id": "Uz_NoL78KoA",
-    "title": "Uncha Nicha Rasta - Nonstop Haryanvi Dj Song 2026 | Raj Mawar, Komal C | Bharti Choudhary Dance",
-    "url": "https://www.youtube.com/watch?v=Uz_NoL78KoA",
-    "channel": "Seema Music",
-    "thumbnail": "https://i.ytimg.com/vi/Uz_NoL78KoA/hqdefault.jpg",
-    "duration": 158,
-    "category": "haryanvi"
-  },
-  {
-    "id": "zQuiue4vch4",
-    "title": "हरियाणवी Nonstop Hits Mashup 2025 | Sapna Choudhary | Anjali Raghav | Khushi Baliyan | Payal Malik",
-    "url": "https://www.youtube.com/watch?v=zQuiue4vch4",
-    "channel": "Chatak Haryanvi",
-    "thumbnail": "https://i.ytimg.com/vi/zQuiue4vch4/hqdefault.jpg",
-    "duration": 2617,
-    "category": "haryanvi"
-  },
-  {
-    "id": "xxem4BVsT60",
-    "title": "2026 SuperHit Haryanvi DJ Songs | Ajay Hooda | Sapna Chaudhary | Renuka Panwar | New Haryanvi 2026",
-    "url": "https://www.youtube.com/watch?v=xxem4BVsT60",
-    "channel": "Gulshan Music",
-    "thumbnail": "https://i.ytimg.com/vi/xxem4BVsT60/hqdefault.jpg",
-    "duration": 3628,
-    "category": "haryanvi"
-  },
-  {
-    "id": "PJmpoukKWAw",
-    "title": "Bagdo - Dj Song | Raj Mawar | Manisha Sharma | Khushi Baliyan | Mannu Pahari New Haryanvi Song 2025",
-    "url": "https://www.youtube.com/watch?v=PJmpoukKWAw",
-    "channel": "Star Music Haryanvi and AKKII Records",
-    "thumbnail": "https://i.ytimg.com/vi/PJmpoukKWAw/hqdefault.jpg",
-    "duration": 177,
-    "category": "haryanvi"
-  },
-  {
-    "id": "vWOn08GEg7Y",
-    "title": "Ji Laage Se Babya Mai (Official Video) Aman Jaji | Raj Mawar | New Haryanvi Song 2025",
-    "url": "https://www.youtube.com/watch?v=vWOn08GEg7Y",
-    "channel": "HR Beats Production",
-    "thumbnail": "https://i.ytimg.com/vi/vWOn08GEg7Y/hqdefault.jpg",
-    "duration": 206,
-    "category": "haryanvi"
-  },
-  {
-    "id": "2XY29qhcxN8",
-    "title": "Jaat Gelya Yaari : Viral Song | Pardeep Boora | New Haryanvi Song | Naveen Punia | Jugni Series",
-    "url": "https://www.youtube.com/watch?v=2XY29qhcxN8",
-    "channel": "Jugni Series Shyam Bhajan",
-    "thumbnail": "https://i.ytimg.com/vi/2XY29qhcxN8/hqdefault.jpg",
-    "duration": 317,
-    "category": "haryanvi"
-  },
-  {
-    "id": "bNE9_x8HSgc",
-    "title": "Uncha Nicha Rasta - Nonstop Haryanvi Dj Song 2026 | Raj Mawar, Komal C | Bharti Choudhary Dance",
-    "url": "https://www.youtube.com/watch?v=bNE9_x8HSgc",
-    "channel": "Seema Music",
-    "thumbnail": "https://i.ytimg.com/vi/bNE9_x8HSgc/hqdefault.jpg",
-    "duration": 158,
-    "category": "haryanvi"
-  },
-  {
-    "id": "YjK2WzE6J8E",
-    "title": "Mithe Tere Bol Pari - Masoom Sharma | Aman Jaji | Pranjal Dahiya | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=YjK2WzE6J8E",
-    "channel": "HR Beats Production",
-    "thumbnail": "https://i.ytimg.com/vi/YjK2WzE6J8E/hqdefault.jpg",
-    "duration": 166,
-    "category": "haryanvi"
-  },
-  {
-    "id": "8KxrAh35fxI",
-    "title": "🔥 HARYANVI DJ SONG 2026 🔥हरियाणवी DJ धमाका #new #trending #viral #youtube #2026#dj #edit #explore ",
-    "url": "https://www.youtube.com/watch?v=8KxrAh35fxI",
-    "channel": "VKcreation133",
-    "thumbnail": "https://i.ytimg.com/vi/8KxrAh35fxI/hqdefault.jpg",
-    "duration": 2481,
-    "category": "haryanvi"
-  },
-  {
-    "id": "rWU4uxjm8dE",
-    "title": "Bagdo - Dj Song | Raj Mawar | Manisha Sharma | Khushi Baliyan | Mannu Pahari New Haryanvi Song 2025",
-    "url": "https://www.youtube.com/watch?v=rWU4uxjm8dE",
-    "channel": "Vansh Records Desi",
-    "thumbnail": "https://i.ytimg.com/vi/rWU4uxjm8dE/hqdefault.jpg",
-    "duration": 173,
-    "category": "haryanvi"
-  },
-  {
-    "id": "R3o8Bw7FaeE",
-    "title": "2026 SuperHit Haryanvi DJ Songs | Sapna Chaudhary | Fortuner | Kallo |Ajay Hooda | New Haryanvi 2026",
-    "url": "https://www.youtube.com/watch?v=R3o8Bw7FaeE",
-    "channel": "VATS RECORDS",
-    "thumbnail": "https://i.ytimg.com/vi/R3o8Bw7FaeE/hqdefault.jpg",
-    "duration": 1075,
+    "id": "cXpkvG4MuW4",
+    "title": "Uncha Nicha Rasta - New Haryanvi DJ Viral Song 2025 | Raj Mawar, Komal C | Bharti Choudhary Dance",
+    "url": "https://www.youtube.com/watch?v=cXpkvG4MuW4",
+    "channel": "Seema Films",
+    "thumbnail": "https://i.ytimg.com/vi/cXpkvG4MuW4/hqdefault.jpg",
+    "duration": 159,
     "category": "haryanvi"
   },
   {
@@ -873,12 +720,147 @@
     "category": "haryanvi"
   },
   {
-    "id": "Q5cB4HXjuZI",
-    "title": "𝑭𝒆𝒆𝒍  𝑯𝒂𝒓𝒚𝒂𝒏𝒗𝒊 𝑳𝒐𝒗𝒆 𝑩𝒂𝒏𝒈𝒆𝒓 ᥫ᭡",
-    "url": "https://www.youtube.com/watch?v=Q5cB4HXjuZI",
-    "channel": "나리 (Nari)",
-    "thumbnail": "https://i.ytimg.com/vi/Q5cB4HXjuZI/hqdefault.jpg",
-    "duration": 1513,
+    "id": "ou-litQ9hWQ",
+    "title": "SOLID BODY || Ajay Hooda & Anjali Raghav || Raju Punjabi & Sheenam || New song of 2015 || Mor Music",
+    "url": "https://www.youtube.com/watch?v=ou-litQ9hWQ",
+    "channel": "Mor Haryanvi",
+    "thumbnail": "https://i.ytimg.com/vi/ou-litQ9hWQ/hqdefault.jpg",
+    "duration": 177,
+    "category": "haryanvi"
+  },
+  {
+    "id": "PJmpoukKWAw",
+    "title": "Bagdo - Dj Song | Raj Mawar | Manisha Sharma | Khushi Baliyan | Mannu Pahari New Haryanvi Song 2025",
+    "url": "https://www.youtube.com/watch?v=PJmpoukKWAw",
+    "channel": "Star Music Haryanvi and AKKII Records",
+    "thumbnail": "https://i.ytimg.com/vi/PJmpoukKWAw/hqdefault.jpg",
+    "duration": 177,
+    "category": "haryanvi"
+  },
+  {
+    "id": "IJbKCP1f3HY",
+    "title": "NEW DJ HIT SONG || DJ PE LATH BAJWADE GI || JP SERIES || MASOOM SHARMA & A.K JATTI",
+    "url": "https://www.youtube.com/watch?v=IJbKCP1f3HY",
+    "channel": "JP Series",
+    "thumbnail": "https://i.ytimg.com/vi/IJbKCP1f3HY/hqdefault.jpg",
+    "duration": 283,
+    "category": "haryanvi"
+  },
+  {
+    "id": "fgYfAtbejpI",
+    "title": "Uncha Nicha Rasta - Nonstop Haryanvi Dj Song 2026 | Raj Mawar, Komal C | Bharti Choudhary Dance",
+    "url": "https://www.youtube.com/watch?v=fgYfAtbejpI",
+    "channel": "Seema Music",
+    "thumbnail": "https://i.ytimg.com/vi/fgYfAtbejpI/hqdefault.jpg",
+    "duration": 158,
+    "category": "haryanvi"
+  },
+  {
+    "id": "zv1cW3npnwE",
+    "title": "2026 SuperHit Haryanvi DJ Songs | Sapna Chaudhary | Fortuner | Kallo |Ajay Hooda | New Haryanvi 2026",
+    "url": "https://www.youtube.com/watch?v=zv1cW3npnwE",
+    "channel": "VATS RECORDS",
+    "thumbnail": "https://i.ytimg.com/vi/zv1cW3npnwE/hqdefault.jpg",
+    "duration": 2015,
+    "category": "haryanvi"
+  },
+  {
+    "id": "QK_r_yZOTjM",
+    "title": "𝑯𝒂𝒓𝒚𝒂𝒏𝒗𝒊 𝒔𝒐𝒏𝒈𝒔 𝒕𝒉𝒂𝒕 𝒘𝒊𝒍𝒍 𝒎𝒂𝒌𝒆 𝒖 𝒅𝒂𝒏𝒄𝒆 𝒂𝒕 2𝒂𝒎 👀🕺💃",
+    "url": "https://www.youtube.com/watch?v=QK_r_yZOTjM",
+    "channel": "zyre",
+    "thumbnail": "https://i.ytimg.com/vi/QK_r_yZOTjM/hqdefault.jpg",
+    "duration": 1137,
+    "category": "haryanvi"
+  },
+  {
+    "id": "2XY29qhcxN8",
+    "title": "Jaat Gelya Yaari : Viral Song | Pardeep Boora | New Haryanvi Song | Naveen Punia | Jugni Series",
+    "url": "https://www.youtube.com/watch?v=2XY29qhcxN8",
+    "channel": "Jugni Series Shyam Bhajan",
+    "thumbnail": "https://i.ytimg.com/vi/2XY29qhcxN8/hqdefault.jpg",
+    "duration": 317,
+    "category": "haryanvi"
+  },
+  {
+    "id": "R3o8Bw7FaeE",
+    "title": "2026 SuperHit Haryanvi DJ Songs | Sapna Chaudhary | Fortuner | Kallo |Ajay Hooda | New Haryanvi 2026",
+    "url": "https://www.youtube.com/watch?v=R3o8Bw7FaeE",
+    "channel": "VATS RECORDS",
+    "thumbnail": "https://i.ytimg.com/vi/R3o8Bw7FaeE/hqdefault.jpg",
+    "duration": 1075,
+    "category": "haryanvi"
+  },
+  {
+    "id": "rWU4uxjm8dE",
+    "title": "Bagdo - Dj Song | Raj Mawar | Manisha Sharma | Khushi Baliyan | Mannu Pahari New Haryanvi Song 2025",
+    "url": "https://www.youtube.com/watch?v=rWU4uxjm8dE",
+    "channel": "Vansh Records Desi",
+    "thumbnail": "https://i.ytimg.com/vi/rWU4uxjm8dE/hqdefault.jpg",
+    "duration": 173,
+    "category": "haryanvi"
+  },
+  {
+    "id": "TmHGkgNLVsE",
+    "title": "Mohit Sharma VIDEO JUKEBOX 1",
+    "url": "https://www.youtube.com/watch?v=TmHGkgNLVsE",
+    "channel": "Haryanvi Digital",
+    "thumbnail": "https://i.ytimg.com/vi/TmHGkgNLVsE/hqdefault.jpg",
+    "duration": 1567,
+    "category": "haryanvi"
+  },
+  {
+    "id": "vn3PH-xAGnQ",
+    "title": "Bagdo - Dj Song | Raj Mawar | Manisha Sharma | Khushi Baliyan | Mannu Pahari New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=vn3PH-xAGnQ",
+    "channel": "Akkii Records - Rasiya ",
+    "thumbnail": "https://i.ytimg.com/vi/vn3PH-xAGnQ/hqdefault.jpg",
+    "duration": 177,
+    "category": "haryanvi"
+  },
+  {
+    "id": "bNE9_x8HSgc",
+    "title": "Uncha Nicha Rasta - Nonstop Haryanvi Dj Song 2026 | Raj Mawar, Komal C | Bharti Choudhary Dance",
+    "url": "https://www.youtube.com/watch?v=bNE9_x8HSgc",
+    "channel": "Seema Music",
+    "thumbnail": "https://i.ytimg.com/vi/bNE9_x8HSgc/hqdefault.jpg",
+    "duration": 158,
+    "category": "haryanvi"
+  },
+  {
+    "id": "zLBjgEZDPR0",
+    "title": "1 Hour 🎧 Non Stop Haryanvi Superhit💯 Non Stop Dj Mix😘 |Latest Songs| #moviesdramaentertainment",
+    "url": "https://www.youtube.com/watch?v=zLBjgEZDPR0",
+    "channel": "MoviesDramaEntertainment",
+    "thumbnail": "https://i.ytimg.com/vi/zLBjgEZDPR0/hqdefault.jpg",
+    "duration": 3688,
+    "category": "haryanvi"
+  },
+  {
+    "id": "UJNMh_53MF4",
+    "title": "All Haryanvi Songs Mashup 2026 | Old & New Haryanvi Songs Mix | DJ Sonu Hisar Remix Haryanvi Mashup",
+    "url": "https://www.youtube.com/watch?v=UJNMh_53MF4",
+    "channel": "Dj Sonu Hisar",
+    "thumbnail": "https://i.ytimg.com/vi/UJNMh_53MF4/hqdefault.jpg",
+    "duration": 2900,
+    "category": "haryanvi"
+  },
+  {
+    "id": "1uypbHj8-Mk",
+    "title": "KITAB (Official Music video) | Mr Dutt ft Vipin Foji | Tanu Rawat | New Haryanvi Song",
+    "url": "https://www.youtube.com/watch?v=1uypbHj8-Mk",
+    "channel": "Latest Track Records",
+    "thumbnail": "https://i.ytimg.com/vi/1uypbHj8-Mk/hqdefault.jpg",
+    "duration": 178,
+    "category": "haryanvi"
+  },
+  {
+    "id": "oafxkMv4xnc",
+    "title": "Bairan – Animated Love Story | Banjaare (Official Video)",
+    "url": "https://www.youtube.com/watch?v=oafxkMv4xnc",
+    "channel": "Banjaare",
+    "thumbnail": "https://i.ytimg.com/vi/oafxkMv4xnc/hqdefault.jpg",
+    "duration": 151,
     "category": "haryanvi"
   },
   {
@@ -891,30 +873,75 @@
     "category": "haryanvi"
   },
   {
-    "id": "wEwpi_uY3zY",
-    "title": "Jhumke ( kaan jhumke btau ya btau tere gaal ) Ujjwal | New Haryanvi Song | Romantic Song",
-    "url": "https://www.youtube.com/watch?v=wEwpi_uY3zY",
-    "channel": "TNK Records ",
-    "thumbnail": "https://i.ytimg.com/vi/wEwpi_uY3zY/hqdefault.jpg",
-    "duration": 187,
+    "id": "Q5cB4HXjuZI",
+    "title": "𝑭𝒆𝒆𝒍  𝑯𝒂𝒓𝒚𝒂𝒏𝒗𝒊 𝑳𝒐𝒗𝒆 𝑩𝒂𝒏𝒈𝒆𝒓 ᥫ᭡",
+    "url": "https://www.youtube.com/watch?v=Q5cB4HXjuZI",
+    "channel": "나리 (Nari)",
+    "thumbnail": "https://i.ytimg.com/vi/Q5cB4HXjuZI/hqdefault.jpg",
+    "duration": 1513,
     "category": "haryanvi"
   },
   {
-    "id": "WGzyuWoH94Q",
-    "title": "Jodi (Official Video) - Ndee Kundu ft. Mahi Dhaka | Haryanvi Song | Real Music",
-    "url": "https://www.youtube.com/watch?v=WGzyuWoH94Q",
-    "channel": "Real Music and Ndee Kundu",
-    "thumbnail": "https://i.ytimg.com/vi/WGzyuWoH94Q/hqdefault.jpg",
-    "duration": 170,
+    "id": "dPu3tdsUSVM",
+    "title": "Haaye Re",
+    "url": "https://www.youtube.com/watch?v=dPu3tdsUSVM",
+    "channel": "Banjaare",
+    "thumbnail": "https://i.ytimg.com/vi/dPu3tdsUSVM/hqdefault.jpg",
+    "duration": 157,
     "category": "haryanvi"
   },
   {
-    "id": "1uypbHj8-Mk",
-    "title": "KITAB (Official Music video) | Mr Dutt ft Vipin Foji | Tanu Rawat | New Haryanvi Song",
-    "url": "https://www.youtube.com/watch?v=1uypbHj8-Mk",
+    "id": "1TlHM1lR09o",
+    "title": "Mahila Mittar (FULL SONG) - Masoom Sharma, Khushi Baliyan, Kulbir, Komal C | New Haryanvi Songs 2025",
+    "url": "https://www.youtube.com/watch?v=1TlHM1lR09o",
+    "channel": "DAKS Music",
+    "thumbnail": "https://i.ytimg.com/vi/1TlHM1lR09o/hqdefault.jpg",
+    "duration": 239,
+    "category": "haryanvi"
+  },
+  {
+    "id": "qMusHS5MiIQ",
+    "title": "Kitab (Female Version) | Swara Verma | Ishu Dutt | Official Music Video | Haryanvi Song 2027",
+    "url": "https://www.youtube.com/watch?v=qMusHS5MiIQ",
     "channel": "Latest Track Records",
-    "thumbnail": "https://i.ytimg.com/vi/1uypbHj8-Mk/hqdefault.jpg",
-    "duration": 178,
+    "thumbnail": "https://i.ytimg.com/vi/qMusHS5MiIQ/hqdefault.jpg",
+    "duration": 180,
+    "category": "haryanvi"
+  },
+  {
+    "id": "aRNfSqsgrgE",
+    "title": "Sheesha (Official Music Video) | Mitta Ror ft. Swara Verma | Sorab Bedi | Niharika Tiwari",
+    "url": "https://www.youtube.com/watch?v=aRNfSqsgrgE",
+    "channel": "Sony Music India and Mitta Ror",
+    "thumbnail": "https://i.ytimg.com/vi/aRNfSqsgrgE/hqdefault.jpg",
+    "duration": 195,
+    "category": "haryanvi"
+  },
+  {
+    "id": "ZEF885v5IaU",
+    "title": "Seet Lehar (8K Special Edition) - Filmy ft. Tanu Rawat | Haryanvi Song | Real Music",
+    "url": "https://www.youtube.com/watch?v=ZEF885v5IaU",
+    "channel": "Real Music",
+    "thumbnail": "https://i.ytimg.com/vi/ZEF885v5IaU/hqdefault.jpg",
+    "duration": 207,
+    "category": "haryanvi"
+  },
+  {
+    "id": "GX4UPPxhOgA",
+    "title": "My Queen | Official Video | KD DESIROCK | Swara Verma | Muskan Verma | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=GX4UPPxhOgA",
+    "channel": "Times Music Haryanvi",
+    "thumbnail": "https://i.ytimg.com/vi/GX4UPPxhOgA/hqdefault.jpg",
+    "duration": 198,
+    "category": "haryanvi"
+  },
+  {
+    "id": "Uzz7wORfvbA",
+    "title": "Seet Lehar (Female Version) - Shiva Choudhary & Filmy | 8K Special Edition | Haryanvi Song",
+    "url": "https://www.youtube.com/watch?v=Uzz7wORfvbA",
+    "channel": "Real Music",
+    "thumbnail": "https://i.ytimg.com/vi/Uzz7wORfvbA/hqdefault.jpg",
+    "duration": 208,
     "category": "haryanvi"
   },
   {
@@ -936,39 +963,12 @@
     "category": "haryanvi"
   },
   {
-    "id": "ZEF885v5IaU",
-    "title": "Seet Lehar (8K Special Edition) - Filmy ft. Tanu Rawat | Haryanvi Song | Real Music",
-    "url": "https://www.youtube.com/watch?v=ZEF885v5IaU",
-    "channel": "Real Music",
-    "thumbnail": "https://i.ytimg.com/vi/ZEF885v5IaU/hqdefault.jpg",
-    "duration": 207,
-    "category": "haryanvi"
-  },
-  {
-    "id": "1TlHM1lR09o",
-    "title": "Mahila Mittar (FULL SONG) - Masoom Sharma, Khushi Baliyan, Kulbir, Komal C | New Haryanvi Songs 2025",
-    "url": "https://www.youtube.com/watch?v=1TlHM1lR09o",
-    "channel": "DAKS Music",
-    "thumbnail": "https://i.ytimg.com/vi/1TlHM1lR09o/hqdefault.jpg",
-    "duration": 239,
-    "category": "haryanvi"
-  },
-  {
-    "id": "OdbrTKjTs-g",
-    "title": "\"Soven De Piya\" - New Haryanvi Romantic Song - Full Song 2017 - TR - Sonu Kundu - Sonika Singh -NDJ",
-    "url": "https://www.youtube.com/watch?v=OdbrTKjTs-g",
-    "channel": "NDJ Film Official",
-    "thumbnail": "https://i.ytimg.com/vi/OdbrTKjTs-g/hqdefault.jpg",
-    "duration": 190,
-    "category": "haryanvi"
-  },
-  {
-    "id": "GX4UPPxhOgA",
-    "title": "My Queen | Official Video | KD DESIROCK | Swara Verma | Muskan Verma | New Haryanvi Song 2026",
-    "url": "https://www.youtube.com/watch?v=GX4UPPxhOgA",
-    "channel": "Times Music Haryanvi",
-    "thumbnail": "https://i.ytimg.com/vi/GX4UPPxhOgA/hqdefault.jpg",
-    "duration": 198,
+    "id": "JUsXZNT_teI",
+    "title": "Darling (Official Video) Amanraj Gill feat. Sapna Chaudhary | Komal Chaudhary | New Haryanvi Song",
+    "url": "https://www.youtube.com/watch?v=JUsXZNT_teI",
+    "channel": "Mahra Tora and Sapna Choudhary Official",
+    "thumbnail": "https://i.ytimg.com/vi/JUsXZNT_teI/hqdefault.jpg",
+    "duration": 171,
     "category": "haryanvi"
   },
   {
@@ -981,48 +981,21 @@
     "category": "haryanvi"
   },
   {
-    "id": "JjaUdpDerPo",
-    "title": "Surme Ki Dhar - Masoom Sharma | Nidhi Sharma | New Haryanvi Songs 2023",
-    "url": "https://www.youtube.com/watch?v=JjaUdpDerPo",
-    "channel": "T-SERIES HARYANVI",
-    "thumbnail": "https://i.ytimg.com/vi/JjaUdpDerPo/hqdefault.jpg",
-    "duration": 198,
+    "id": "a2fHEv-mYAw",
+    "title": "Wadiyan (Full Song) Masoom Sharma | Amar Karnawal, Varsha Sharma | New Haryanvi Song 2025",
+    "url": "https://www.youtube.com/watch?v=a2fHEv-mYAw",
+    "channel": "Tuffan Music",
+    "thumbnail": "https://i.ytimg.com/vi/a2fHEv-mYAw/hqdefault.jpg",
+    "duration": 237,
     "category": "haryanvi"
   },
   {
-    "id": "-c_X7fhXtBI",
-    "title": "First Love (Pyar Aala Mhina) | Filmy Ft. Ishita Malik | New Haryanvi Songs 2024",
-    "url": "https://www.youtube.com/watch?v=-c_X7fhXtBI",
-    "channel": "Shastra Music",
-    "thumbnail": "https://i.ytimg.com/vi/-c_X7fhXtBI/hqdefault.jpg",
-    "duration": 224,
-    "category": "haryanvi"
-  },
-  {
-    "id": "fEaF31ojyjQ",
-    "title": "NAAM TERA | Ndee Kundu | Mp Sega | Haryanvi Songs 2021 | Naam Tera Dil Pe Likhan Ne Firae",
-    "url": "https://www.youtube.com/watch?v=fEaF31ojyjQ",
-    "channel": "White Hill Dhaakad",
-    "thumbnail": "https://i.ytimg.com/vi/fEaF31ojyjQ/hqdefault.jpg",
-    "duration": 223,
-    "category": "haryanvi"
-  },
-  {
-    "id": "aRNfSqsgrgE",
-    "title": "Sheesha (Official Music Video) | Mitta Ror ft. Swara Verma | Sorab Bedi | Niharika Tiwari",
-    "url": "https://www.youtube.com/watch?v=aRNfSqsgrgE",
-    "channel": "Sony Music India and Mitta Ror",
-    "thumbnail": "https://i.ytimg.com/vi/aRNfSqsgrgE/hqdefault.jpg",
-    "duration": 195,
-    "category": "haryanvi"
-  },
-  {
-    "id": "cehyr946p64",
-    "title": "Nazra Ke Teer | Teri Surat Dil Ne Bhagi | Vikram Sarkar | New Haryanvi Songs Haryanavi 2025",
-    "url": "https://www.youtube.com/watch?v=cehyr946p64",
-    "channel": "All Good Music",
-    "thumbnail": "https://i.ytimg.com/vi/cehyr946p64/hqdefault.jpg",
-    "duration": 173,
+    "id": "OdbrTKjTs-g",
+    "title": "\"Soven De Piya\" - New Haryanvi Romantic Song - Full Song 2017 - TR - Sonu Kundu - Sonika Singh -NDJ",
+    "url": "https://www.youtube.com/watch?v=OdbrTKjTs-g",
+    "channel": "NDJ Film Official",
+    "thumbnail": "https://i.ytimg.com/vi/OdbrTKjTs-g/hqdefault.jpg",
+    "duration": 190,
     "category": "haryanvi"
   },
   {
@@ -1035,21 +1008,21 @@
     "category": "haryanvi"
   },
   {
-    "id": "QK_r_yZOTjM",
-    "title": "𝑯𝒂𝒓𝒚𝒂𝒏𝒗𝒊 𝒔𝒐𝒏𝒈𝒔 𝒕𝒉𝒂𝒕 𝒘𝒊𝒍𝒍 𝒎𝒂𝒌𝒆 𝒖 𝒅𝒂𝒏𝒄𝒆 𝒂𝒕 2𝒂𝒎 👀🕺💃",
-    "url": "https://www.youtube.com/watch?v=QK_r_yZOTjM",
-    "channel": "zyre",
-    "thumbnail": "https://i.ytimg.com/vi/QK_r_yZOTjM/hqdefault.jpg",
-    "duration": 1137,
+    "id": "cZSrWoBMSrg",
+    "title": "Gypsy (Official Video) - GD Kaur ft. Pranjal Dahiya & Dinesh Golan | Haryanvi Song | Real Music",
+    "url": "https://www.youtube.com/watch?v=cZSrWoBMSrg",
+    "channel": "Real Music",
+    "thumbnail": "https://i.ytimg.com/vi/cZSrWoBMSrg/hqdefault.jpg",
+    "duration": 156,
     "category": "haryanvi"
   },
   {
-    "id": "X7zHY7b2zno",
-    "title": "𝐓𝐡𝐞 𝐜𝐡𝐚𝐭𝐩𝐚𝐭𝐢 𝐡𝐚𝐫𝐲𝐚𝐧𝐯𝐢 𝐩𝐥𝐚𝐲𝐥𝐢𝐬𝐭 𝐭𝐡𝐚𝐭 𝐡𝐢𝐭𝐬 𝐝𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐭__💅. Diva_vibez ࣪ ִֶָ☾.",
-    "url": "https://www.youtube.com/watch?v=X7zHY7b2zno",
-    "channel": "𝐫𝐢𝐞 ",
-    "thumbnail": "https://i.ytimg.com/vi/X7zHY7b2zno/hqdefault.jpg",
-    "duration": 656,
+    "id": "__595cyzjlw",
+    "title": "୨ৎ 𝐇𝐚𝐫𝐲𝐚𝐧𝐯𝐢 𝐒𝐨𝐧𝐠𝐬 𝐓𝐨 𝐃𝐚𝐧𝐜𝐞 𝐎𝐧 💃🏻❤️‍🔥 | 𝐁𝐞𝐬𝐭 𝐇𝐚𝐫𝐲𝐚𝐧𝐯𝐢 𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭  [+ 𝐭𝐢𝐦𝐞𝐬𝐭𝐚𝐦𝐩𝐬🎧]",
+    "url": "https://www.youtube.com/watch?v=__595cyzjlw",
+    "channel": "𝐀𝐤𝐚𝐫𝐢² and 𝐀𝐤𝐚𝐫𝐢",
+    "thumbnail": "https://i.ytimg.com/vi/__595cyzjlw/hqdefault.jpg",
+    "duration": 1428,
     "category": "haryanvi"
   },
   {
@@ -1062,48 +1035,12 @@
     "category": "haryanvi"
   },
   {
-    "id": "yrjDEU9F1bw",
-    "title": "Bairi (Official Music Video) Virat, Miss Parul | Pradeep Solanki, Heena | New Rajasthani Song 2026",
-    "url": "https://www.youtube.com/watch?v=yrjDEU9F1bw",
-    "channel": "Jhoom Rajasthan",
-    "thumbnail": "https://i.ytimg.com/vi/yrjDEU9F1bw/hqdefault.jpg",
-    "duration": 195,
-    "category": "haryanvi"
-  },
-  {
-    "id": "cZSrWoBMSrg",
-    "title": "Gypsy (Official Video) - GD Kaur ft. Pranjal Dahiya & Dinesh Golan | Haryanvi Song | Real Music",
-    "url": "https://www.youtube.com/watch?v=cZSrWoBMSrg",
-    "channel": "Real Music",
-    "thumbnail": "https://i.ytimg.com/vi/cZSrWoBMSrg/hqdefault.jpg",
-    "duration": 156,
-    "category": "haryanvi"
-  },
-  {
-    "id": "gGnGSKKsATM",
-    "title": "Blender (Full Video) | Masoom Sharma | Dev Chouhan, Pooja Saxena | New Haryanvi Songs Haryanavi 2024",
-    "url": "https://www.youtube.com/watch?v=gGnGSKKsATM",
-    "channel": "GSC MUSIC",
-    "thumbnail": "https://i.ytimg.com/vi/gGnGSKKsATM/hqdefault.jpg",
-    "duration": 186,
-    "category": "haryanvi"
-  },
-  {
-    "id": "4O3yLALL3wE",
-    "title": "𝑯𝒂𝒓𝒚𝒂𝒏𝒗𝒊 𝒔𝒐𝒏𝒈𝒔 𝒕𝒉𝒂𝒕 𝒘𝒊𝒍𝒍 𝒎𝒂𝒌𝒆 𝒚𝒐𝒖 𝒅𝒂𝒏𝒄𝒆 𝒂𝒕 3 𝑨𝑴 || Haryanvi song playlist PT-1 || #desi #viral",
-    "url": "https://www.youtube.com/watch?v=4O3yLALL3wE",
-    "channel": "Lyrivexa",
-    "thumbnail": "https://i.ytimg.com/vi/4O3yLALL3wE/hqdefault.jpg",
-    "duration": 1031,
-    "category": "haryanvi"
-  },
-  {
-    "id": "Tuv2n4xgJGY",
-    "title": "Top Haryanvi Hit Songs 2026 🔥 | Bairan, Sheesha, My Queen | Nonstop Playlist",
-    "url": "https://www.youtube.com/watch?v=Tuv2n4xgJGY",
-    "channel": "𝙑𝙚𝙡𝙫𝙚𝙩_𝙎𝙤𝙣𝙞𝙘",
-    "thumbnail": "https://i.ytimg.com/vi/Tuv2n4xgJGY/hqdefault.jpg",
-    "duration": 785,
+    "id": "ZeaqjybbzzM",
+    "title": "WARNING (Official Video) | Masoom Sharma | Malika Kaliraman | Haryanvi Songs Haryanavi 2025",
+    "url": "https://www.youtube.com/watch?v=ZeaqjybbzzM",
+    "channel": "Gem Tunes Haryanvi",
+    "thumbnail": "https://i.ytimg.com/vi/ZeaqjybbzzM/hqdefault.jpg",
+    "duration": 177,
     "category": "haryanvi"
   },
   {
@@ -1116,30 +1053,48 @@
     "category": "haryanvi"
   },
   {
-    "id": "bYMxC_4LgUk",
-    "title": "HARYANA TOP 12 DESI HARYANVI SONGS 🔥 | Nonstop Haryanvi Hits Jukebox | Best of Haryanvi Songs 2026",
-    "url": "https://www.youtube.com/watch?v=bYMxC_4LgUk",
-    "channel": "Listen Aura ",
-    "thumbnail": "https://i.ytimg.com/vi/bYMxC_4LgUk/hqdefault.jpg",
-    "duration": 1745,
-    "category": "haryanvi"
-  },
-  {
-    "id": "FJl4JOBLRao",
-    "title": "𝑯𝒂𝒓𝒚𝒂𝒏𝒗𝒊 𝒔𝒐𝒏𝒈𝒔 𝒕𝒉𝒂𝒕 𝒘𝒊𝒍𝒍 𝒎𝒂𝒌𝒆 𝒖 𝒅𝒂𝒏𝒄𝒆 𝒂𝒕 𝟑𝑨𝑴👀🕺💃",
-    "url": "https://www.youtube.com/watch?v=FJl4JOBLRao",
-    "channel": "Delusion_World🌙",
-    "thumbnail": "https://i.ytimg.com/vi/FJl4JOBLRao/hqdefault.jpg",
-    "duration": 671,
-    "category": "haryanvi"
-  },
-  {
     "id": "ApnrYpdBrco",
     "title": "Jaat Intro (Official Video) Ajay Bhagta | Manisha Sharma | Pranjal Dahiya | SKY |Haryanvi Songs 2025",
     "url": "https://www.youtube.com/watch?v=ApnrYpdBrco",
     "channel": "Golden Tunes Music",
     "thumbnail": "https://i.ytimg.com/vi/ApnrYpdBrco/hqdefault.jpg",
     "duration": 154,
+    "category": "haryanvi"
+  },
+  {
+    "id": "XcJVcyZ2vwE",
+    "title": "Hopeless (Official Video) Amanraj Gill | Prem Lata | New Haryanvi Song 2025",
+    "url": "https://www.youtube.com/watch?v=XcJVcyZ2vwE",
+    "channel": "Nav Haryanvi",
+    "thumbnail": "https://i.ytimg.com/vi/XcJVcyZ2vwE/hqdefault.jpg",
+    "duration": 196,
+    "category": "haryanvi"
+  },
+  {
+    "id": "C9WSwNGI7oM",
+    "title": "Jaat Bagdo (Official Video) | Khasa Aala Chahar | Seerat Bajwa | ROAR | New Haryanvi Song 2026",
+    "url": "https://www.youtube.com/watch?v=C9WSwNGI7oM",
+    "channel": "Khasa Aala Chahar",
+    "thumbnail": "https://i.ytimg.com/vi/C9WSwNGI7oM/hqdefault.jpg",
+    "duration": 202,
+    "category": "haryanvi"
+  },
+  {
+    "id": "zFvLoiq58Nk",
+    "title": "Jale 2 (Official Video) | Sapna Choudhary,Aman Jaji,Sahil Sandhu | Shiva | New Haryanvi Song 2023",
+    "url": "https://www.youtube.com/watch?v=zFvLoiq58Nk",
+    "channel": "Desi Geet",
+    "thumbnail": "https://i.ytimg.com/vi/zFvLoiq58Nk/hqdefault.jpg",
+    "duration": 188,
+    "category": "haryanvi"
+  },
+  {
+    "id": "cehyr946p64",
+    "title": "Nazra Ke Teer | Teri Surat Dil Ne Bhagi | Vikram Sarkar | New Haryanvi Songs Haryanavi 2025",
+    "url": "https://www.youtube.com/watch?v=cehyr946p64",
+    "channel": "All Good Music",
+    "thumbnail": "https://i.ytimg.com/vi/cehyr946p64/hqdefault.jpg",
+    "duration": 173,
     "category": "haryanvi"
   }
 ]
